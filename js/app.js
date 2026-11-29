@@ -356,8 +356,11 @@
     if ($search) $search.value = "";
     renderTabs();
     renderGrid();
+    // rola até a grade (só se a pessoa já não estiver vendo os produtos)
     const grid = $("grid");
-    if (grid) grid.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (grid && currentView === "produtos" && grid.getBoundingClientRect().top > window.innerHeight * 0.6) {
+      grid.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
   function renderCatTiles() {
     const host = $("catTiles");
