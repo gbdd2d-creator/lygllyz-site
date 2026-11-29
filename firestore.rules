@@ -1,0 +1,19 @@
+/* =====================================================================
+   LYGLLYZ — REGRAS DO FIRESTORE
+   Execute no console: Firestore Database > Regras > publicar.
+   Só o dono lê o próprio cartão de fidelidade. Toda escrita passa pelo
+   servidor (Admin SDK ignora estas regras).
+   ===================================================================== */
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /usuarios/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

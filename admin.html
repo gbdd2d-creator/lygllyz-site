@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
 <title>Painel Admin · Lygllyz</title>
 <style>
   :root{
@@ -122,54 +123,80 @@
     <div class="brand"><img src="camaleao-sem-fundo.png" alt="" /> LYGLLYZ ADMIN</div>
     <span id="connBadge" class="badge">Sem conexão</span>
     <div class="spacer"></div>
-    <button onclick="openSettings()">⚙️ Configurações</button>
+    <button onclick="irAba('produtos')" id="tabProdutos" class="primary">🛒 Produtos</button>
+    <button onclick="irAba('fidelidade')" id="tabFidelidade">🎫 Fidelidade</button>
+    <span id="fidAtivo" class="badge" hidden></span>
+    <button onclick="openSettings()">⚙️ Conexão</button>
     <button onclick="doLogout()">Sair</button>
   </div>
 
   <div class="wrap">
-    <!-- CONFIGURAÇÃO DO GITHUB -->
+    <!-- CONEXÕES (token e senha ficam na Vercel, não no navegador) -->
     <div id="settingsBox" class="settings hide">
-      <h3>🔗 Conexão GitHub (para salvar e deploy automático)</h3>
-      <div class="row">
-        <div><label>Token GitHub (classic)</label><input id="sToken" type="password" placeholder="ghp_..." /></div>
-        <div><label>Dono do repo</label><input id="sOwner" placeholder="gbdd2d-creator" /></div>
-        <div><label>Repo</label><input id="sRepo" placeholder="lygllyz-site" /></div>
-        <div><label>Caminho do config.js</label><input id="sPath" placeholder="js/config.js" /></div>
-      </div>
-      <div class="actions">
-        <button class="btn-load" onclick="saveSettings()">Salvar configuração</button>
-        <button class="btn-load" onclick="loadFromGithub()">🔽 Carregar produtos do GitHub</button>
-        <button class="btn-save" onclick="saveToGithub()">🔼 Salvar e publicar</button>
-      </div>
-      <p style="font-size:12px;color:var(--tx2);margin-top:8px">
-        O token fica salvo só neste navegador (localStorage). Crie um em
-        github.com/settings/tokens → <b>Generate new token (classic)</b> → marque <b>repo</b>.
+      <h3>🔗 Conexão da loja</h3>
+      <p style="font-size:13px;color:var(--tx2);margin-bottom:10px">
+        O acesso ao GitHub e ao Firebase é feito pelo servidor da Vercel, com as variáveis
+        <b>GITHUB_TOKEN</b>, <b>FIREBASE_*</b> e <b>ADMIN_PASSWORD</b>. Nada de token ou senha fica no navegador.
+        Para trocar a senha do painel, altere <b>ADMIN_PASSWORD</b> na Vercel e faça um novo deploy.
       </p>
+      <div class="actions">
+        <button class="btn-load" onclick="loadFromGithub()">🔽 Recarregar produtos</button>
+        <button class="btn-save" onclick="saveToGithub()">🔼 Publicar (salvar no GitHub)</button>
+      </div>
     </div>
 
-    <!-- BARRA -->
-    <div class="bar">
-      <input id="search" type="search" placeholder="🔍 Buscar produto…" oninput="renderTable()" />
-      <select id="filterCat" onchange="renderTable()">
-        <option value="">Todas categorias</option>
-      </select>
-      <button class="btn-add" onclick="openModal()">+ Novo produto</button>
+    <!-- ABA: PRODUTOS -->
+    <div id="abaProdutos">
+      <div class="bar">
+        <input id="search" type="search" placeholder="🔍 Buscar produto…" oninput="renderTable()" />
+        <select id="filterCat" onchange="renderTable()">
+          <option value="">Todas categorias</option>
+        </select>
+        <button class="btn-add" onclick="openModal()">+ Novo produto</button>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Foto</th><th>Produto</th><th>Categoria</th><th>Preço</th><th>De</th><th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+        <div id="emptyRow" class="empty hide">Nenhum produto encontrado.</div>
+      </div>
     </div>
 
-    <!-- TABELA -->
-    <div style="overflow-x:auto">
-      <table>
-        <thead>
-          <tr>
-            <th>Foto</th><th>Produto</th><th>Categoria</th><th>Preço</th><th>De</th><th>Ações</th>
-          </tr>
-        </thead>
-        <tbody id="tbody"></tbody>
-      </table>
-      <div id="emptyRow" class="empty hide">Nenhum produto encontrado.</div>
+    <!-- ABA: FIDELIDADE -->
+    <div id="abaFidelidade" class="hide">
+      <div class="settings">
+        <h3>🎫 Cartão de fidelidade — como usar</h3>
+        <p style="font-size:13px;color:var(--tx2)">
+          A cada <b>10 pedidos confirmados</b>, o <b>11º tem 15% de desconto</b>. Quando o pedido chegar pelo WhatsApp,
+          procure o número do cartão na mensagem e clique em <b>+ Pedido</b>. Cliente que já comprava antes do site:
+          use <b>Zerar dívida</b> para importar os pedidos antigos (ex.: 7 → o cartão começa no carimbo 7).
+        </p>
+      </div>
+
+      <div class="bar">
+        <input id="fidBusca" type="search" placeholder="🔍 Buscar por nome, telefone, e-mail ou cartão…" oninput="carregarFidelidade()" />
+        <button class="btn-load" onclick="carregarFidelidade()">↻ Atualizar</button>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Cliente</th><th>Cartão</th><th>Pedidos</th><th>Próximo 15%</th><th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="fidTbody"></tbody>
+        </table>
+        <div id="fidEmpty" class="empty hide">Nenhum cliente ainda. Quando alguém entrar com Google/celular aparece aqui.</div>
+      </div>
     </div>
   </div>
-</div>
 
 <!-- MODAL PRODUTO -->
 <div id="modal" class="modal hide">
@@ -248,7 +275,7 @@
 
 <script>
 /* ================= CONFIG DO ADMIN ================= */
-const ADMIN_PASS = "neblininha710"; // troque pela senha que quiser
+/* A senha do painel fica na variável ADMIN_PASSWORD da Vercel (não no site). */
 const CAT_ICONS = ["🛠️","👝","🪵","💨","🧳","🪨","🏺","🌀","🔥","🎁","🧨","⚙️","🥢","🔮","🍃","🧴","🌿","✂️"];
 const DEF_CATS = [
   {key:"acessorio",nome:"Acessórios"},{key:"bag",nome:"Bags"},{key:"bandeja",nome:"Bandejas"},
@@ -261,8 +288,10 @@ const DEF_CATS = [
 
 /* ================= ESTADO ================= */
 let CONFIG = null;        // dados atuais (categorias, produtos, destaques, promocoes, contato...)
+let CONFIG_SHA = null;    // versão do config.js no GitHub (evita sobrescrever alteração de outra pessoa)
 let CATS = DEF_CATS;
 let editingId = null;     // id sendo editado no modal
+let abaAtual = "produtos";
 
 const $ = (id) => document.getElementById(id);
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } };
@@ -271,91 +300,99 @@ const esc = (s) => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").re
 const fmt = (n) => "R$ " + Number(n||0).toFixed(2).replace(".", ",");
 
 /* ================= LOGIN ================= */
-function doLogin(){
+async function doLogin(){
   const v = $("loginPass").value;
-  if (v === ADMIN_PASS) {
+  $("loginErr").textContent = "Verificando…";
+  try {
+    const r = await fetch("/api/admin", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: "login", password: v }),
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) { $("loginErr").textContent = d.error || "Senha incorreta."; return; }
     sessionStorage.setItem("lyg_admin_auth", "1");
+    $("loginErr").textContent = "";
     $("loginView").classList.add("hide");
     $("appView").classList.remove("hide");
     init();
-  } else {
-    $("loginErr").textContent = "Senha incorreta.";
+  } catch (e) {
+    $("loginErr").textContent = "Falha de conexão com o servidor.";
   }
 }
-function doLogout(){ sessionStorage.removeItem("lyg_admin_auth"); location.reload(); }
+function doLogout(){ sessionStorage.removeItem("lyg_admin_auth"); fetch("/api/admin", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "logout" }) }).catch(() => {}); location.reload(); }
 
-/* ================= INICIALIZAÇÃO ================= */
+/* ================= INICIALIZAÇãO ================= */
 function init(){
   if (sessionStorage.getItem("lyg_admin_auth") !== "1") return;
   $("loginView").classList.add("hide");
   $("appView").classList.remove("hide");
 
-  // restaura settings
-  const st = lsGet("lyg_settings", {});
-  $("sToken").value = st.token || "";
-  $("sOwner").value = st.owner || "";
-  $("sRepo").value = st.repo || "";
-  $("sPath").value = st.path || "";
+  // limpa qualquer token antigo que tenha ficado salvo no navegador
+  try { localStorage.removeItem("lyg_settings"); } catch {}
 
-  updateBadge();
-
-  // tenta carregar automaticamente do GitHub se já tiver config
-  if (st.token && st.owner && st.repo) {
-    loadFromGithub();
-  } else {
-    loadFromGithub();
-  }
+  verificarServidor();
+  loadFromGithub();
+  irAba("produtos");
 }
 
 function updateBadge(){
-  const st = lsGet("lyg_settings", {});
   const b = $("connBadge");
-  if (!st.token || !st.owner || !st.repo) { b.textContent = "Sem conexão"; b.className = "badge err"; }
-  else { b.textContent = "🔗 " + st.owner + "/" + st.repo; b.className = "badge ok"; }
+  if (!b) return;
+  if (window.__srv) {
+    b.textContent = (window.__srv.tokenConfigured ? "🔗 " : "⚠️ sem token · ") + window.__srv.owner + "/" + window.__srv.repo;
+    b.className = "badge " + (window.__srv.tokenConfigured ? "ok" : "err");
+  } else {
+    b.textContent = "Sem conexão";
+    b.className = "badge err";
+  }
+}
+
+async function verificarServidor(){
+  try {
+    const r = await fetch("/api/admin");
+    const d = await r.json();
+    window.__srv = d;
+    updateBadge();
+    const fa = $("fidAtivo");
+    if (fa) {
+      fa.hidden = false;
+      fa.textContent = d.fidelidadeAtiva ? "🎫 Fidelidade ativa" : "⚠️ Fidelidade sem Firebase";
+      fa.className = "badge " + (d.fidelidadeAtiva ? "ok" : "err");
+    }
+    if (d.tokenConfigured === false) {
+      toast("Adicione GITHUB_TOKEN na Vercel para publicar (Settings > Environment Variables).", true);
+    }
+  } catch {}
+}
+
+/* ================= APIs DO SERVIDOR ================= */
+async function apiJson(url, opts){
+  const r = await fetch(url, { ...(opts || {}), headers: { "Content-Type": "application/json", ...((opts && opts.headers) || {}) } });
+  const d = await r.json().catch(() => ({}));
+  if (r.status === 401) {
+    sessionStorage.removeItem("lyg_admin_auth");
+    $("appView").classList.add("hide");
+    $("loginView").classList.remove("hide");
+    throw new Error("Sessão expirada. Entre de novo.");
+  }
+  if (!r.ok) throw new Error(d.error || "Erro " + r.status);
+  return d;
 }
 
 function saveSettings(){
-  const st = {
-    token: $("sToken").value.trim(),
-    owner: $("sOwner").value.trim(),
-    repo: $("sRepo").value.trim(),
-    path: $("sPath").value.trim()
-  };
-  if (!st.owner) st.owner = "gbdd2d-creator";
-  if (!st.repo) st.repo = "lygllyz-site";
-  if (!st.path) st.path = "js/config.js";
-  lsSet("lyg_settings", st);
-  updateBadge();
-  toast("Configuração salva!");
+  toast("A conexão agora é configurada na Vercel (variáveis de ambiente).");
 }
 
-/* ================= GITHUB ================= */
-const GH = "https://api.github.com";
-
-async function ghFetch(url, opts){
-  const st = lsGet("lyg_settings", {});
-  const headers = { Accept: "application/vnd.github+json" };
-  if (st.token) headers.Authorization = "Bearer " + st.token;
-  const res = await fetch(GH + url, { ...opts, headers });
-  if (res.status === 404) throw new Error("Arquivo não encontrado. Confira o caminho.");
-  if (res.status === 401) throw new Error("Token inválido ou sem permissão 'repo'.");
-  if (!res.ok) throw new Error("Erro GitHub (" + res.status + "): " + (await res.text()).slice(0,200));
-  return res.status === 204 ? null : res.json();
-}
-
+/* ================= GITHUB (via servidor da Vercel) ================= */
 async function loadFromGithub(){
-  // lê direto dos campos (mais simples pro usuário) e salva
-  saveSettings();
-  const st = lsGet("lyg_settings", {});
-  if (!st.token) { toast("Configure o token GitHub primeiro (⚙️ Configurações).", true); return; }
-  if (!st.owner || !st.repo || !st.path) { toast("Configure owner/repo/caminho.", true); return; }
   try {
     $("connBadge").innerHTML = '<span class="spinner"></span> Carregando…';
-    const data = await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(st.path));
-    const src = decodeURIComponent(escape(atob(data.content)));
-    parseConfig(src);
+    const data = await apiJson("/api/config-save");
+    CONFIG_SHA = data.sha || null;
+    parseConfig(data.src);
     renderTable();
-    toast("Produtos carregados do GitHub! (" + CONFIG.produtos.length + " itens)");
+    toast("Produtos carregados! (" + CONFIG.produtos.length + " itens)");
   } catch (e) {
     toast("Falha ao carregar: " + e.message, true);
   } finally {
@@ -364,33 +401,17 @@ async function loadFromGithub(){
 }
 
 async function saveToGithub(){
-  // lê direto dos campos e salva antes de usar
-  saveSettings();
-  const st = lsGet("lyg_settings", {});
-  if (!st.token) { toast("Configure o token GitHub primeiro.", true); return; }
   if (!CONFIG) { toast("Nada para salvar — carregue os produtos antes.", true); return; }
   try {
     $("connBadge").innerHTML = '<span class="spinner"></span> Salvando…';
     const js = buildConfigJs();
-    const encoded = btoa(unescape(encodeURIComponent(js)));
-
-    // pega sha atual do arquivo (necessário para update)
-    let sha = null;
-    try {
-      const cur = await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(st.path));
-      sha = cur.sha;
-    } catch (e) { /* arquivo não existe ainda */ }
-
-    const msg = "Atualização de produtos via painel admin (" + new Date().toLocaleString("pt-BR") + ")";
-    await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(st.path), {
+    await apiJson("/api/config-save", {
       method: "PUT",
-      body: JSON.stringify({
-        message: msg,
-        content: encoded,
-        ...(sha ? { sha } : {})
-      })
+      body: JSON.stringify({ js, sha: CONFIG_SHA }),
     });
-    toast("Salvo no GitHub! O Vercel vai publicar automaticamente em ~1 minuto. 🚀");
+    toast("Publicado! O Vercel coloca no ar em ~1 minuto. 🚀");
+    // atualiza a versão para as próximas edições
+    try { const d = await apiJson("/api/config-save"); CONFIG_SHA = d.sha || CONFIG_SHA; } catch {}
   } catch (e) {
     toast("Falha ao salvar: " + e.message, true);
   } finally {
@@ -403,15 +424,8 @@ let pendingUpload = null;
 
 function uploadImage(){
   const file = $("pFile").files[0];
-  const st = lsGet("lyg_settings", {});
   const status = $("upStatus");
   if (!file) return;
-  if (!st.token || !st.owner || !st.repo) {
-    status.textContent = "Configure o GitHub (⚙️ Configurações) antes de enviar imagem.";
-    status.className = "up-status err";
-    return;
-  }
-  // valida tipo e tamanho
   if (!file.type.startsWith("image/")) {
     status.textContent = "Escolha um arquivo de imagem.";
     status.className = "up-status err";
@@ -435,47 +449,21 @@ function uploadImage(){
     const reader = new FileReader();
     reader.onload = async () => {
       try {
-        const base64 = reader.result.split(",")[1];
         const dataUrl = reader.result;
         const path = "img/" + nomeArquivo;
 
-        // evita duplicar: se já existe, só atualiza (mesmo sha)
-        let sha = null;
+        // miniaturas geradas no navegador (360px para a grade, 640px para o pop-up)
+        let thumbs = [];
         try {
-          const cur = await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(path));
-          sha = cur.sha;
-        } catch (e) { /* arquivo novo */ }
+          const th = await makeThumb(dataUrl);
+          const th640 = await makeThumb(dataUrl, 640, 0.82);
+          thumbs = [{ w: 360, data: th }, { w: 640, data: th640 }];
+        } catch (e2) { console.warn("miniatura não gerada:", e2.message); }
 
-        await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(path), {
-          method: "PUT",
-          body: JSON.stringify({
-            message: "Upload de imagem via painel admin: " + nomeArquivo,
-            content: base64,
-            ...(sha ? { sha } : {})
-          })
+        await apiJson("/api/upload", {
+          method: "POST",
+          body: JSON.stringify({ name: nomeArquivo, data: dataUrl, thumbs }),
         });
-
-        // gera e envia a miniatura (img/th/) usada pelo site
-        try {
-          const thumbDataUrl = await makeThumb(dataUrl);
-          const thumbB64 = thumbDataUrl.split(",")[1];
-          const thumbPath = "img/th/" + nomeArquivo;
-          let tsha = null;
-          try {
-            const tcur = await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(thumbPath));
-            tsha = tcur.sha;
-          } catch (e2) { /* arquivo novo */ }
-          await ghFetch("/repos/" + st.owner + "/" + st.repo + "/contents/" + encodeURIComponent(thumbPath), {
-            method: "PUT",
-            body: JSON.stringify({
-              message: "Upload de miniatura via painel admin: " + nomeArquivo,
-              content: thumbB64,
-              ...(tsha ? { sha: tsha } : {})
-            })
-          });
-        } catch (e2) {
-          console.warn("miniatura não gerada:", e2.message);
-        }
 
         // preenche o campo e a galeria
         $("pImg").value = path;
@@ -503,7 +491,7 @@ function uploadImage(){
   });
 }
 
-function makeThumb(dataUrl, maxW) {
+function makeThumb(dataUrl, maxW, q) {
   maxW = maxW || 360;
   return new Promise((resolve, reject) => {
     const img = new Image();
@@ -515,7 +503,7 @@ function makeThumb(dataUrl, maxW) {
         const cv = document.createElement("canvas");
         cv.width = w; cv.height = h;
         cv.getContext("2d").drawImage(img, 0, 0, w, h);
-        resolve(cv.toDataURL("image/jpeg", 0.8));
+        resolve(cv.toDataURL("image/jpeg", q || 0.8));
       } catch (err) { reject(err); }
     };
     img.onerror = () => reject(new Error("não foi possível ler a imagem"));
@@ -529,6 +517,7 @@ function parseConfig(src){
   const f = new Function(src + "\n;window.__CFG = CONFIG;");
   f();
   CONFIG = window.__CFG;
+
   if (!CONFIG) { toast("config.js não tem CONFIG válido.", true); return; }
   if (!CONFIG.categorias) CONFIG.categorias = [];
   if (!CONFIG.produtos) CONFIG.produtos = [];
@@ -557,7 +546,7 @@ function buildConfigJs(){
     produtos: CONFIG.produtos || []
   };
   const js = JSON.stringify(c, null, 2);
-  return `/* =====================================================================\n   LYGLLYZ SMOKE CULTURE — CONFIGURAÇÃO\n   Gerado pelo Painel Admin. Edite pelo site admin, não na mão.\n   ===================================================================== */\n\nconst CONFIG = ${js};\n`;
+  return `/* =====================================================================\n   LYGLLYZ SMOKE CULTURE — CONFIGURAÇãO\n   Gerado pelo Painel Admin. Edite pelo site admin, não na mão.\n   ===================================================================== */\n\nconst CONFIG = ${js};\n`;
 }
 
 /* ================= RENDER ================= */
@@ -591,7 +580,7 @@ function renderTable(){
   const isNovo = (p) => /novidade/i.test(p.desc || "");
 
   $("tbody").innerHTML = list.map((p) => {
-    const de = promos[p.id];
+    const de = p.precoDe || promos[p.id];
     const img = (p.img && p.img.trim()) ? p.img : "";
     const t = img ? `<img class="th" src="${esc(img)}" alt="" />` : `<div class="th" style="display:flex;align-items:center;justify-content:center;font-size:22px;background:var(--bg3)">🦎</div>`;
     return `
@@ -625,7 +614,7 @@ function openModal(id){
     $("modalTitle").textContent = "Editar: " + p.nome;
     $("pNome").value = p.nome || "";
     $("pPreco").value = p.preco ?? "";
-    $("pPrecoDe").value = (CONFIG.promocoes || {})[id] || "";
+    $("pPrecoDe").value = p.precoDe || (CONFIG.promocoes || {})[id] || "";
     $("pId").value = p.id || "";
     $("pDesc").value = p.desc || "";
     $("pImg").value = p.img || "";
@@ -687,12 +676,12 @@ async function saveProduct(){
     CONFIG.produtos.push(produto);
   }
 
-  // promocao
+  // promoção (agora é um campo do próprio produto)
   const de = parseFloat($("pPrecoDe").value);
-  if (!isNaN(de) && de > preco) CONFIG.promocoes[id] = de;
-  else delete CONFIG.promocoes[id];
+  if (!isNaN(de) && de > preco) produto.precoDe = de;
+  else delete produto.precoDe;
   // se mudou o id, remove promocao antiga
-  if (editingId && editingId !== id) delete CONFIG.promocoes[editingId];
+  if (CONFIG.promocoes) delete CONFIG.promocoes[id];
 
   closeModal();
   renderTable();
@@ -701,6 +690,64 @@ async function saveProduct(){
   // publica automaticamente no GitHub
   saveToGithub();
   toast(msg);
+}
+
+/* ================= FIDELIDADE ================= */
+function irAba(aba){
+  abaAtual = aba;
+  $("abaProdutos").classList.toggle("hide", aba !== "produtos");
+  $("abaFidelidade").classList.toggle("hide", aba !== "fidelidade");
+  $("tabProdutos").classList.toggle("primary", aba === "produtos");
+  $("tabFidelidade").classList.toggle("primary", aba === "fidelidade");
+  if (aba === "fidelidade") carregarFidelidade();
+}
+
+async function carregarFidelidade(){
+  const b = $("fidBusca");
+  const q = b ? encodeURIComponent(b.value.trim()) : "";
+  try {
+    const d = await apiJson("/api/admin-fidelidade?busca=" + q);
+    const lista = d.clientes || [];
+    $("fidEmpty").classList.toggle("hide", lista.length > 0);
+    $("fidTbody").innerHTML = lista.map((c) => {
+      const falta = Math.max(0, (c.ciclo || 10) - (c.carimbos || 0));
+      const badge = c.descontoDisponivel
+        ? '<span class="tag" style="color:var(--ok);border-color:var(--ok)">🎁 15% liberado</span>'
+        : '<span class="tag">' + (c.carimbos || 0) + "/" + (c.ciclo || 10) + "</span>";
+      const contato = [c.telefone, c.email].filter(Boolean).join(" · ") || "—";
+      return `<tr>
+        <td data-l="Cliente"><div class="nome">${esc(c.nome || "Sem nome")}</div><div class="cat">${esc(contato)}</div></td>
+        <td data-l="Cartão"><span class="tag">${esc(c.cartao)}</span></td>
+        <td data-l="Pedidos"><span class="preco">${c.pedidos || 0}</span> ${badge}</td>
+        <td data-l="Próximo 15%">#${c.proximoDescontoEm} ${falta ? "· faltam " + falta : ""}</td>
+        <td data-l="Ações"><div class="row-actions">
+          <button onclick="fidAcao('pedido','${esc(c.uid)}')">+ Pedido</button>
+          <button onclick="fidPerdoar('${esc(c.uid)}', ${c.pedidos || 0})">Zerar dívida</button>
+          <button onclick="fidAcao('desconto','${esc(c.uid)}',{valor:${!c.descontoDisponivel}})">${c.descontoDisponivel ? "Remover 15%" : "Liberar 15%"}</button>
+        </div></td>
+      </tr>`;
+    }).join("");
+  } catch (e) {
+    toast("Falha ao carregar a fidelidade: " + e.message, true);
+  }
+}
+
+async function fidAcao(acao, uid, extra){
+  try {
+    await apiJson("/api/admin-fidelidade", { method: "POST", body: JSON.stringify({ acao, uid, ...(extra || {}) }) });
+    toast("Feito!");
+    carregarFidelidade();
+  } catch (e) { toast(e.message, true); }
+}
+
+async function fidPerdoar(uid, pedidos){
+  const v = prompt("Quantos pedidos antigos (anteriores ao site) este cliente já fez na loja?\nO cartão vai começar a contar a partir daí.", "0");
+  if (v === null) return;
+  const qtd = parseInt(v, 10);
+  if (isNaN(qtd) || qtd < 0) return toast("Número inválido.", true);
+  if (qtd === 0) return;
+  if (!confirm("Zerar dívida: somar " + qtd + " pedido(s) ao cartão deste cliente?")) return;
+  fidAcao("perdoar", uid, { qtd });
 }
 
 function deleteProduct(id){
@@ -717,11 +764,7 @@ function deleteProduct(id){
 function openSettings(){
   const box = $("settingsBox");
   box.classList.toggle("hide");
-  if (!box.classList.contains("hide")) {
-    const st = lsGet("lyg_settings", {});
-    $("sToken").value = st.token || ""; $("sOwner").value = st.owner || "";
-    $("sRepo").value = st.repo || ""; $("sPath").value = st.path || "";
-  }
+  if (!box.classList.contains("hide")) verificarServidor();
 }
 let toastTimer = null;
 function toast(msg, isErr){
@@ -733,8 +776,16 @@ function toast(msg, isErr){
 }
 
 /* ================= BOOT ================= */
-(function boot(){
-  if (sessionStorage.getItem("lyg_admin_auth") === "1") {
+(async function boot(){
+  let logado = sessionStorage.getItem("lyg_admin_auth") === "1";
+  if (!logado) {
+    try {
+      const r = await fetch("/api/admin");
+      const d = await r.json();
+      logado = Boolean(d.authed);
+    } catch {}
+  }
+  if (logado) {
     $("loginView").classList.add("hide");
     $("appView").classList.remove("hide");
     init();

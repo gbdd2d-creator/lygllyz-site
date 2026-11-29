@@ -1,6 +1,9 @@
 {
   "name": "lygllyz-site",
   "private": true,
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "serve": "npx serve . -p 3000",
     "deploy": "vercel --prod",

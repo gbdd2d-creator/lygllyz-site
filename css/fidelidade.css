@@ -1,0 +1,100 @@
+/* =====================================================================
+   LYGLLYZ — PÁGINA DE FIDELIDADE (cartão Smoke Club)
+   ===================================================================== */
+
+:root{
+  --green:#46d62c;--green-bright:#7bed5a;--green-deep:#1f8a13;
+  --purple:#9b30ff;--bg:#0d100c;--bg2:#141811;--bg3:#1b2117;
+  --text:#eaf5e6;--muted:#9bb394;--radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;color:var(--text);line-height:1.55;
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(900px 560px at 88% -8%,rgba(155,48,255,.18),transparent 58%),
+    radial-gradient(760px 520px at -6% 100%,rgba(70,214,44,.14),transparent 56%),
+    linear-gradient(180deg,#0f130c,var(--bg) 50%,#080a06);
+  padding:0 1rem 3rem;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+.fid-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:780px;margin:0 auto;padding:1.2rem 0}
+.fid-brand{display:flex;align-items:center;gap:.6rem}
+.fid-brand img{width:44px;height:44px;object-fit:contain}
+.fid-brand span{display:flex;flex-direction:column;line-height:1}
+.fid-brand strong{font-size:1.1rem;letter-spacing:2px;color:var(--purple)}
+.fid-brand small{font-size:.6rem;letter-spacing:4px;color:var(--green-bright);margin-top:3px}
+.fid-back{font-size:.85rem;color:var(--muted);border:1px solid rgba(70,214,44,.25);border-radius:999px;padding:.45rem .9rem;transition:.2s}
+.fid-back:hover{color:var(--green-bright);border-color:var(--green)}
+
+.fid-wrap{max-width:680px;margin:0 auto}
+.fid-eyebrow{display:inline-block;font-size:.72rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--green-bright);font-weight:800;margin-bottom:.4rem}
+.fid-title{font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.15;letter-spacing:-.3px}
+.fid-title span{color:var(--green-bright)}
+.fid-text{color:var(--muted);margin:1rem 0 1.4rem}
+.fid-text strong{color:var(--text)}
+.fid-hint{font-size:.82rem;color:var(--muted)}
+.fid-error{background:rgba(255,80,80,.1);border:1px solid rgba(255,80,80,.35);color:#ffb0b0;border-radius:12px;padding:.7rem .9rem;font-size:.85rem;margin-top:1rem}
+
+.fid-card{background:linear-gradient(180deg,rgba(31,138,19,.14),rgba(20,24,17,.85));border:1px solid rgba(70,214,44,.22);border-radius:24px;padding:clamp(1.2rem,4vw,2.2rem);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.fid-google-slot{display:flex;justify-content:center;margin:.4rem 0 1.2rem}
+.fid-phone{margin-top:.4rem;border-top:1px dashed rgba(70,214,44,.22);padding-top:1rem}
+.fid-phone summary{cursor:pointer;color:var(--purple-soft,#cba6ff);font-weight:600;font-size:.92rem;list-style:none}
+.fid-phone summary::-webkit-details-marker{display:none}
+.fid-phone summary::before{content:"▸ ";transition:.2s}
+.fid-phone[open] summary::before{content:"▾ "}
+.fid-form{display:flex;flex-direction:column;gap:.8rem;margin-top:.8rem}
+.fid-form label{display:flex;flex-direction:column;gap:.35rem;font-size:.82rem;color:#cba6ff}
+.fid-form input{background:rgba(255,255,255,.05);border:1px solid rgba(70,214,44,.25);border-radius:12px;padding:.8rem .9rem;color:var(--text);font-family:inherit;font-size:16px;outline:none}
+.fid-form input:focus{border-color:var(--green);background:rgba(70,214,44,.08)}
+.fid-recaptcha:empty{display:none}
+.fid-recaptcha{margin-top:.2rem}
+
+.fid-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:none;border-radius:999px;padding:.85rem 1.3rem;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;transition:.2s;text-align:center}
+.fid-btn-green{background:linear-gradient(135deg,var(--green),var(--green-deep));color:#08210b;box-shadow:0 10px 26px rgba(70,214,44,.28)}
+.fid-btn-green:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(70,214,44,.36)}
+.fid-btn-ghost{background:rgba(255,255,255,.04);border:1px solid rgba(70,214,44,.3);color:var(--text)}
+.fid-btn-ghost:hover{border-color:var(--purple);color:#cba6ff}
+
+.fid-terms{font-size:.72rem;color:var(--muted);margin-top:1.4rem;opacity:.8}
+.fid-terms a{color:var(--green-bright);text-decoration:underline}
+
+.fid-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1.2rem}
+.fid-link{background:none;border:none;color:var(--muted);font-family:inherit;font-size:.82rem;cursor:pointer;text-decoration:underline}
+.fid-link:hover{color:var(--text)}
+
+.fid-progress{background:linear-gradient(180deg,rgba(31,138,19,.14),rgba(20,24,17,.85));border:1px solid rgba(70,214,44,.22);border-radius:24px;padding:clamp(1.2rem,4vw,1.8rem)}
+.fid-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.fid-label{display:block;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.fid-big{font-size:clamp(1.6rem,6vw,2.2rem);color:var(--green-bright);font-variant-numeric:tabular-nums}
+.fid-disc{display:flex;align-items:center;gap:.45rem;background:linear-gradient(135deg,var(--purple),#6a16b8);color:#fff;font-weight:800;font-size:.8rem;padding:.5rem .9rem;border-radius:999px;box-shadow:0 0 24px rgba(155,48,255,.45);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+
+.fid-stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:.55rem;margin:1.1rem 0 .7rem}
+.fid-stamp.is-bonus{grid-column:1 / -1;justify-self:center;width:56px;aspect-ratio:1}
+.fid-stamp{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(70,214,44,.3);display:grid;place-items:center;font-size:1.1rem;color:rgba(123,237,90,.25);background:rgba(255,255,255,.02);transition:.3s}
+.fid-stamp.is-on{border-style:solid;border-color:var(--green);background:radial-gradient(circle at 35% 30%,rgba(70,214,44,.45),rgba(31,138,19,.85));color:#fff;box-shadow:0 0 16px rgba(70,214,44,.4)}
+.fid-stamp.is-bonus{border-color:var(--purple);color:var(--purple);border-style:solid;background:rgba(155,48,255,.1)}
+
+.fid-info-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0 1.4rem}
+.fid-info{background:rgba(255,255,255,.04);border:1px solid rgba(70,214,44,.18);border-radius:14px;padding:.7rem .8rem;display:flex;flex-direction:column;gap:.15rem}
+.fid-info span{font-size:.66rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.fid-info strong{font-size:1.1rem;color:var(--green-bright);font-variant-numeric:tabular-nums}
+
+.fid-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.fid-actions .fid-btn{flex:1 1 220px}
+
+.fid-how{margin-top:1.6rem;border-top:1px solid rgba(70,214,44,.18);padding-top:1.2rem}
+.fid-how h2{font-size:1rem;margin-bottom:.6rem;color:var(--text)}
+.fid-how ol{margin-left:1.1rem;color:var(--muted);font-size:.88rem;display:flex;flex-direction:column;gap:.35rem}
+.fid-how strong{color:var(--green-bright)}
+
+.fid-footer{max-width:680px;margin:2.4rem auto 0;text-align:center;font-size:.75rem;color:var(--muted)}
+
+@media (max-width:520px){
+  .fid-info-row{grid-template-columns:1fr 1fr}
+  .fid-info-row .fid-info:last-child{grid-column:1 / -1}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}

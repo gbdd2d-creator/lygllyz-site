@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fidelidade · Lygllyz</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="icon" href="camaleao-sem-fundo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/fidelidade.css" />
+</head>
+<body>
+
+<header class="fid-header">
+  <a class="fid-brand" href="/">
+    <img src="camaleao-sem-fundo.png" alt="Lygllyz" />
+    <span><strong>LYGLLYZ</strong><small>TABACARIA</small></span>
+  </a>
+  <a class="fid-back" href="/">← Voltar ao site</a>
+</header>
+
+<main class="fid-wrap">
+
+  <!-- ===== SEM LOGIN ===== -->
+  <section id="fidLogin" class="fid-card" hidden>
+    <span class="fid-eyebrow">Smoke Club 🦎</span>
+    <h1 class="fid-title">Cartão de fidelidade <span>+15% no 11º pedido</span></h1>
+    <p class="fid-text">
+      A cada <strong>10 pedidos</strong> você ganha <strong>15% de desconto</strong> no pedido seguinte.
+      Entre com o Google ou com o seu celular: o cartão fica salvo e nunca esquece os carimbos.
+    </p>
+
+    <div id="fidGoogleBtn" class="fid-google-slot"></div>
+
+    <details class="fid-phone" id="fidPhoneBox">
+      <summary>Prefere entrar com o celular? 📱</summary>
+      <p class="fid-hint">Vamos mandar um código por SMS. Não é cobrado nada.</p>
+      <form id="fidPhoneForm" class="fid-form">
+        <label>Seu número com DDD
+          <input id="fidPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(27) 99999-9999" required />
+        </label>
+        <div id="fidRecaptcha" class="fid-recaptcha"></div>
+        <button type="submit" class="fid-btn fid-btn-green">Receber código</button>
+      </form>
+    </details>
+
+    <p id="fidError" class="fid-error" role="alert" hidden></p>
+
+    <p class="fid-terms">
+      Programa válido para pedidos feitos pelo site ou pelo WhatsApp. Pedidos cancelados não contam.
+      Venda proibida para menores de 18 anos. A Lygllyz pode ajustar o cartão em caso de erro e desativar contas com uso indevido.
+      <a href="privacidade.html">Regras completas e privacidade</a>.
+    </p>
+  </section>
+
+  <!-- ===== CARD ===== -->
+  <section id="fidCard" hidden>
+    <div class="fid-card-head">
+      <div>
+        <span class="fid-eyebrow" id="fidHello">Olá!</span>
+        <h1 class="fid-title">Meu cartão <span>Smoke Club</span></h1>
+      </div>
+      <button id="fidLogout" class="fid-link">Sair</button>
+    </div>
+
+    <div class="fid-progress">
+      <div class="fid-row">
+        <div>
+          <span class="fid-label">Carimbos neste cartão</span>
+          <strong id="fidCount" class="fid-big">0 / 10</strong>
+        </div>
+        <div class="fid-disc" id="fidDisc" hidden>
+          <span>🎁</span> 15% disponível!
+        </div>
+      </div>
+      <div id="fidStamps" class="fid-stamps" aria-label="Carimbos"></div>
+      <p class="fid-hint" id="fidNext">Faltam 10 pedidos para o próximo desconto.</p>
+    </div>
+
+    <div class="fid-info-row">
+      <div class="fid-info"><span>Pedido com desconto</span><strong id="fidPedidoDesconto">#11</strong></div>
+      <div class="fid-info"><span>Total de pedidos</span><strong id="fidTotal">0</strong></div>
+      <div class="fid-info"><span>Cartão nº</span><strong id="fidNumero">••••</strong></div>
+    </div>
+
+    <p id="fidErrorCard" class="fid-error" role="alert" hidden></p>
+
+    <div class="fid-actions">
+      <a class="fid-btn fid-btn-green" href="/#produtos" id="fidComprar">Comprar e usar meu cartão</a>
+      <a class="fid-btn fid-btn-ghost" href="/#produtos">Monte seu kit 🎁</a>
+    </div>
+
+    <div class="fid-how">
+      <h2>Como funciona</h2>
+      <ol>
+        <li>Entre com o Google ou celular.</li>
+        <li>Compre pelo site: o desconto entra sozinho quando você completar 10 pedidos.</li>
+        <li>Comprou pelo WhatsApp? Fale o seu cartão (nº <strong id="fidNumero2">••••</strong>) e a loja soma os carimbos.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="fid-footer">
+  <p>Lygllyz Tabacaria · Aracruz-ES · Venda proibida para menores de 18 anos.</p>
+</footer>
+
+<script type="module" src="js/fidelidade.js"></script>
+</body>
+</html>

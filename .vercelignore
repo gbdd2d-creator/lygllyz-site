@@ -1,6 +1,16 @@
-# Arquivos que NÃO devem ir para o site publicado
+# Arquivos que NÃO vão para o site publicado
 *.pdf
-Screenshot_2.png
+Screenshot_*.png
 README.md
+LICENSE
 imagens reais
 *.zip
+.vercel
+node_modules
+.firebase
+firestore.rules
+lygllyz-tabacaria-firebase-adminsdk-*.json
+*-firebase-adminsdk-*.json
+service-account*.json
+.env
+.env.*

@@ -2,17 +2,61 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lygllyz Tabacaria · Smoke Culture</title>
-  <meta name="description" content="Lygllyz Tabacaria — smoke culture. Sedas, piteiras, bongs, kits e acessórios. Peça pelo WhatsApp." />
+  <meta name="description" content="Lygllyz Tabacaria — smoke culture em Aracruz-ES. Sedas, piteiras, bongs, kits e acessórios com entrega rápida. Peça pelo WhatsApp e ganhe 15% no 11º pedido." />
+  <meta name="theme-color" content="#0d100c" />
+  <link rel="canonical" href="https://lygllyz-tabacaria.vercel.app/" />
 
-  <link rel="icon" href="camaleao-sem-fundo.png" />
+  <!-- preview ao compartilhar (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lygllyz Tabacaria" />
+  <meta property="og:title" content="Lygllyz Tabacaria · Smoke Culture" />
+  <meta property="og:description" content="Sedas, piteiras, bongs, kits e acessórios em Aracruz-ES. Monte seu kit e finalize no WhatsApp. 15% de desconto no 11º pedido 🦎" />
+  <meta property="og:url" content="https://lygllyz-tabacaria.vercel.app/" />
+  <meta property="og:image" content="https://lygllyz-tabacaria.vercel.app/og-lygllyz.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="logo-192.png" />
+  <link rel="apple-touch-icon" href="logo-192.png" />
   <!-- aplica o tema salvo antes da pintura (evita "piscar" de cor) -->
   <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('lygllyz_theme')||'dark');}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Montserrat:wght@700;800;900&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <!-- dados estruturados da loja (Google / busca local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Lygllyz Tabacaria",
+    "description": "Tabacaria em Aracruz-ES: sedas, piteiras, bongs, kits e acessórios. Pedidos pelo site ou WhatsApp.",
+    "url": "https://lygllyz-tabacaria.vercel.app/",
+    "image": "https://lygllyz-tabacaria.vercel.app/og-lygllyz.jpg",
+    "telephone": "+5527988712842",
+    "priceRange": "R$ 5 - R$ 240",
+    "currenciesAccepted": "BRL",
+    "paymentAccepted": "Pix, Dinheiro, Cartão de débito, Cartão de crédito",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Coronel Vicente Peixoto — Centro",
+      "addressLocality": "Aracruz",
+      "addressRegion": "ES",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "10:00",
+      "closes": "20:00"
+    }],
+    "sameAs": ["https://instagram.com/lygllyz_tabacaria"]
+  }
+  </script>
 </head>
 <body>
 
@@ -39,6 +83,7 @@
         <button class="nav-tab is-active" data-view="inicio">Início</button>
         <button class="nav-tab" data-view="produtos">Produtos</button>
         <button class="nav-tab" data-view="loja">A Loja</button>
+        <a class="nav-tab nav-fid" href="fidelidade.html" id="navFidelidade" title="Cartão de fidelidade">Fidelidade 🎁</a>
       </nav>
 
       <div class="cat-menu-wrap">
@@ -85,7 +130,7 @@
         </ul>
       </div>
       <div class="hero-art">
-        <img class="hero-cham" src="camaleao-sem-fundo.png" alt="Mascote Lygllyz" />
+        <img class="hero-cham" src="camaleao-sem-fundo.png" alt="Mascote Lygllyz" width="820" height="820" fetchpriority="high" />
       </div>
     </div>
 
@@ -113,6 +158,24 @@
         <button class="block-link" data-view="produtos">Ver todos →</button>
       </div>
       <div id="promoGrid" class="grid"></div>
+    </section>
+
+    <!-- CARTãO DE FIDELIDADE -->
+    <section class="fid-teaser" aria-label="Cartão de fidelidade">
+      <div class="fid-teaser-tx">
+        <span class="fid-teaser-eyebrow">Smoke Club 🦎</span>
+        <h2 class="section-title">Cartão de fidelidade</h2>
+        <p class="fid-teaser-sub">A cada <strong>10 pedidos</strong>, o <strong>11º sai com 15% de desconto</strong>. Entre com o Google ou celular e o cartão guarda seus carimbos — vale no site e no WhatsApp.</p>
+        <div class="fid-teaser-actions">
+          <a class="btn btn-green" href="fidelidade.html">Abrir meu cartão 🎁</a>
+          <button class="btn btn-ghost" type="button" data-fid-abrir>Como funciona</button>
+        </div>
+      </div>
+      <div class="fid-teaser-card" aria-hidden="true">
+        <span class="ftc-label">Seu cartão</span>
+        <div class="ftc-stamps"><i>🦎</i><i>🦎</i><i>🦎</i><i>🦎</i><i>🦎</i><i>🦎</i><i>🦎</i><i></i><i></i><i></i><b>15%</b></div>
+        <span class="ftc-hint">7 de 10 · faltam 3 pedidos</span>
+      </div>
     </section>
 
     <!-- COMO PEDIR -->
@@ -168,8 +231,8 @@
     <div class="sobre-inner">
       <div class="sobre-art">
         <div class="splash-bg" aria-hidden="true"></div>
-        <img class="sobre-cham theme-dark-only" src="camaleao-fundo-escuro.png" alt="Mascote Lygllyz" />
-        <img class="sobre-cham theme-light-only" src="camaleao-fundo-branco.png" alt="Mascote Lygllyz" />
+        <img class="sobre-cham theme-dark-only" src="mascote-loja.jpg" alt="Mascote Lygllyz" width="560" height="560" loading="lazy" decoding="async" />
+        <img class="sobre-cham theme-light-only" src="mascote-loja.jpg" alt="Mascote Lygllyz" width="560" height="560" loading="lazy" decoding="async" />
       </div>
 
       <div class="sobre-text">
@@ -195,7 +258,7 @@
     <div class="footer-cols">
       <div class="footer-brandcol">
         <a class="footer-brand" href="#" data-view="inicio">
-          <img class="footer-logo" src="camaleao-sem-fundo.png" alt="Lygllyz" />
+          <img class="footer-logo" src="camaleao-sem-fundo.png" alt="Lygllyz" width="820" height="820" loading="lazy" decoding="async" />
           <span class="footer-brand-tx"><strong>LYGLLYZ</strong><span>TABACARIA</span></span>
         </a>
         <p class="footer-tagline">Smoke culture 🦎<br>Aracruz — ES · Venda +18</p>
@@ -206,6 +269,7 @@
         <nav class="footer-links">
           <a href="#grid" data-view="produtos">Produtos</a>
           <a href="#" data-view="loja">A Loja</a>
+          <a href="fidelidade.html">Cartão de fidelidade 🎁</a>
           <a id="footer-whats" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
         </nav>
       </div>
@@ -224,6 +288,7 @@
 
     <p class="footer-graffiti">stay green · stay lygllyz</p>
     <p class="footer-small">© <span id="ano"></span> Lygllyz Tabacaria · Venda proibida para menores de 18 anos.</p>
+    <p class="footer-legal">Ao usar este site você declara ter 18 anos ou mais. O pedido é confirmado pela loja no WhatsApp · <a href="fidelidade.html">Programa de fidelidade</a> · <a href="privacidade.html">Privacidade e termos</a></p>
   </footer>
 
   <!-- ===================== CARRINHO (DRAWER) ===================== -->
@@ -248,7 +313,8 @@
           <strong id="cartTotal">R$ 0,00</strong>
         </div>
         <button id="checkout" class="btn btn-whats" disabled>Finalizar pedido 💬</button>
-        <p class="cart-note">Na próxima etapa você informa entrega e pagamento.<br>🛵 Entrega em Aracruz: R$ 10. Fora de Aracruz: varia conforme a cidade.</p>
+        <label class="cart-taxa">🛵 Taxa de entrega em Aracruz: R$ <input id="cartTaxaAracruz" type="number" inputmode="decimal" min="0" step="1" value="10" aria-label="Taxa de entrega em Aracruz" />
+        <span>Fora de Aracruz: varia conforme a cidade.</span></label>
       </div>
     </div>
 
@@ -289,7 +355,7 @@
         <fieldset class="field">
           <span class="field-label">Região da entrega *</span>
           <div class="opts">
-            <label class="opt"><input type="radio" name="regiao" value="aracruz" checked /> 🏙️ Aracruz (R$ 10)</label>
+            <label class="opt"><input type="radio" name="regiao" value="aracruz" checked /> 🏙️ Aracruz</label>
             <label class="opt"><input type="radio" name="regiao" value="fora" /> 🚚 Fora de Aracruz</label>
           </div>
           <label class="field" id="cidadeWrap" hidden>
@@ -329,7 +395,32 @@
         <div id="checkoutItems"></div>
         <div class="ck-line ck-sub"><span>Subtotal</span><span id="checkoutSubtotal">R$ 0,00</span></div>
         <div class="ck-line ck-frete" id="checkoutFreteRow"><span>🛵 Taxa de entrega</span><span id="checkoutFrete">R$ 0,00</span></div>
+        <div class="ck-line ck-desc" id="checkoutDescRow" hidden><span>🎁 Fidelidade (15% no 11º pedido)</span><span id="checkoutDesc">− R$ 0,00</span></div>
         <div class="checkout-total"><span>Total</span><strong id="checkoutTotal">R$ 0,00</strong></div>
+      </div>
+
+      <!-- Fidelidade: cartão Smoke Club -->
+      <div id="fidBox" class="fid-box">
+        <div id="fidLogado" hidden>
+          <div class="fid-box-row">
+            <div class="fid-box-info">
+              <strong id="fidNome" class="fid-box-nome"></strong>
+              <span id="fidStatus" class="fid-box-status"></span>
+            </div>
+            <button type="button" id="fidSair" class="fid-box-sair">Sair</button>
+          </div>
+          <label class="opt opt-fid" id="fidUsarWrap" hidden>
+            <input type="checkbox" id="f-fid-desconto" checked /> 🎁 Usar os 15% de desconto neste pedido
+          </label>
+        </div>
+        <div id="fidDeslogado">
+          <p class="fid-box-title">Smoke Club 🦎 <span>A cada 10 pedidos, o 11º tem 15% OFF</span></p>
+          <div class="fid-box-actions">
+            <button type="button" id="fidGoogle" class="fid-google">Entrar com Google</button>
+            <a class="fid-entrar" href="fidelidade.html?voltar=carrinho">Entrar com o celular</a>
+          </div>
+          <p class="fid-box-hint">Sem login o pedido é enviado, mas os carimbos só contam com o cartão.</p>
+        </div>
       </div>
 
       <p id="checkoutError" class="checkout-error" hidden></p>
@@ -366,12 +457,27 @@
   <div id="welcomeOverlay" class="modal-overlay welcome-overlay" hidden></div>
   <div id="welcomeModal" class="welcome-modal" hidden role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
     <button id="welcomeClose" class="welcome-close" aria-label="Fechar">✕</button>
-    <img class="welcome-cham" src="camaleao-sem-fundo.png" alt="Mascote Lygllyz" />
+    <img class="welcome-cham" src="camaleao-sem-fundo.png" alt="Mascote Lygllyz" width="820" height="820" />
     <span class="welcome-eyebrow">Smoke Culture 🦎</span>
     <h3 id="welcomeTitle" class="welcome-title">Bem-vindo à <span>Lygllyz</span>!</h3>
     <p class="welcome-text">Sedas, piteiras, bongs, kits e acessórios com preço justo e entrega rápida em Aracruz. Monta teu kit e finaliza no WhatsApp. 💚</p>
     <div class="welcome-actions">
       <button id="welcomeContinue" class="btn btn-green">Continuar</button>
+      <button id="welcomeFidelidade" class="btn btn-ghost" type="button">Cartão fidelidade 🎁</button>
+    </div>
+  </div>
+
+  <!-- ===================== POP-UP DE FIDELIDADE ===================== -->
+  <div id="fidOverlay" class="modal-overlay" hidden></div>
+  <div id="fidModal" class="fid-modal" hidden role="dialog" aria-modal="true" aria-labelledby="fidModalTitle">
+    <button id="fidModalClose" class="welcome-close" aria-label="Fechar">✕</button>
+    <img class="fid-modal-cham" src="logo-192.png" alt="" width="96" height="96" loading="lazy" />
+    <span class="welcome-eyebrow">Smoke Club 🦎</span>
+    <h3 id="fidModalTitle" class="welcome-title">15% no <span>11º pedido</span></h3>
+    <p class="welcome-text">A cada <strong>10 pedidos</strong> que você fizer, o <strong>11º sai com 15% de desconto</strong>. Entre com o Google ou celular para guardar os carimbos — vale no site e no WhatsApp.</p>
+    <div class="welcome-actions">
+      <button id="fidModalGoogle" class="btn btn-green">Entrar com Google</button>
+      <a id="fidModalLink" class="btn btn-ghost" href="fidelidade.html">Entrar com o celular</a>
     </div>
   </div>
 
@@ -390,7 +496,7 @@
     <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.017-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
   </a>
 
-  <script>document.write('<script src="js/config.js?v=' + Date.now() + '"><\/script>');</script>
-  <script src="js/app.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>

@@ -12,7 +12,21 @@
   const catMap = Object.fromEntries(CONFIG.categorias.map((c) => [c.key, c]));
   const findProduct = (id) => CONFIG.produtos.find((p) => p.id === id);
   const esc = (s) =>
-    String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // compara sem acentos/maiúsculas ("macarico" acha "Maçarico")
+  const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+  // campo do celular no checkout (melhora o contato e a ligação com o cartão)
+  if (!document.getElementById("f-telefone")) {
+    const nomeInput = document.getElementById("f-nome");
+    if (nomeInput && nomeInput.parentElement) {
+      const lab = document.createElement("label");
+      lab.className = "field";
+      lab.innerHTML =
+        '<span>Celular / WhatsApp *</span><input id="f-telefone" type="tel" name="telefone" inputmode="tel" autocomplete="tel" placeholder="(27) 99999-9999" required />';
+      nomeInput.parentElement.after(lab);
+    }
+  }
 
   // aplica destaques e promoções definidos no config.js aos produtos
   (CONFIG.destaques || []).forEach((id) => {
@@ -75,11 +89,24 @@
     return i < 0 ? "img/th/" + src : src.slice(0, i) + "/th/" + src.slice(i + 1);
   };
   const thumbFor = (p) => thumbURL(imgFor(p));
+  // versão média (~640px, pasta img/md/) — usada no pop-up e nas miniaturas da galeria
+  const midURL = (src) => {
+    if (!src || src.startsWith("data:")) return src;
+    const i = src.lastIndexOf("/");
+    const dir = i < 0 ? "img/" : src.slice(0, i + 1);
+    const file = i < 0 ? src : src.slice(i + 1);
+    return dir + "md/" + file.replace(/\.[a-z0-9]+$/i, ".jpg");
+  };
 
   // se a miniatura (img/th/) não existe, cai para a imagem original (img/)
-  window.imgFallback = (el) => {
+  window.imgFallback = (el, forcarOriginal) => {
     if (!el || el.dataset.fb) return;
     el.dataset.fb = "1";
+    if (forcarOriginal && el.dataset.src) {
+      el.onerror = null;
+      el.src = el.dataset.src;
+      return;
+    }
     const src = el.getAttribute("src");
     if (!src) return;
     if (src.indexOf("/th/") !== -1) el.setAttribute("src", src.replace("/th/", "/"));
@@ -104,16 +131,35 @@
     $checkout = $("checkout");
 
   /* ---------- TROCA DE VIEW (Produtos / A Loja) ---------- */
-  function showView(view) {
-    document.querySelectorAll(".view").forEach((v) =>
-      v.classList.toggle("is-active", v.dataset.view === view)
+  let currentView = "inicio";
+  function showView(view, opts) {
+    const v = ["inicio", "produtos", "loja"].includes(view) ? view : "inicio";
+    currentView = v;
+    document.querySelectorAll(".view").forEach((s) =>
+      s.classList.toggle("is-active", s.dataset.view === v)
     );
-    document.querySelectorAll(".nav-tab").forEach((b) =>
-      b.classList.toggle("is-active", b.dataset.view === view)
+    document.querySelectorAll(".nav-tab:not(.nav-fid)").forEach((b) =>
+      b.classList.toggle("is-active", b.dataset.view === v)
     );
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (!(opts && opts.noScroll)) window.scrollTo({ top: 0, behavior: "smooth" });
+    if (v === "produtos") renderGrid();
+    // a URL vira compartilhável (#produtos / #loja) e o botão voltar funciona
+    if (!(opts && opts.noHash) && location.hash !== "#" + v) {
+      history.replaceState(null, "", "#" + v);
+    }
   }
-  // só os controles (nav, botões, links) trocam de view — NÃO as <section class="view">
+  // abre a tela conforme a URL (link compartilhado, botão voltar, WhatsApp)
+  function abrirPelaURL() {
+    const h = decodeURIComponent(location.hash.replace(/^#/, ""));
+    if (h.startsWith("produto/")) {
+      showView("produtos", { noScroll: true });
+      openProduct(h.slice(8));
+    } else if (h === "produtos" || h === "loja" || h === "inicio") {
+      showView(h, { noScroll: true });
+    }
+  }
+  window.addEventListener("hashchange", abrirPelaURL);
+  // só os controles (nav, botões, links) trocam de view — NãO as <section class="view">
   document.querySelectorAll("[data-view]:not(.view)").forEach((el) =>
     el.addEventListener("click", (e) => {
       e.preventDefault();
@@ -185,14 +231,14 @@
 
   /* ---------- GRADE DE PRODUTOS ---------- */
   function renderGrid() {
-    const term = search.trim().toLowerCase();
+    const term = norm(search.trim());
     const list = CONFIG.produtos.filter((p) => {
       const okCat = activeCat === "todos" || p.cat === activeCat;
       const okTerm =
         !term ||
-        p.nome.toLowerCase().includes(term) ||
-        (p.desc || "").toLowerCase().includes(term) ||
-        (catMap[p.cat]?.nome || "").toLowerCase().includes(term);
+        norm(p.nome).includes(term) ||
+        norm(p.desc).includes(term) ||
+        norm(catMap[p.cat]?.nome).includes(term);
       return okCat && okTerm;
     });
 
@@ -205,6 +251,9 @@
     $grid.innerHTML = list.map((p, i) => cardHTML(p, i)).join("");
     wireCards($grid);
     revealCards();
+    // mostra quantos itens a busca/categoria encontrou
+    const $count = $("prodCount");
+    if ($count) $count.textContent = list.length;
   }
 
   /* ---------- DESTAQUES + PROMOÇÕES (página inicial) ---------- */
@@ -400,7 +449,11 @@
   function showGalleryImg(i) {
     if (!galleryImgs.length) return;
     galleryIdx = (i + galleryImgs.length) % galleryImgs.length;
-    $("prodImg").src = galleryImgs[galleryIdx];
+    const img = $("prodImg");
+    img.dataset.fb = "";
+    img.dataset.src = galleryImgs[galleryIdx];
+    img.onerror = () => imgFallback(img, true);
+    img.src = midURL(galleryImgs[galleryIdx]);
     $("prodThumbs")
       .querySelectorAll(".prod-thumb")
       .forEach((t, n) => t.classList.toggle("active", n === galleryIdx));
@@ -437,8 +490,12 @@
     $("prodPrev").hidden = !multi;
     $("prodNext").hidden = !multi;
 
-    $("prodImg").src = galleryImgs[0];
-    $("prodImg").alt = p.nome;
+    const img0 = $("prodImg");
+    img0.dataset.fb = "";
+    img0.dataset.src = galleryImgs[0];
+    img0.onerror = () => imgFallback(img0, true);
+    img0.src = midURL(galleryImgs[0]);
+    img0.alt = p.nome;
     $("prodCat").textContent = cat.nome;
     $("prodFlag").hidden = !isNovidade(p);
     $("prodName").textContent = p.nome;
@@ -446,11 +503,18 @@
     $("prodPrice").textContent = fmt(p.preco);
     $prodModal.hidden = false;
     $prodOverlay.hidden = false;
+    // link direto do produto (dá para mandar no WhatsApp/Instagram)
+    if (location.hash !== "#produto/" + id) {
+      history.replaceState(null, "", "#produto/" + encodeURIComponent(id));
+    }
   }
   function closeProduct() {
     $prodModal.hidden = true;
     $prodOverlay.hidden = true;
     currentProductId = null;
+    if (location.hash.startsWith("#produto/")) {
+      history.replaceState(null, "", "#" + currentView);
+    }
   }
 
   /* ---------- CARRINHO ---------- */
@@ -579,7 +643,21 @@
   /* ---------- WHATSAPP ---------- */
   function buildWhatsMessage(d) {
     let msg = "🦎 *NOVO PEDIDO — Lygllyz Tabacaria* 🦎\n\n";
-    msg += `👤 *Cliente:* ${d.nome}\n\n`;
+    msg += `👤 *Cliente:* ${d.nome}\n`;
+    if (d.telefone) msg += `📱 *Celular:* ${d.telefone}\n`;
+    if (d.entrega !== "entrega") msg += `📱 *WhatsApp:* ${d.telefone || "-"}\n\n`;
+    else msg += "\n";
+
+    // Cartão de fidelidade (Smoke Club)
+    if (d.fid) {
+      msg += `🎫 *Cartão fidelidade:* nº ${d.fid.cartao} · ${d.fid.pedidos} pedido(s)`;
+      if (d.fid.codigo) msg += ` · código ${d.fid.codigo}`;
+      msg += "\n";
+      if (d.fid.descontoAplicado) msg += `🎁 *Desconto:* 15% do 11º pedido (fidelidade)\n`;
+      msg += "\n";
+    } else {
+      msg += "🎫 *Cartão fidelidade:* sem login (pedido não soma carimbo)\n\n";
+    }
 
     msg += "🛒 *Itens:*\n";
     cartEntries().forEach((e) => {
@@ -593,6 +671,9 @@
         d.regiao === "aracruz" ? taxaEntrega() : cityPrice(d.cidade) || 0;
     }
     msg += `\n*Subtotal:* ${fmt(sub)}\n`;
+    if (d.desconto > 0) {
+      msg += `🎁 *Desconto fidelidade (15%):* − ${fmt(d.desconto)}\n`;
+    }
 
     if (d.entrega === "entrega") {
       msg += `🛵 *Entrega:* ${d.endereco}, nº ${d.numero}`;
@@ -600,15 +681,19 @@
       msg += "\n";
       if (d.regiao === "aracruz") {
         msg += `🛵 *Taxa de entrega (Aracruz):* ${fmt(frete)}\n`;
+      } else if (d.cidade === "__outra__") {
+        msg += `📍 *Cidade:* outra cidade (frete a combinar)\n`;
+        msg += `🛵 *Taxa de entrega:* combinar no WhatsApp\n`;
       } else {
         msg += `📍 *Cidade:* ${d.cidade}\n`;
         msg += `🛵 *Taxa de entrega (${d.cidade}):* ${fmt(frete)}\n`;
       }
     } else {
       msg += "🏪 *Retirada na loja*\n";
+      msg += `🕒 *Horário da loja:* ${CONFIG.horario || "Seg a Sáb · 10h às 20h"}\n`;
     }
 
-    msg += `*TOTAL: ${fmt(sub + frete)}*\n\n`;
+    msg += `*TOTAL: ${fmt(sub - (d.desconto || 0) + frete)}*\n\n`;
 
     msg += `💳 *Pagamento:* ${d.pagamento}`;
     if (d.pagamento === "Dinheiro" && d.troco) msg += ` — troco para ${d.troco}`;
@@ -621,7 +706,35 @@
   }
   function whatsLink(text) {
     const num = (CONFIG.whatsapp || "").replace(/\D/g, "");
-    return `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
+    // IDs de clique/atribuição aceitos pelo wa.me (ajudam a medir de onde vem o pedido)
+    let extra = "";
+    if (CONFIG.clienteFidelidade) extra += "&id_cliente=" + encodeURIComponent(CONFIG.clienteFidelidade);
+    return `https://wa.me/${num}?text=${encodeURIComponent(text)}${extra}`;
+  }
+
+  /* ---------- ABRIR O WHATSAPP SEM DEPENDER DE POP-UP ----------
+     Em navegador embutido (Instagram/WhatsApp) e com bloqueador de pop-up
+     o window.open falha; nesse caso mostramos o link para o cliente tocar. */
+  function abrirWhats(link) {
+    const w = window.open(link, "_blank");
+    if (w) return true;
+    let box = $("waLinkBox");
+    if (!box) {
+      box = document.createElement("div");
+      box.id = "waLinkBox";
+      box.className = "wa-link-box";
+      box.innerHTML = `<p>Seu pedido está pronto! Toque no botão para abrir o WhatsApp.</p>
+        <a class="btn btn-whats" target="_blank" rel="noopener">Abrir WhatsApp 💬</a>
+        <button class="btn btn-ghost" type="button">Copiar pedido</button>`;
+      document.body.appendChild(box);
+    }
+    box.querySelector("a").href = link;
+    box.querySelector("button").onclick = () => {
+      navigator.clipboard && navigator.clipboard.writeText(decodeURIComponent(link.split("text=")[1].split("&id_cliente")[0]));
+      box.querySelector("button").textContent = "Pedido copiado ✓";
+    };
+    box.classList.add("is-open");
+    return false;
   }
 
   /* ---------- CHECKOUT (etapa dentro do carrinho) ---------- */
@@ -670,12 +783,14 @@
       if (saved.endereco) $("f-endereco").value = saved.endereco;
       if (saved.numero) $("f-numero").value = saved.numero;
       if (saved.complemento) $("f-complemento").value = saved.complemento;
+      if (saved.telefone && $("f-telefone")) $("f-telefone").value = saved.telefone;
     } catch {}
 
     fillCidades();
     toggleEndereco();
     toggleTroco();
     toggleSemNumero();
+    pintarFid();
     showStep("checkout");
     $checkoutForm.scrollTop = 0;
   }
@@ -692,7 +807,12 @@
     const el = $checkoutForm.querySelector('input[name="pagamento"]:checked');
     return el ? el.value : "Pix";
   }
-  const taxaEntrega = () => Number(CONFIG.taxaEntrega) || 0;
+  // taxa de Aracruz: padrão do config, ajustável no carrinho (cliente vê o valor real)
+  const taxaEntrega = () => {
+    const inp = $("cartTaxaAracruz");
+    const v = inp ? parseFloat(String(inp.value).replace(",", ".")) : NaN;
+    return Number.isFinite(v) && v >= 0 ? v : Number(CONFIG.taxaEntrega) || 0;
+  };
   const fretesFora = Array.isArray(CONFIG.fretesFora) ? CONFIG.fretesFora : [];
   function getRegiao() {
     const el = $checkoutForm.querySelector('input[name="regiao"]:checked');
@@ -700,6 +820,7 @@
   }
   const getCidade = () => $("f-cidade").value;
   function cityPrice(nome) {
+    if (nome === "__outra__") return 0; // frete combinado no WhatsApp
     const c = fretesFora.find((f) => f.nome === nome);
     return c ? Number(c.preco) : null;
   }
@@ -711,25 +832,45 @@
     return c ? cityPrice(c) : null;
   }
 
+  /* ---------- DESCONTO DO CARTÃO (15% no 11º pedido) ---------- */
+  function descontoFidelidade() {
+    if (!fidState || !fidState.descontoDisponivel) return 0;
+    const usar = $("f-fid-desconto");
+    if (!usar || !usar.checked) return 0;
+    return Math.round(cartTotal() * (Number(fidState.desconto) || 15)) / 100;
+  }
+
   function updateCheckoutTotals() {
     const sub = cartTotal();
     $("checkoutSubtotal").textContent = fmt(sub);
+    const desc = descontoFidelidade();
+    const descRow = $("checkoutDescRow");
+    if (descRow) {
+      descRow.hidden = desc <= 0;
+      if (desc > 0) $("checkoutDesc").textContent = "− " + fmt(desc);
+    }
     const f = freteValor();
     const row = $("checkoutFreteRow");
-    if (f === 0) {
+    const total = sub - desc;
+    if (f === 0 && getEntrega() === "entrega") {
+      // fora de Aracruz com "outra cidade": frete a combinar
+      row.hidden = false;
+      $("checkoutFrete").textContent = "A combinar";
+      $checkoutTotal.textContent = fmt(total) + " + entrega";
+    } else if (f === 0) {
       // retirada na loja
       row.hidden = true;
-      $checkoutTotal.textContent = fmt(sub);
+      $checkoutTotal.textContent = fmt(total);
     } else if (f === null) {
       // fora de Aracruz, ainda sem cidade escolhida
       row.hidden = false;
       $("checkoutFrete").textContent = "Selecione a cidade";
-      $checkoutTotal.textContent = fmt(sub) + " + entrega";
+      $checkoutTotal.textContent = fmt(total) + " + entrega";
     } else {
       // Aracruz
       row.hidden = false;
       $("checkoutFrete").textContent = fmt(f);
-      $checkoutTotal.textContent = fmt(sub + f);
+      $checkoutTotal.textContent = fmt(total + f);
     }
   }
   function fillCidades() {
@@ -741,6 +882,11 @@
       o.textContent = `${f.nome} — ${fmt(Number(f.preco))}`;
       sel.appendChild(o);
     });
+    // cidade fora da lista não trava o pedido: combina o frete no WhatsApp
+    const outra = document.createElement("option");
+    outra.value = "__outra__";
+    outra.textContent = "Outra cidade — combinar frete no WhatsApp";
+    sel.appendChild(outra);
   }
   function toggleRegiao() {
     $("cidadeWrap").hidden = !(getEntrega() === "entrega" && getRegiao() === "fora");
@@ -760,11 +906,12 @@
     if (chk) num.value = "";
   }
 
-  function submitOrder(ev) {
+  async function submitOrder(ev) {
     ev.preventDefault();
     const semNumero = $("f-semnumero").checked;
     const d = {
       nome: $("f-nome").value.trim(),
+      telefone: $("f-telefone") ? $("f-telefone").value.trim() : "",
       entrega: getEntrega(),
       regiao: getRegiao(),
       cidade: getCidade(),
@@ -778,6 +925,8 @@
 
     // validação
     if (!d.nome) return showError("Por favor, informe seu nome.");
+    if (!d.telefone || d.telefone.replace(/\D/g, "").length < 10)
+      return showError("Informe seu celular com DDD para a loja confirmar o pedido.");
     if (d.entrega === "entrega" && !d.endereco)
       return showError("Informe a rua e o bairro da entrega.");
     if (d.entrega === "entrega" && !d.numero)
@@ -792,6 +941,7 @@
         SAVE_KEY,
         JSON.stringify({
           nome: d.nome,
+          telefone: d.telefone,
           endereco: d.endereco,
           numero: semNumero ? "" : d.numero,
           complemento: d.complemento,
@@ -799,13 +949,194 @@
       );
     } catch {}
 
-    window.open(whatsLink(buildWhatsMessage(d)), "_blank");
+    const btn = $checkoutForm.querySelector('button[type="submit"]');
+    d.desconto = descontoFidelidade();
+    d.fid = null;
+
+    if (fidUser) {
+      // registra o pedido no cartão (servidor): reserva o desconto e devolve o código
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = "Registrando no seu cartão…";
+      }
+      try {
+        const res = await fidApi("POST", {
+          usarDesconto: d.desconto > 0,
+          resumo: cartEntries().map((e) => `${e.q}x ${e.p.nome}`).join(", ").slice(0, 500),
+        });
+        fidState = res;
+        d.fid = {
+          cartao: res.cartao,
+          pedidos: res.pedidos,
+          codigo: res.codigo,
+          descontoAplicado: res.descontoAplicado,
+        };
+        if (!res.descontoAplicado) d.desconto = 0; // segurança: servidor não liberou
+      } catch (e) {
+        // não trava o pedido: avisa e segue pelo WhatsApp sem carimbo
+        d.fid = null;
+        d.desconto = 0;
+        showError("Seu pedido será enviado, mas não conseguimos somar no cartão agora. A loja soma pelo WhatsApp.");
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "Enviar pedido no WhatsApp 💬";
+        }
+      }
+    }
+
+    abrirWhats(whatsLink(buildWhatsMessage(d)));
     backToItems();
     closeCart();
+    pintarFid();
   }
   function showError(msg) {
     $checkoutError.textContent = msg;
     $checkoutError.hidden = false;
+  }
+
+  /* ---------- FIDELIDADE (Smoke Club) ---------- */
+  let fidState = null; // cartão do cliente logado (vem de /api/fidelidade)
+  let fidUser = null; // usuário do Firebase
+
+  // carrega o Firebase só quando o navegador estiver livre
+  const fidLib = () => import("./firebase-config.js");
+
+  // token do Firebase (identifica o cliente no servidor)
+  let _fidSdk = null;
+  async function fidSdk() {
+    if (_fidSdk) return _fidSdk;
+    const [{ initializeApp }, auth] = await Promise.all([
+      import("https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js"),
+      import("https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js"),
+    ]);
+    const { FIREBASE } = await fidLib();
+    const app = initializeApp(FIREBASE, "lygllyz");
+    _fidSdk = { auth, getAuth: auth.getAuth(app) };
+    return _fidSdk;
+  }
+
+  async function fidToken() {
+    if (!fidUser) return null;
+    const { getAuth } = await fidSdk();
+    try {
+      return await fidUser.getIdToken();
+    } catch {
+      return null;
+    }
+  }
+
+  async function fidApi(method, body) {
+    const token = await fidToken();
+    if (!token) throw new Error("Faça login para usar o cartão.");
+    const res = await fetch("/api/fidelidade", {
+      method,
+      headers: { "Content-Type": "application/json", Authorization: "Bearer " + token },
+      body: method === "POST" ? JSON.stringify(body || {}) : undefined,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || "Falha ao falar com a loja.");
+    return data;
+  }
+
+  async function fidLoginGoogle() {
+    try {
+      const { loginGoogle } = await fidLib();
+      await loginGoogle();
+    } catch (e) {
+      if (e && /popup-closed|cancelled/.test(e.code || "")) return;
+      // se a janela do Google não abrir, manda para a página do cartão
+      location.href = "fidelidade.html?voltar=carrinho";
+    }
+  }
+
+  async function pintarFid() {
+    const box = $("fidBox");
+    if (!box) return;
+    const logado = !!fidUser;
+    $("fidLogado").hidden = !logado;
+    $("fidDeslogado").hidden = logado;
+    if (!logado) return;
+
+    const nome = (fidUser.displayName || fidUser.phoneNumber || "Cliente").split(" ")[0];
+    $("fidNome").textContent = "Cartão nº " + (fidState ? fidState.cartao : "••••") + " · " + nome;
+    if (!fidState) {
+      $("fidStatus").textContent = "Carregando seu cartão…";
+      return;
+    }
+    const ciclo = fidState.ciclo || 10;
+    $("fidStatus").textContent = fidState.descontoDisponivel
+      ? "🎁 Seu 15% está liberado neste pedido!"
+      : `${fidState.carimbos} de ${ciclo} carimbos · faltam ${Math.max(0, ciclo - fidState.carimbos)} pedido(s) para o 15%`;
+    const wrap = $("fidUsarWrap");
+    wrap.hidden = !fidState.descontoDisponivel;
+    if (fidState.descontoDisponivel) $("f-fid-desconto").checked = true;
+    updateCheckoutTotals();
+  }
+
+  async function fidAtualizar() {
+    if (!fidUser) {
+      fidState = null;
+      pintarFid();
+      return;
+    }
+    try {
+      fidState = await fidApi("GET");
+    } catch {
+      fidState = null;
+    }
+    pintarFid();
+  }
+
+  const $fidModal = $("fidModal"),
+    $fidOverlay = $("fidOverlay");
+  function abrirFidModal() {
+    if (!$fidModal) return;
+    $fidModal.hidden = false;
+    $fidOverlay.hidden = false;
+  }
+  function fecharFidModal() {
+    if (!$fidModal) return;
+    $fidModal.hidden = true;
+    $fidOverlay.hidden = true;
+  }
+
+  function wireFidelidade() {
+    $("fidGoogle") && $("fidGoogle").addEventListener("click", fidLoginGoogle);
+    $("fidModalGoogle") && $("fidModalGoogle").addEventListener("click", async () => {
+      await fidLoginGoogle();
+      fecharFidModal();
+    });
+    $("fidSair") &&
+      $("fidSair").addEventListener("click", async () => {
+        try {
+          const { logout } = await fidLib();
+          await logout();
+        } catch {}
+      });
+    document.querySelectorAll("[data-fid-abrir]").forEach((b) => b.addEventListener("click", abrirFidModal));
+    $fidOverlay && $fidOverlay.addEventListener("click", fecharFidModal);
+    $("welcomeFidelidade") &&
+      $("welcomeFidelidade").addEventListener("click", () => {
+        $("welcomeModal").hidden = true;
+        $("welcomeOverlay").hidden = true;
+        abrirFidModal();
+      });
+    $("fidModalClose") && $("fidModalClose").addEventListener("click", fecharFidModal);
+    $("f-fid-desconto") && $("f-fid-desconto").addEventListener("change", updateCheckoutTotals);
+
+    // observa o login e carrega o cartão (idle: não pesa o primeiro carregamento)
+    fidLib()
+      .then(({ firebasePronto, observarLogin }) => {
+        if (!firebasePronto()) return;
+        if ("requestIdleCallback" in window) requestIdleCallback(() => observarLogin(cb), { timeout: 4000 });
+        else setTimeout(() => observarLogin(cb), 2500);
+      })
+      .catch(() => {});
+    function cb(user) {
+      fidUser = user;
+      fidAtualizar();
+    }
   }
 
   /* ---------- CONTATO ---------- */
@@ -869,6 +1200,7 @@
     .querySelectorAll('input[name="regiao"]')
     .forEach((r) => r.addEventListener("change", toggleRegiao));
   $("f-cidade").addEventListener("change", updateCheckoutTotals);
+  $("cartTaxaAracruz") && $("cartTaxaAracruz").addEventListener("input", updateCheckoutTotals);
   $("f-semnumero").addEventListener("change", toggleSemNumero);
 
   // pop-up de produto
@@ -897,41 +1229,8 @@
     renderGrid();
   });
 
-  /* ---------- TRAVA ANTI-ZOOM NO MOBILE (segurança p/ iOS Safari) ----------
-     O iOS ignora "user-scalable=no" e em alguns casos o touch-action do CSS.
-     Aqui bloqueamos: (1) zoom por toque-duplo rápido, (2) zoom por pinça
-     (2+ dedos) e (3) os gestos nativos de zoom do WebKit. O toque/scroll
-     normal de um dedo continua funcionando. */
-
-  // (1) toque-duplo rápido (< 350ms) — o clique do toque único segue normal
-  let lastTouchEnd = 0;
-  document.addEventListener(
-    "touchend",
-    (e) => {
-      const now = Date.now();
-      if (now - lastTouchEnd <= 350) e.preventDefault();
-      lastTouchEnd = now;
-    },
-    { passive: false }
-  );
-
-  // (2) pinça: cancela só o movimento com 2+ dedos (pinça de zoom).
-  // OBS: e.scale só existe no Safari/iOS — no Android é undefined, então
-  // NÃO podemos usar "e.scale !== 1" como condição (bloquearia todo o scroll
-  // de um dedo no Android). Aqui só barramos quando há mais de um toque.
-  document.addEventListener(
-    "touchmove",
-    (e) => {
-      if (e.touches.length > 1 || (typeof e.scale === "number" && e.scale !== 1))
-        e.preventDefault();
-    },
-    { passive: false }
-  );
-
-  // (3) gestos nativos de zoom do WebKit (Safari iOS)
-  ["gesturestart", "gesturechange", "gestureend"].forEach((evt) =>
-    document.addEventListener(evt, (e) => e.preventDefault())
-  );
+  /* O zoom da página fica liberado (acessibilidade). Os campos usam 16px
+     no CSS para o iOS não dar zoom sozinho ao focar. */
 
   /* ---------- TEMA CLARO / ESCURO ---------- */
   const themeBtn = $("themeToggle");
@@ -970,7 +1269,8 @@
     } catch (e) {}
 
     // mostra se nunca viu OU se já passou 1h desde a última vez
-    if (Date.now() - lastSeen >= UMA_HORA) {
+    // (não atrapalha quando o cliente chega por um link de produto)
+    if (Date.now() - lastSeen >= UMA_HORA && !location.hash.startsWith("#produto/")) {
       openWelcome();
       try {
         localStorage.setItem(WELCOME_KEY, String(Date.now()));
@@ -979,11 +1279,32 @@
 
     $("welcomeClose").addEventListener("click", closeWelcome);
     $welcomeOverlay.addEventListener("click", closeWelcome);
-    $("welcomeContinue").addEventListener("click", closeWelcome);
+    $("welcomeContinue").addEventListener("click", () => {
+      closeWelcome();
+      abrirFidModal();
+    });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeWelcome();
     });
   }
+
+  /* ---------- PROMO DO CARTÃO (uma vez por visita, depois de 12s) ---------- */
+  try {
+    if (!sessionStorage.getItem("lyg_fid_nudge")) {
+      setTimeout(() => {
+        const modalFechado =
+          $("fidModal").hidden &&
+          $("prodModal").hidden &&
+          $("welcomeModal").hidden &&
+          !$cart.classList.contains("is-open") &&
+          $checkoutForm.hidden;
+        if (modalFechado && !fidUser) {
+          abrirFidModal();
+          sessionStorage.setItem("lyg_fid_nudge", "1");
+        }
+      }, 12000);
+    }
+  } catch (e) {}
 
   // atalho "Ver tudo" da seção de categorias
   const catAllBtn = document.querySelector("[data-cat-all]");
@@ -1013,11 +1334,16 @@
   /* ---------- INIT ---------- */
   const $prodCount = $("prodCount");
   if ($prodCount) $prodCount.textContent = CONFIG.produtos.length;
+  if ($("cartTaxaAracruz") && CONFIG.taxaEntrega != null) $("cartTaxaAracruz").value = CONFIG.taxaEntrega;
   renderTabs();
   renderFooterCats();
   renderDestaques();
   renderPromos();
-  renderGrid();
   renderCart();
   fillContact();
+  wireFidelidade();
+  // a grade de produtos só é montada quando a pessoa abre "Produtos"
+  // (ganho grande no primeiro carregamento) ou se a URL pedir
+  abrirPelaURL();
+  if (currentView === "produtos") renderGrid();
 })();
