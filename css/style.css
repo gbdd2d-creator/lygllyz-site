@@ -784,7 +784,7 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
 .welcome-close:hover{color:var(--green);transform:rotate(90deg)}
 /* o atributo de tamanho da imagem (820x820) era usado como largura e estourava o pop-up:
    aqui a largura vem da regra e a altura acompanha a proporção */
-.welcome-cham{width:120px;height:auto;max-width:40%;aspect-ratio:1/1;object-fit:contain;margin:0 auto .5rem;filter:drop-shadow(0 12px 26px rgba(70,214,44,.4));animation:float 5.5s ease-in-out infinite}
+.welcome-cham{width:120px;height:120px;aspect-ratio:1/1;object-fit:contain;margin:0 auto .5rem;filter:drop-shadow(0 12px 26px rgba(70,214,44,.4));animation:float 5.5s ease-in-out infinite}
 .welcome-modal{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(70,214,44,.5) transparent}
 .welcome-modal::-webkit-scrollbar{width:6px}
 .welcome-modal::-webkit-scrollbar-thumb{background:rgba(70,214,44,.45);border-radius:999px}
