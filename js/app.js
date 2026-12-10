@@ -389,7 +389,10 @@
       )
       .join("");
     host.querySelectorAll(".cat-tile").forEach((b) =>
-      b.addEventListener("click", () => selectCategory(b.dataset.cat))
+      b.addEventListener("click", () => {
+        showView("produtos");
+        selectCategory(b.dataset.cat);
+      })
     );
   }
   function renderCatMenu() {
@@ -1241,6 +1244,16 @@ let currentQty = 1;
     set("footer-whats", (el) => {
       el.href = whatsLink("Olá, Lygllyz Tabacaria! 👋");
     });
+    set("footer-maps", (el) => {
+      el.href =
+        "https://www.google.com/maps/search/?api=1&query=" +
+        encodeURIComponent(CONFIG.endereco || "Lygllyz Tabacaria Aracruz");
+    });
+    set("footer-insta", (el) => {
+      const h = (CONFIG.instagram || "").replace(/^@/, "");
+      el.href = "https://instagram.com/" + h;
+    });
+    set("footer-horario", (el) => (el.textContent = CONFIG.horario || ""));
     const freteTxt = fmt(Number(CONFIG.taxaEntrega) || 0);
     const ship = $("cartShipHint");
     if (ship) ship.textContent = freteTxt;
@@ -1412,7 +1425,10 @@ let currentQty = 1;
   // atalho "Ver tudo" da seção de categorias
   const catAllBtn = document.querySelector("[data-cat-all]");
   if (catAllBtn)
-    catAllBtn.addEventListener("click", () => selectCategory("todos"));
+    catAllBtn.addEventListener("click", () => {
+      showView("produtos");
+      selectCategory("todos");
+    });
 
   // menu de categorias (ícone de 3 pontos no topo)
   const $catMenuBtn = $("catMenuBtn");
@@ -1438,6 +1454,7 @@ let currentQty = 1;
   const $prodCount = $("prodCount");
   if ($prodCount) $prodCount.textContent = CONFIG.produtos.filter((p) => !p.esgotado).length;
   renderTabs();
+  renderCatTiles();
   renderFooterCats();
   renderDestaques();
   renderPromos();

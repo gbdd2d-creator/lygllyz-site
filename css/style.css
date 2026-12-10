@@ -973,6 +973,16 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
   padding:.4rem .2rem;transition:color .2s,transform .2s;
 }
 .block-link:hover{color:var(--purple-soft);transform:translateX(2px)}
+.block-sub{color:var(--muted);font-size:.85rem;margin-top:.2rem}
+
+/* trilho de categorias na home */
+#catTiles{
+  display:flex;gap:.8rem;overflow-x:auto;padding:0 1.2rem 1rem;
+  scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--green-deep) transparent;
+}
+#catTiles .cat-tile{flex:0 0 150px;scroll-snap-align:start}
+#catTiles::-webkit-scrollbar{height:6px}
+#catTiles::-webkit-scrollbar-thumb{background:var(--green-deep);border-radius:999px}
 
 /* ---- COMPRE POR CATEGORIA ---- */
 .cats{max-width:var(--maxw);margin:3.2rem auto 0;padding:0}
@@ -1010,6 +1020,10 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
 .pay-badges{display:flex;flex-wrap:wrap;gap:.4rem}
 .pay-badges span{font-size:.72rem;font-weight:700;color:var(--text);background:rgba(255,255,255,.05);border:1px solid rgba(70,214,44,.25);border-radius:6px;padding:.28rem .55rem}
 .footer-secure{color:var(--muted);font-size:.78rem;margin-top:.85rem}
+.footer-contact{display:flex;flex-direction:column;gap:.35rem;margin-top:.9rem}
+.footer-contact a{color:var(--muted);font-size:.82rem;transition:.2s}
+.footer-contact a:hover{color:var(--green-bright);transform:translateX(2px)}
+.footer-hours{color:var(--muted);font-size:.76rem;margin-top:.5rem}
 
 /* ---- TEMA CLARO ---- */
 [data-theme="light"] .cat-tile{background:linear-gradient(180deg,rgba(31,138,19,.07),#ffffff);border-color:rgba(31,138,19,.2)}
