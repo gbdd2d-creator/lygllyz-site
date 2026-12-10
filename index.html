@@ -28,7 +28,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="preload" as="image" href="img/md/bandeja-sadhu-poster.jpg" />
+  <link rel="preload" as="image" href="img/md/banner-neon.jpg" media="(min-width:521px)" />
+  <link rel="preload" as="image" href="img/md/novidades-neon.jpg" media="(max-width:520px)" />
   <!-- dados estruturados da loja (Google / busca local) -->
   <script type="application/ld+json">
   {
@@ -134,14 +135,12 @@
         </ul>
       </div>
       <div class="hero-art">
-        <div class="hero-slider" aria-label="Promoções Lygllyz">
-          <a class="hero-slide is-active" href="#produto/ban-sadhu-retangular" aria-label="Ver Bandejas SADHU">
-            <img src="img/md/bandeja-sadhu-poster.jpg" alt="Bandejas SADHU — várias estampas" width="512" height="640" fetchpriority="high" />
-          </a>
-          <a class="hero-slide" href="#produto/kit-rdz" aria-label="Ver Mini Kit RDZ" aria-hidden="true" tabindex="-1">
-            <img src="img/md/kit-rdz-poster.jpg" alt="Mini Kit RDZ — completo e compacto" width="512" height="640" loading="lazy" />
-          </a>
-        </div>
+        <a class="hero-banner" href="#produtos" aria-label="Novidades da semana: ver catálogo">
+          <picture>
+            <source media="(max-width:520px)" srcset="img/md/novidades-neon.jpg" />
+            <img src="img/md/banner-neon.jpg" alt="Novidades Lygllyz já disponíveis no site" width="1200" height="450" fetchpriority="high" decoding="async" />
+          </picture>
+        </a>
       </div>
     </div>
 
@@ -163,6 +162,27 @@
         <button class="block-link" data-cat-all>Ver tudo →</button>
       </div>
       <div id="catTiles" class="cat-tiles"></div>
+    </section>
+
+    <!-- CAMPANHAS DA SEMANA -->
+    <section class="campanhas" aria-label="Campanhas da semana">
+      <div class="block-head">
+        <div>
+          <h2 class="section-title">Campanhas da semana</h2>
+          <p class="block-sub">Ofertas que estão rolando agora</p>
+        </div>
+        <button class="block-link" data-view="produtos">Ver promoções →</button>
+      </div>
+      <div class="campanhas-rail">
+        <a class="campanha" href="#produto/ban-sadhu-retangular" aria-label="Ver Bandejas SADHU">
+          <img src="img/md/bandeja-sadhu-poster.jpg" alt="Bandejas SADHU — várias estampas" width="512" height="640" loading="lazy" decoding="async" />
+          <span class="campanha-nm">Bandejas SADHU <span>Ver produto →</span></span>
+        </a>
+        <a class="campanha" href="#produto/kit-rdz" aria-label="Ver Mini Kit RDZ">
+          <img src="img/md/kit-rdz-poster.jpg" alt="Mini Kit RDZ — completo e compacto" width="512" height="640" loading="lazy" decoding="async" />
+          <span class="campanha-nm">Mini Kit RDZ <span>Ver produto →</span></span>
+        </a>
+      </div>
     </section>
 
     <!-- DESTAQUES -->
@@ -224,20 +244,6 @@
           <p>Informe entrega e pagamento e <strong>envie o pedido</strong> com 1 toque.</p>
         </div>
       </div>
-    </section>
-
-    <!-- BANNER DE NOVIDADES -->
-    <section class="novidades-banner" aria-label="Novidades Lygllyz">
-      <div class="novidades-banner-head">
-        <span class="novidades-banner-kicker">Novidades da semana</span>
-        <a class="novidades-banner-more" href="#produtos">Ver catálogo →</a>
-      </div>
-      <a class="novidades-banner-link" href="#produtos" aria-label="Ver novidades no catálogo">
-        <picture>
-          <source media="(max-width:520px)" srcset="img/md/novidades-neon.jpg" />
-          <img src="img/md/banner-neon.jpg" alt="Novidades Lygllyz: já disponíveis no site" width="1200" height="450" loading="lazy" decoding="async" />
-        </picture>
-      </a>
     </section>
   </section>
 

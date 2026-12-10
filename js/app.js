@@ -1463,67 +1463,6 @@ let currentQty = 1;
   renderLojaInfo();
   wireFidelidade();
 
-  /* ---------- HERO: alterna os pôsteres (com indicadores e pausa) ---------- */
-  (function heroSlider() {
-    const slider = document.querySelector(".hero-slider");
-    const slides = [...document.querySelectorAll(".hero-slide")];
-    if (!slider || slides.length < 2) return;
-    const reduce =
-      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    const dots = document.createElement("div");
-    dots.className = "hero-dots";
-    slides.forEach((_, i) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "hero-dot" + (i === 0 ? " is-active" : "");
-      b.setAttribute("aria-label", "Ver promoção " + (i + 1));
-      b.addEventListener("click", () => {
-        show(i);
-        start();
-      });
-      dots.appendChild(b);
-    });
-    slider.appendChild(dots);
-
-    let idx = 0;
-    let timer = null;
-    let paused = false;
-
-    function show(n) {
-      idx = (n + slides.length) % slides.length;
-      slides.forEach((s, i) => {
-        const on = i === idx;
-        s.classList.toggle("is-active", on);
-        s.setAttribute("aria-hidden", on ? "false" : "true");
-        s.tabIndex = on ? 0 : -1;
-      });
-      [...dots.children].forEach((d, i) => {
-        d.classList.toggle("is-active", i === idx);
-        d.setAttribute("aria-current", i === idx ? "true" : "false");
-      });
-    }
-    function stop() {
-      if (timer) clearInterval(timer);
-      timer = null;
-    }
-    function start() {
-      stop();
-      if (reduce) return;
-      timer = setInterval(() => {
-        if (!document.hidden && !paused && currentView === "inicio") show(idx + 1);
-      }, 4500);
-    }
-
-    slider.addEventListener("mouseenter", () => (paused = true));
-    slider.addEventListener("mouseleave", () => (paused = false));
-    slider.addEventListener("focusin", () => (paused = true));
-    slider.addEventListener("focusout", () => (paused = false));
-
-    show(0);
-    start();
-  })();
-
   // a grade de produtos só é montada quando a pessoa abre "Produtos"
   // (ganho grande no primeiro carregamento) ou se a URL pedir
   abrirPelaURL();
