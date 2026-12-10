@@ -30,6 +30,9 @@
 }
 
 .perfil-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.2rem 0}
+.perfil-card{margin:1.1rem 0}
+.perfil-card .fid-card-head{margin-bottom:.4rem}
+.perfil-card .fid-progress{margin-top:.6rem}
 .perfil-cols{display:grid;grid-template-columns:1.1fr .9fr;gap:1.1rem;align-items:start}
 .perfil-block h2{font-size:1.05rem;margin-bottom:.8rem;color:var(--text)}
 

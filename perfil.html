@@ -20,7 +20,7 @@
     <span><strong>LYGLLYZ</strong><small>TABACARIA</small></span>
   </a>
   <nav class="perfil-topnav" aria-label="Atalhos da conta">
-    <a class="fid-back" href="fidelidade.html">Meu cartão</a>
+    <a class="fid-back" href="#perfilCartao">Meu cartão</a>
     <a class="fid-back" href="/#produtos">Comprar</a>
     <button id="perfilSair" class="fid-back" type="button" hidden>Sair</button>
   </nav>
@@ -45,6 +45,18 @@
         Entrar com Google
       </button>
     </div>
+
+    <details class="fid-phone" id="perfilPhoneBox">
+      <summary>Prefere entrar com o celular? 📱</summary>
+      <p class="fid-hint">Vamos mandar um código por SMS. Não é cobrado nada.</p>
+      <form id="perfilPhoneForm" class="fid-form">
+        <label>Seu número com DDD
+          <input id="perfilPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(27) 99999-9999" required />
+        </label>
+        <div id="perfilRecaptcha" class="fid-recaptcha"></div>
+        <button type="submit" class="fid-btn fid-btn-green">Receber código</button>
+      </form>
+    </details>
     <p class="fid-hint">Ao entrar, você concorda com as <a href="privacidade.html">regras e privacidade</a>.</p>
   </section>
 
@@ -74,12 +86,38 @@
       <div class="fid-info"><span>Cartão</span><strong id="perfilCartao">••••</strong></div>
     </div>
 
+    <section id="perfilCartao" class="fid-card perfil-card" aria-label="Cartão Smoke Club">
+      <div class="fid-card-head">
+        <div>
+          <span class="fid-eyebrow">Smoke Club</span>
+          <h2 class="fid-title">Meu cartão <span>+15% no 11º</span></h2>
+        </div>
+      </div>
+      <div class="fid-progress">
+        <div class="fid-row">
+          <div>
+            <span class="fid-label">Carimbos neste cartão</span>
+            <strong id="perfilCartaoCount" class="fid-big">0 / 10</strong>
+          </div>
+          <div class="fid-disc" id="perfilCartaoDisc" hidden>🎁 15% disponível!</div>
+        </div>
+        <div id="perfilStamps" class="fid-stamps" aria-label="Carimbos"></div>
+        <p class="fid-hint" id="perfilCartaoNext">Faltam 10 pedidos para o próximo desconto.</p>
+      </div>
+      <div class="fid-info-row">
+        <div class="fid-info"><span>Pedido com desconto</span><strong id="perfilCartaoPedido">#11</strong></div>
+        <div class="fid-info"><span>Total de pedidos</span><strong id="perfilCartaoTotal">0</strong></div>
+        <div class="fid-info"><span>Cartão nº</span><strong id="perfilCartaoNumero">••••</strong></div>
+      </div>
+      <p class="fid-hint">A cada 10 pedidos confirmados, o 11º tem 15% de desconto. O desconto entra automaticamente no carrinho quando estiver disponível.</p>
+    </section>
+
     <div class="perfil-cols">
       <section class="fid-card perfil-block">
         <h2>Meus pedidos</h2>
         <div id="perfilPedidosList" class="perfil-pedidos"></div>
         <p id="perfilPedidosVazio" class="fid-hint" hidden>Nenhum pedido ainda. Quando você comprar pelo site, ele aparece aqui.</p>
-        <a class="fid-btn fid-btn-ghost perfil-full" href="fidelidade.html">Ver cartão completo 🎫</a>
+
       </section>
 
       <section class="fid-card perfil-block">
@@ -99,7 +137,6 @@
         </form>
         <div class="perfil-actions">
           <a class="fid-btn fid-btn-ghost" href="/#produtos">Comprar</a>
-          <a class="fid-btn fid-btn-ghost" href="fidelidade.html">Meu cartão</a>
         </div>
       </section>
     </div>

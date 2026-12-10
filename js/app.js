@@ -1063,7 +1063,7 @@
     } catch (e) {
       if (e && /popup-closed|cancelled/.test(e.code || "")) return;
       // se a janela do Google não abrir, manda para a página do cartão
-      location.href = "fidelidade.html?voltar=carrinho";
+      location.href = "perfil.html";
     }
   }
 
