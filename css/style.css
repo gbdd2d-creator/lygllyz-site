@@ -300,7 +300,7 @@ a.fid-box-sair{color:var(--green-bright)}
 .ck-desc span:last-child{color:var(--green-bright);font-weight:700}
 
 .fid-modal{position:fixed;z-index:71;left:50%;top:50%;transform:translate(-50%,-50%);width:min(430px,92vw);background:linear-gradient(180deg,var(--bg-800),var(--bg-900));border:1px solid rgba(155,48,255,.45);border-radius:22px;padding:2rem 1.5rem 1.6rem;text-align:center;box-shadow:var(--shadow);max-height:90vh;overflow:auto}
-.fid-modal-cham{width:84px;margin:0 auto .6rem}
+.fid-modal-cham{display:block;width:min(250px,78%);height:auto;margin:0 auto .7rem;filter:drop-shadow(0 10px 30px rgba(70,214,44,.16))}
 .fid-modal .welcome-actions{display:grid;gap:.6rem;width:100%}
 .fid-modal .welcome-actions .btn{width:100%}
 /* taxa configurável no carrinho (entrega em Aracruz) */
