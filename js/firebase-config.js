@@ -6,12 +6,13 @@
    ===================================================================== */
 
 export const FIREBASE = {
-  apiKey: "COLE_AQUI_API_KEY",
+  apiKey: "AIzaSyAM7Dlqu5Pa1vK21flclKy-MA4tn06NSPA",
   authDomain: "lygllyz-tabacaria.firebaseapp.com",
   projectId: "lygllyz-tabacaria",
   storageBucket: "lygllyz-tabacaria.firebasestorage.app",
   messagingSenderId: "439728313846",
-  appId: "COLE_AQUI_APP_ID",
+  appId: "1:439728313846:web:5c082d1b2712443251a3d7",
+  measurementId: "G-748WXLDSTC",
 };
 
 /* Caminho da página do cartão de fidelidade */
