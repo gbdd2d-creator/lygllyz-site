@@ -28,6 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="preload" as="image" href="img/md/bandeja-sadhu-poster.jpg" />
   <!-- dados estruturados da loja (Google / busca local) -->
   <script type="application/ld+json">
   {
@@ -54,7 +55,9 @@
       "opens": "10:00",
       "closes": "20:00"
     }],
-    "sameAs": ["https://instagram.com/lygllyz_tabacaria"]
+    "sameAs": ["https://instagram.com/lygllyz_tabacaria"],
+    "areaServed": { "@type": "City", "name": "Aracruz" },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Lygllyz+Tabacaria+Aracruz"
   }
   </script>
 </head>
@@ -150,20 +153,6 @@
       <div class="benefit"><span class="bn-ic">💬</span><div class="bn-tx"><strong>Atendimento real</strong><span>direto no WhatsApp</span></div></div>
     </section>
 
-    <!-- BANNER DE NOVIDADES -->
-    <section class="novidades-banner" aria-label="Novidades Lygllyz">
-      <div class="novidades-banner-head">
-        <span class="novidades-banner-kicker">Novidades da semana</span>
-        <a class="novidades-banner-more" href="#produtos">Ver catálogo →</a>
-      </div>
-      <a class="novidades-banner-link" href="#produtos" aria-label="Ver novidades no catálogo">
-        <picture>
-          <source media="(max-width:520px)" srcset="img/md/novidades-neon.jpg" />
-          <img src="img/md/banner-neon.jpg" alt="Novidades Lygllyz: já disponíveis no site" width="1200" height="450" loading="lazy" decoding="async" />
-        </picture>
-      </a>
-    </section>
-
     <!-- DESTAQUES -->
     <section class="showcase" aria-label="Destaques">
       <div class="block-head">
@@ -224,6 +213,20 @@
         </div>
       </div>
     </section>
+
+    <!-- BANNER DE NOVIDADES -->
+    <section class="novidades-banner" aria-label="Novidades Lygllyz">
+      <div class="novidades-banner-head">
+        <span class="novidades-banner-kicker">Novidades da semana</span>
+        <a class="novidades-banner-more" href="#produtos">Ver catálogo →</a>
+      </div>
+      <a class="novidades-banner-link" href="#produtos" aria-label="Ver novidades no catálogo">
+        <picture>
+          <source media="(max-width:520px)" srcset="img/md/novidades-neon.jpg" />
+          <img src="img/md/banner-neon.jpg" alt="Novidades Lygllyz: já disponíveis no site" width="1200" height="450" loading="lazy" decoding="async" />
+        </picture>
+      </a>
+    </section>
   </section>
 
   <!-- ===================== VIEW: PRODUTOS ===================== -->
@@ -267,6 +270,7 @@
           <li><span class="ci-emoji">✉️</span> <div class="ci-body"><span class="ci-label">E-mail</span><a id="link-email" href="#">email</a></div></li>
           <li><span class="ci-emoji">📸</span> <div class="ci-body"><span class="ci-label">Instagram</span><a id="link-insta" href="#" target="_blank" rel="noopener">instagram</a></div></li>
           <li><span class="ci-emoji">📍</span> <div class="ci-body"><span class="ci-label">Endereço</span><span id="txt-endereco">endereço</span></div></li>
+          <li><span class="ci-emoji">🗺️</span> <div class="ci-body"><span class="ci-label">Como chegar</span><a id="link-mapa" href="#" target="_blank" rel="noopener">Ver no Google Maps</a></div></li>
           <li><span class="ci-emoji">🕒</span> <div class="ci-body"><span class="ci-label">Horário</span><span id="txt-horario">horário</span></div></li>
         </ul>
 
@@ -404,12 +408,13 @@
 
       <div class="cart-footer">
         <div class="cart-total">
-          <span>Total</span>
+          <span>Subtotal</span>
           <strong id="cartTotal">R$ 0,00</strong>
         </div>
+        <p class="cart-ship-hint">🛵 Aracruz: <b id="cartShipHint">R$ 10,00</b> · Fora de Aracruz: varia por cidade · 🏪 Retirada grátis</p>
         <button id="checkout" class="btn btn-whats" disabled>Finalizar pedido 💬</button>
-        <label class="cart-taxa">🛵 Taxa de entrega em Aracruz: R$ <input id="cartTaxaAracruz" type="number" inputmode="decimal" min="0" step="1" value="10" aria-label="Taxa de entrega em Aracruz" />
-        <span>Fora de Aracruz: varia conforme a cidade.</span></label>
+        <button type="button" id="cartContinue" class="cart-continue">Continuar comprando</button>
+        <p class="cart-secure">🔒 Pedido seguro pelo WhatsApp · Venda +18</p>
       </div>
     </div>
 
@@ -533,7 +538,7 @@
     <button id="prodClose" class="prod-close" aria-label="Fechar">✕</button>
     <div class="prod-media">
       <button id="prodPrev" class="prod-nav prod-prev" aria-label="Foto anterior" hidden>‹</button>
-      <div class="prod-main"><img id="prodImg" src="" alt="" /></div>
+      <div class="prod-main"><img id="prodImg" src="" alt="" decoding="async" /></div>
       <button id="prodNext" class="prod-nav prod-next" aria-label="Próxima foto" hidden>›</button>
       <div id="prodThumbs" class="prod-thumbs" hidden></div>
     </div>
@@ -544,9 +549,22 @@
       </div>
       <h3 id="prodName" class="prod-name"></h3>
       <p id="prodDesc" class="prod-desc"></p>
+      <p class="prod-delivery">🛵 Entrega em Aracruz <strong id="prodFrete">R$ 10,00</strong> · 🏪 Retirada grátis</p>
+      <div class="prod-qty-row">
+        <span class="prod-qty-label">Quantidade</span>
+        <div class="prod-qty">
+          <button type="button" id="prodQtyMinus" aria-label="Diminuir quantidade">−</button>
+          <span id="prodQty">1</span>
+          <button type="button" id="prodQtyPlus" aria-label="Aumentar quantidade">+</button>
+        </div>
+      </div>
       <div class="prod-foot">
         <span id="prodPrice" class="prod-price"></span>
         <button id="prodAdd" class="btn btn-green">Adicionar ao carrinho 🛒</button>
+      </div>
+      <div id="prodRelatedWrap" class="prod-related" hidden>
+        <h4>Combina com</h4>
+        <div id="prodRelated" class="prod-related-list"></div>
       </div>
     </div>
   </div>
@@ -597,7 +615,7 @@
   <!-- Atalhos rápidos no celular -->
   <nav class="mobile-bar" aria-label="Atalhos rápidos">
     <button type="button" data-view="produtos">Produtos</button>
-    <button type="button" data-view="atacado">Atacado</button>
+    <a href="perfil.html">Perfil</a>
     <a id="barWhats" href="#" target="_blank" rel="noopener">WhatsApp</a>
   </nav>
 

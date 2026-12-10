@@ -235,7 +235,8 @@
   /* ---------- GRADE DE PRODUTOS ---------- */
   function renderGrid() {
     const term = norm(search.trim());
-    const list = CONFIG.produtos.filter((p) => {
+    const list = ordered().filter((p) => {
+      if (p.esgotado) return false;
       const okCat = activeCat === "todos" || p.cat === activeCat;
       const okTerm =
         !term ||
@@ -263,9 +264,9 @@
   function renderDestaques() {
     const host = $("destaqueGrid");
     if (!host) return;
-    const list = CONFIG.produtos
-      .filter((p) => p.destaque || isNovidade(p))
-      .slice(0, 8);
+    const list = ordered()
+      .filter((p) => !p.esgotado && (p.destaque || isNovidade(p)))
+      .slice(0, 6);
     host.innerHTML = list.map((p, i) => cardHTML(p, i)).join("");
     wireCards(host);
     revealCards();
@@ -274,15 +275,19 @@
     const host = $("promoGrid"),
       section = $("promoSection");
     if (!host) return;
-    const list = CONFIG.produtos.filter((p) => p.precoDe && p.precoDe > p.preco);
+    const list = ordered().filter((p) => !p.esgotado && p.precoDe && p.precoDe > p.preco);
     if (section) section.hidden = list.length === 0;
     host.innerHTML = list.map((p, i) => cardHTML(p, i)).join("");
     wireCards(host);
     revealCards();
   }
 
-  /* produto é "novidade" se a descrição mencionar (case-insensitive) */
-  const isNovidade = (p) => /novidade/i.test(p.desc || "");
+  /* produto é "novidade" quando o admin marca ou quando a descrição menciona */
+  const isNovidade = (p) => (p.novo !== undefined ? !!p.novo : /novidade/i.test(p.desc || ""));
+  const ordered = () =>
+    [...CONFIG.produtos].sort(
+      (a, b) => Number(a.ordem ?? 9999) - Number(b.ordem ?? 9999)
+    );
 
   /* revela os cards conforme entram na tela (IntersectionObserver) */
   let cardObserver = null;
@@ -351,7 +356,9 @@
   /* ---------- CATEGORIAS EM DESTAQUE + ATALHOS ---------- */
   function categoryCounts() {
     const counts = {};
-    CONFIG.produtos.forEach((p) => (counts[p.cat] = (counts[p.cat] || 0) + 1));
+    CONFIG.produtos.forEach((p) => {
+      if (!p.esgotado) counts[p.cat] = (counts[p.cat] || 0) + 1;
+    });
     return counts;
   }
   function selectCategory(key) {
@@ -449,6 +456,7 @@
   const $prodModal = $("prodModal"),
     $prodOverlay = $("prodOverlay");
   let currentProductId = null;
+let currentQty = 1;
 
   let galleryImgs = [];
   let galleryIdx = 0;
@@ -504,10 +512,16 @@
     img0.src = midURL(galleryImgs[0]);
     img0.alt = p.nome;
     $("prodCat").textContent = cat.nome;
-    $("prodFlag").hidden = !isNovidade(p);
+    $("prodFlag").hidden = !(isNovidade(p) || p.esgotado);
+    $("prodFlag").textContent = p.esgotado ? "Esgotado" : "Novidade";
     $("prodName").textContent = p.nome;
     $("prodDesc").textContent = p.desc || "Sem descrição.";
     $("prodPrice").textContent = fmt(p.preco);
+    currentQty = 1;
+    $("prodQty").textContent = "1";
+    $("prodAdd").disabled = !!p.esgotado;
+    $("prodAdd").textContent = p.esgotado ? "Esgotado" : "Adicionar ao carrinho 🛒";
+    renderRelated(p);
     $prodModal.hidden = false;
     $prodOverlay.hidden = false;
     // link direto do produto (dá para mandar no WhatsApp/Instagram)
@@ -524,6 +538,28 @@
     }
   }
 
+  function renderRelated(p) {
+    const wrap = $("prodRelatedWrap");
+    const box = $("prodRelated");
+    if (!wrap || !box) return;
+    const list = ordered()
+      .filter((x) => x.cat === p.cat && x.id !== p.id && !x.esgotado)
+      .slice(0, 3);
+    wrap.hidden = list.length === 0;
+    box.innerHTML = list
+      .map(
+        (x) => `<button type="button" class="prod-rel-item" data-rel="${x.id}">
+          <img src="${thumbFor(x)}" alt="" loading="lazy" decoding="async" onerror="imgFallback(this)">
+          <span>${esc(x.nome)}</span>
+          <strong>${fmt(x.preco)}</strong>
+        </button>`
+      )
+      .join("");
+    box.querySelectorAll("[data-rel]").forEach((b) =>
+      b.addEventListener("click", () => openProduct(b.dataset.rel))
+    );
+  }
+
   /* ---------- CARRINHO ---------- */
   function loadCart() {
     try {
@@ -535,8 +571,8 @@
   const saveCart = () =>
     localStorage.setItem("lygllyz_cart", JSON.stringify(cart));
 
-  function addToCart(id) {
-    cart[id] = (cart[id] || 0) + 1;
+  function addToCart(id, qty = 1) {
+    cart[id] = (cart[id] || 0) + qty;
     saveCart();
     renderCart();
     flashCount();
@@ -815,11 +851,7 @@
     return el ? el.value : "Pix";
   }
   // taxa de Aracruz: padrão do config, ajustável no carrinho (cliente vê o valor real)
-  const taxaEntrega = () => {
-    const inp = $("cartTaxaAracruz");
-    const v = inp ? parseFloat(String(inp.value).replace(",", ".")) : NaN;
-    return Number.isFinite(v) && v >= 0 ? v : Number(CONFIG.taxaEntrega) || 0;
-  };
+  const taxaEntrega = () => Number(CONFIG.taxaEntrega) || 0;
   const fretesFora = Array.isArray(CONFIG.fretesFora) ? CONFIG.fretesFora : [];
   function getRegiao() {
     const el = $checkoutForm.querySelector('input[name="regiao"]:checked');
@@ -1178,6 +1210,11 @@
       el.textContent = CONFIG.instagram;
     });
     set("txt-endereco", (el) => (el.textContent = CONFIG.endereco));
+    set("link-mapa", (el) => {
+      el.href =
+        "https://www.google.com/maps/search/?api=1&query=" +
+        encodeURIComponent(CONFIG.endereco || "Lygllyz Tabacaria Aracruz");
+    });
     set("txt-horario", (el) => (el.textContent = CONFIG.horario));
     set("btn-duvida", (el) => {
       el.href = whatsLink(
@@ -1204,6 +1241,11 @@
     set("footer-whats", (el) => {
       el.href = whatsLink("Olá, Lygllyz Tabacaria! 👋");
     });
+    const freteTxt = fmt(Number(CONFIG.taxaEntrega) || 0);
+    const ship = $("cartShipHint");
+    if (ship) ship.textContent = freteTxt;
+    const pf = $("prodFrete");
+    if (pf) pf.textContent = freteTxt;
     const ano = $("ano");
     if (ano) ano.textContent = new Date().getFullYear();
   }
@@ -1237,6 +1279,7 @@
     openCart();
   });
   $("cartClose").addEventListener("click", closeCart);
+  $("cartContinue") && $("cartContinue").addEventListener("click", closeCart);
   $cartOverlay.addEventListener("click", closeCart);
 
   // carrinho -> etapa de finalização (dentro do mesmo carrinho)
@@ -1253,7 +1296,6 @@
     .querySelectorAll('input[name="regiao"]')
     .forEach((r) => r.addEventListener("change", toggleRegiao));
   $("f-cidade").addEventListener("change", updateCheckoutTotals);
-  $("cartTaxaAracruz") && $("cartTaxaAracruz").addEventListener("input", updateCheckoutTotals);
   $("f-semnumero").addEventListener("change", toggleSemNumero);
 
   // pop-up de produto
@@ -1261,8 +1303,16 @@
   $prodOverlay.addEventListener("click", closeProduct);
   $("prodPrev").addEventListener("click", () => showGalleryImg(galleryIdx - 1));
   $("prodNext").addEventListener("click", () => showGalleryImg(galleryIdx + 1));
+  $("prodQtyMinus").addEventListener("click", () => {
+    currentQty = Math.max(1, currentQty - 1);
+    $("prodQty").textContent = currentQty;
+  });
+  $("prodQtyPlus").addEventListener("click", () => {
+    currentQty = Math.min(99, currentQty + 1);
+    $("prodQty").textContent = currentQty;
+  });
   $("prodAdd").addEventListener("click", () => {
-    if (currentProductId) addToCart(currentProductId);
+    if (currentProductId) addToCart(currentProductId, currentQty);
     closeProduct();
   });
 
@@ -1386,8 +1436,7 @@
 
   /* ---------- INIT ---------- */
   const $prodCount = $("prodCount");
-  if ($prodCount) $prodCount.textContent = CONFIG.produtos.length;
-  if ($("cartTaxaAracruz") && CONFIG.taxaEntrega != null) $("cartTaxaAracruz").value = CONFIG.taxaEntrega;
+  if ($prodCount) $prodCount.textContent = CONFIG.produtos.filter((p) => !p.esgotado).length;
   renderTabs();
   renderFooterCats();
   renderDestaques();

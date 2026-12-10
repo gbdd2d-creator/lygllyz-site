@@ -1273,6 +1273,34 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
 [data-theme="light"] .mobile-bar{background:rgba(255,255,255,.97);border-top-color:rgba(31,138,19,.2)}
 [data-theme="light"] .mobile-bar button{color:var(--text);border-color:rgba(31,138,19,.25)}
 
+/* produto: quantidade, entrega e relacionados */
+.prod-delivery{font-size:.78rem;color:var(--muted);line-height:1.45}
+.prod-delivery strong{color:var(--green-bright)}
+.prod-qty-row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.prod-qty-label{font-size:.68rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.prod-qty{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(70,214,44,.25);border-radius:999px;padding:.25rem}
+.prod-qty button{width:32px;height:32px;border-radius:50%;border:none;background:rgba(70,214,44,.14);color:var(--green-bright);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;line-height:1;transition:.2s}
+.prod-qty button:hover{background:rgba(70,214,44,.25)}
+.prod-qty span{min-width:24px;text-align:center;font-weight:800;color:var(--text)}
+.prod-foot .btn:disabled{opacity:.5;cursor:not-allowed}
+.prod-related{border-top:1px dashed rgba(123,237,90,.18);padding-top:.8rem;margin-top:.2rem}
+.prod-related h4{font-size:.68rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.prod-related-list{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.prod-rel-item{background:rgba(255,255,255,.04);border:1px solid rgba(70,214,44,.16);border-radius:10px;padding:.35rem;color:var(--text);text-align:left;cursor:pointer;font-family:inherit;transition:.2s}
+.prod-rel-item:hover{border-color:var(--green)}
+.prod-rel-item img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;margin-bottom:.3rem}
+.prod-rel-item span{display:block;font-size:.66rem;line-height:1.2;height:2.4em;overflow:hidden}
+.prod-rel-item strong{font-size:.72rem;color:var(--green-bright)}
+
+/* carrinho: subtotal, entrega e segurança */
+.cart-ship-hint{font-size:.76rem;color:var(--muted);margin:-.3rem 0 .9rem;line-height:1.4}
+.cart-ship-hint b{color:var(--green-bright)}
+.cart-continue{width:100%;background:none;border:none;color:var(--muted);font-family:inherit;font-size:.78rem;text-decoration:underline;cursor:pointer;margin-top:.7rem}
+.cart-continue:hover{color:var(--text)}
+.cart-secure{font-size:.7rem;color:var(--muted);text-align:center;margin-top:.6rem;opacity:.85}
+[data-theme="light"] .prod-qty{background:#fff;border-color:rgba(31,138,19,.25)}
+[data-theme="light"] .prod-rel-item{background:#fff;border-color:rgba(31,138,19,.18)}
+
 /* ======================================================================
    A LOJA — depoimentos + entrega e pagamento
    ====================================================================== */
