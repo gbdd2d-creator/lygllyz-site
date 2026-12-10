@@ -26,7 +26,7 @@
   <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('lygllyz_theme')||'dark');}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Montserrat:wght@700;800;900&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Rubik+Wet+Paint&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <!-- dados estruturados da loja (Google / busca local) -->
   <script type="application/ld+json">
@@ -83,6 +83,7 @@
         <button class="nav-tab is-active" data-view="inicio">Início</button>
         <button class="nav-tab" data-view="produtos">Produtos</button>
         <button class="nav-tab" data-view="loja">A Loja</button>
+        <button class="nav-tab" data-view="atacado">Atacado</button>
         <a class="nav-tab nav-fid" href="fidelidade.html" id="navFidelidade" title="Cartão de fidelidade">Fidelidade 🎁</a>
       </nav>
 
@@ -130,7 +131,14 @@
         </ul>
       </div>
       <div class="hero-art">
-        <img class="hero-cham" src="camaleao-sem-fundo.png" alt="Mascote Lygllyz" width="820" height="820" fetchpriority="high" />
+        <div class="hero-slider" aria-label="Promoções Lygllyz">
+          <a class="hero-slide is-active" href="#produto/ban-sadhu-retangular" aria-label="Ver Bandejas SADHU">
+            <img src="img/md/bandeja-sadhu-poster.jpg" alt="Bandejas SADHU — várias estampas" width="512" height="640" fetchpriority="high" />
+          </a>
+          <a class="hero-slide" href="#produto/kit-rdz" aria-label="Ver Mini Kit RDZ" aria-hidden="true" tabindex="-1">
+            <img src="img/md/kit-rdz-poster.jpg" alt="Mini Kit RDZ — completo e compacto" width="512" height="640" loading="lazy" />
+          </a>
+        </div>
       </div>
     </div>
 
@@ -140,6 +148,20 @@
       <div class="benefit"><span class="bn-ic">🏷️</span><div class="bn-tx"><strong>Preço justo</strong><span>sem enrolação</span></div></div>
       <div class="benefit"><span class="bn-ic">🛵</span><div class="bn-tx"><strong>Entrega rápida</strong><span>Aracruz e região</span></div></div>
       <div class="benefit"><span class="bn-ic">💬</span><div class="bn-tx"><strong>Atendimento real</strong><span>direto no WhatsApp</span></div></div>
+    </section>
+
+    <!-- BANNER DE NOVIDADES -->
+    <section class="novidades-banner" aria-label="Novidades Lygllyz">
+      <div class="novidades-banner-head">
+        <span class="novidades-banner-kicker">Novidades da semana</span>
+        <a class="novidades-banner-more" href="#produtos">Ver catálogo →</a>
+      </div>
+      <a class="novidades-banner-link" href="#produtos" aria-label="Ver novidades no catálogo">
+        <picture>
+          <source media="(max-width:520px)" srcset="img/md/novidades-neon.jpg" />
+          <img src="img/md/banner-neon.jpg" alt="Novidades Lygllyz: já disponíveis no site" width="1200" height="450" loading="lazy" decoding="async" />
+        </picture>
+      </a>
     </section>
 
     <!-- DESTAQUES -->
@@ -251,6 +273,78 @@
         <a id="btn-duvida" class="btn btn-green" href="#" target="_blank" rel="noopener">Tirar dúvida no WhatsApp 💬</a>
       </div>
     </div>
+
+    <div class="loja-extra">
+      <section class="loja-block" aria-labelledby="depoimentosTitle">
+        <h3 id="depoimentosTitle" class="loja-block-title">Depoimentos</h3>
+        <p class="loja-block-sub">Quem já comprou na Lygllyz</p>
+        <div class="depoimentos">
+          <blockquote class="depoimento">
+            <p>“Atendimento rápido e produto de qualidade. Virei cliente fiel.”</p>
+            <footer>Lucas M. · Aracruz</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <p>“Montei meu kit completo e chegou tudo certinho. Recomendo.”</p>
+            <footer>Bia R. · Centro</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <p>“Preço justo e entrega tranquila. Já é minha tabacaria do dia a dia.”</p>
+            <footer>Rafael S. · Praia do Sahy</footer>
+          </blockquote>
+        </div>
+        <a id="btn-depoimento" class="loja-block-link" href="#" target="_blank" rel="noopener">Deixar meu depoimento no WhatsApp →</a>
+      </section>
+
+      <section class="loja-block" aria-labelledby="entregaTitle">
+        <h3 id="entregaTitle" class="loja-block-title">Entrega e pagamento</h3>
+        <p class="loja-block-sub">Como funciona o pedido</p>
+        <ul class="entrega-list">
+          <li>
+            <strong>Entrega em Aracruz</strong>
+            <span>Taxa de <b id="entregaTaxa">R$ 10,00</b> · pedidos combinados no WhatsApp</span>
+          </li>
+          <li>
+            <strong>Retirada na loja</strong>
+            <span>Grátis · <span id="entregaHorario">Seg a Sáb · 10h às 20h</span></span>
+          </li>
+          <li>
+            <strong>Fora de Aracruz</strong>
+            <span>Frete por localidade — veja a tabela abaixo</span>
+          </li>
+          <li>
+            <strong>Pagamento</strong>
+            <span>Pix, dinheiro, cartão de débito e crédito</span>
+          </li>
+        </ul>
+        <details class="frete-details">
+          <summary>Ver fretes por localidade</summary>
+          <ul id="freteList" class="frete-list"></ul>
+        </details>
+        <p class="entrega-hint">A loja confirma disponibilidade, frete e prazo no WhatsApp antes de finalizar. Venda +18.</p>
+        <a id="btn-entrega" class="btn btn-green entrega-cta" href="#" target="_blank" rel="noopener">Pedir no WhatsApp 💬</a>
+      </section>
+    </div>
+  </section>
+
+  <!-- ===================== VIEW: ATACADO ===================== -->
+  <section class="view view-atacado" data-view="atacado">
+    <div class="atacado-wrap">
+      <span class="hero-eyebrow">Atacado · Encomendas</span>
+      <h2 class="section-title">Atacado Lygllyz</h2>
+      <p class="atacado-sub">Em breve você vai poder fazer <strong>pedidos por encomenda no atacado</strong> direto por aqui.</p>
+
+      <div class="atacado-card">
+        <span class="atacado-badge">Em breve</span>
+        <p>Estamos montando o catálogo de atacado junto com nossos fornecedores. Assim que estiver tudo certo, esta página vai mostrar os produtos, as quantidades mínimas e os preços especiais para revenda.</p>
+        <ul class="atacado-list">
+          <li><span>📦</span> Catálogo de atacado em preparação</li>
+          <li><span>🤝</span> Condições especiais para revendedores</li>
+          <li><span>📲</span> Pedidos por encomenda direto com a loja</li>
+        </ul>
+        <p class="atacado-hint">Enquanto o catálogo não chega, chama a loja no WhatsApp pra tirar dúvidas ou adiantar seu pedido.</p>
+        <a id="btn-atacado" class="btn btn-green" href="#" target="_blank" rel="noopener">Falar com a loja no WhatsApp 💬</a>
+      </div>
+    </div>
   </section>
 
   <!-- ===================== FOOTER ===================== -->
@@ -269,6 +363,7 @@
         <nav class="footer-links">
           <a href="#grid" data-view="produtos">Produtos</a>
           <a href="#" data-view="loja">A Loja</a>
+          <a href="#" data-view="atacado">Atacado</a>
           <a href="fidelidade.html">Cartão de fidelidade 🎁</a>
           <a id="footer-whats" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
         </nav>
@@ -495,6 +590,13 @@
   <a id="floatWhats" class="float-whats" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.017-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
   </a>
+
+  <!-- Atalhos rápidos no celular -->
+  <nav class="mobile-bar" aria-label="Atalhos rápidos">
+    <button type="button" data-view="produtos">Produtos</button>
+    <button type="button" data-view="atacado">Atacado</button>
+    <a id="barWhats" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
 
   <script src="js/config.js" defer></script>
   <script src="js/app.js" defer></script>

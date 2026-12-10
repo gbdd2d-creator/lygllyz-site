@@ -3,6 +3,7 @@
 Screenshot_*.png
 README.md
 LICENSE
+server.js
 imagens reais
 *.zip
 .vercel

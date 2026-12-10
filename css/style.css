@@ -15,7 +15,7 @@
   --bg-700:#1b2117;
   --panel:rgba(70,214,44,.06);
   --text:#eaf5e6;
-  --muted:#9bb394;
+  --muted:#aec7a6;
   --whats:#25d366;
   --radius:16px;
   --shadow:0 18px 50px rgba(0,0,0,.55);
@@ -129,10 +129,11 @@ img{max-width:100%;display:block}
 /* ---------- HERO (estilo LYGLLYZ OUTLET — texto à esquerda, mascote à direita) ---------- */
 .hero{
   max-width:var(--maxw);margin:0 auto;padding:3rem 1.2rem 2rem;position:relative;
-  display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;text-align:left;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,3vw,2.6rem);align-items:center;text-align:left;
 }
 .hero-splash{position:absolute;top:-4%;right:-2%;width:520px;height:520px;max-width:90vw;background:radial-gradient(circle,rgba(70,214,44,.22),transparent 62%);filter:blur(12px);z-index:-1}
 .hero-text{position:relative;z-index:1}
+.hero-text,.hero-art{min-width:0}
 .hero-eyebrow{
   display:inline-block;font-family:"Bricolage Grotesque",system-ui,sans-serif;
   font-weight:800;font-size:.74rem;letter-spacing:3px;text-transform:uppercase;
@@ -140,7 +141,7 @@ img{max-width:100%;display:block}
 }
 .hero-title{
   font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;
-  line-height:1.04;letter-spacing:-1px;font-size:clamp(2rem,5.4vw,3.9rem);color:var(--text);
+  line-height:1.04;letter-spacing:-1px;font-size:clamp(2rem,4.8vw,3.9rem);color:var(--text);
 }
 .hero-title .hero-line{display:block;white-space:nowrap}
 /* em telas bem estreitas, permite quebra pra não cortar o texto */
@@ -156,6 +157,10 @@ img{max-width:100%;display:block}
 .hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.6rem}
 .hero-art{position:relative;display:grid;place-items:center;min-height:240px}
 .hero-cham{width:min(420px,94%);height:auto;aspect-ratio:1/1;object-fit:contain;margin:0;filter:drop-shadow(0 18px 40px rgba(70,214,44,.4));animation:float 5.5s ease-in-out infinite}
+.hero-slider{position:relative;width:min(390px,92%);aspect-ratio:4/5;border-radius:20px}
+.hero-slide{position:absolute;inset:0;display:block;border-radius:20px;opacity:0;transform:scale(.97);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1);pointer-events:none;text-decoration:none;will-change:opacity,transform}
+.hero-slide.is-active{opacity:1;transform:none;pointer-events:auto}
+.hero-slide img{display:block;width:100%;height:100%;object-fit:cover;border-radius:20px;border:1px solid rgba(123,237,90,.28);box-shadow:0 22px 55px rgba(0,0,0,.55),0 0 38px rgba(70,214,44,.16)}
 @keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-16px) rotate(1.5deg)}}
 
 /* ---------- BOTÕES ---------- */
@@ -222,7 +227,7 @@ img{max-width:100%;display:block}
 
 /* ---------- FOOTER ---------- */
 .site-footer{text-align:center;padding:3rem 1.2rem;border-top:1px solid rgba(70,214,44,.2);margin-top:2rem}
-.footer-graffiti{font-family:"Permanent Marker",cursive;color:var(--green-bright);font-size:1.4rem;letter-spacing:1px}
+.footer-graffiti{font-family:"Rubik Wet Paint",cursive;color:var(--green-bright);font-size:1.4rem;letter-spacing:1px}
 .footer-small{color:var(--muted);font-size:.8rem;margin-top:.6rem}
 .footer-legal{color:var(--muted);font-size:.72rem;margin-top:.55rem;opacity:.85}
 .footer-legal a{color:var(--green-bright);text-decoration:underline}
@@ -526,6 +531,7 @@ body::after{
 /* ---- HERO mais compacto e intencional ---- */
 .hero{padding:2.2rem 1.2rem 1.4rem}
 .hero-cham{width:min(300px,62vw);margin-bottom:-.6rem}
+.hero-slider{width:min(360px,100%);margin:0 auto}
 .wordmark{margin-top:-.8rem}
 .hero-tagline{
   color:var(--text);opacity:.92;margin:1rem auto 0;max-width:560px;
@@ -606,7 +612,7 @@ body::after{
 .sobre-inner::after{
   content:"LYGLLYZ";position:absolute;top:-15px;left:34px;width:160px;height:36px;z-index:3;
   display:flex;align-items:center;justify-content:center;
-  font-family:"Permanent Marker",cursive;font-size:1.1rem;letter-spacing:1px;line-height:1;
+  font-family:"Rubik Wet Paint",cursive;font-size:1.1rem;letter-spacing:1px;line-height:1;
   color:var(--ink);transform:rotate(-3deg);transform-origin:center;pointer-events:none;
 }
 
@@ -642,6 +648,7 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
   .tabs{position:static;backdrop-filter:none;margin-bottom:1.1rem}
   .hero-badges li{font-size:.76rem;padding:.38rem .7rem}
   .hero-cham{width:min(240px,58vw)}
+  .hero-slider{width:min(280px,100%)}
   .main-nav{order:3;margin-left:0;width:100%;justify-content:center;gap:.4rem}
   .nav-tab{padding:.36rem .95rem;font-size:.72rem}
   .header-inner{flex-wrap:wrap;justify-content:space-between;row-gap:.4rem}
@@ -756,7 +763,7 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
 }
 
 /* ---- FONTE DOS NÚMEROS/VALORES — geométrica e redonda (estilo Gotham Black) ---- */
-:root{--num-font:"Montserrat",system-ui,sans-serif}
+:root{--num-font:"Plus Jakarta Sans",system-ui,sans-serif}
 .card-price,.prod-price,.cart-total strong,.checkout-total strong,
 .cart-item .ci-price,.checkout-summary .ck-line span:last-child,
 .checkout-summary .checkout-total strong,.ci-qty span,.cart-count,
@@ -1090,4 +1097,227 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
   .cat-menu-btn{justify-content:center}
   .nav-tab{padding:.32rem .85rem;font-size:.7rem}
   .main-nav{gap:.35rem}
+}
+
+/* ======================================================================
+   ATACADO — pedidos por encomenda (em breve)
+   ====================================================================== */
+.atacado-wrap{max-width:760px;margin:0 auto;padding:3rem 1.2rem 4rem;text-align:center}
+.atacado-sub{color:var(--muted);font-size:1.05rem;line-height:1.55;max-width:52ch;margin:.9rem auto 1.8rem}
+.atacado-card{position:relative;text-align:left;background:linear-gradient(180deg,var(--bg-800),var(--bg-900));border:1px solid rgba(123,237,90,.22);border-radius:22px;padding:2rem 1.5rem;box-shadow:var(--shadow)}
+.atacado-badge{display:inline-block;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--ink);background:var(--green-bright);border-radius:999px;padding:.35rem .8rem;margin-bottom:1rem;box-shadow:2px 2px 0 var(--ink)}
+.atacado-card p{color:var(--muted);line-height:1.6}
+.atacado-list{list-style:none;display:grid;gap:.65rem;margin:1.2rem 0}
+.atacado-list li{display:flex;align-items:center;gap:.6rem;color:var(--text);font-weight:600;font-size:.95rem;background:var(--panel);border:1px solid rgba(123,237,90,.16);border-radius:12px;padding:.7rem .9rem}
+.atacado-list li span{font-size:1.05rem;line-height:1}
+.atacado-hint{margin:1.1rem 0 1.2rem;font-size:.9rem}
+.atacado-card .btn{width:100%}
+[data-theme="light"] .atacado-card{background:#fff;border-color:rgba(31,138,19,.2)}
+[data-theme="light"] .atacado-list li{background:rgba(31,138,19,.05);border-color:rgba(31,138,19,.16)}
+
+/* ======================================================================
+   MELHORIAS DE DESIGN — legibilidade, cards, mobile e carrossel
+   ====================================================================== */
+
+/* cards: nome e descrição em no máximo 2 linhas (alinha a grade) */
+.card-name{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  overflow:hidden;min-height:2.4em;
+}
+.card-desc{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  overflow:hidden;min-height:2.9em;line-height:1.45;
+}
+.card-prices{align-items:flex-start}
+.card-price{font-size:1.34rem;font-weight:800}
+.card-add{width:44px;height:44px;border-radius:14px}
+
+/* carrossel do hero: indicadores + pausa no hover/foco */
+.hero-art{padding-bottom:1.5rem}
+.hero-dots{
+  position:absolute;left:50%;bottom:-1.35rem;transform:translateX(-50%);
+  display:flex;align-items:center;gap:.4rem;z-index:4;
+}
+.hero-dot{
+  width:9px;height:9px;padding:0;border:none;border-radius:999px;cursor:pointer;
+  background:rgba(234,245,230,.3);
+  transition:width .25s ease,background .25s ease,box-shadow .25s ease;
+}
+.hero-dot:hover{background:rgba(234,245,230,.6)}
+.hero-dot.is-active{width:24px;background:var(--green);box-shadow:0 0 12px rgba(70,214,44,.55)}
+[data-theme="light"] .hero-dot{background:rgba(23,34,16,.25)}
+[data-theme="light"] .hero-dot.is-active{background:var(--green-deep)}
+
+/* header mobile: navegação em uma linha, com rolagem horizontal */
+@media (max-width:1080px){
+  .header-inner{justify-content:flex-start;flex-wrap:wrap;row-gap:.4rem}
+  .brand{margin-right:auto}
+  .main-nav{
+    order:3;margin-left:0;width:100%;flex-wrap:nowrap;justify-content:flex-start;
+    gap:.4rem;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  }
+  .main-nav::-webkit-scrollbar{display:none}
+  .nav-tab{flex:0 0 auto}
+  .cat-menu-wrap{margin-left:0}
+  .cat-menu-btn{padding:0;width:46px;justify-content:center}
+  .cmb-label{display:none}
+  .theme-toggle,.cart-btn{margin-left:.45rem}
+}
+@media (min-width:560px) and (max-width:1080px){
+  .main-nav{justify-content:center}
+}
+@media (max-width:430px){
+  .nav-tab{padding:.32rem .72rem;font-size:.68rem}
+  .header-inner{gap:.35rem}
+}
+
+/* modo claro: acertos de contraste */
+[data-theme="light"] .card{box-shadow:5px 5px 0 rgba(31,138,19,.12)}
+[data-theme="light"] .card:hover{box-shadow:8px 10px 0 rgba(31,138,19,.2)}
+[data-theme="light"] .card-price{color:#172210;text-shadow:none}
+[data-theme="light"] .card-price-de{color:#5f6d56}
+[data-theme="light"] .card-flag{box-shadow:2px 2px 0 rgba(11,13,9,.22)}
+[data-theme="light"] .benefit{background:linear-gradient(180deg,rgba(31,138,19,.07),#fff);border-color:rgba(31,138,19,.18)}
+[data-theme="light"] .welcome-modal{background:linear-gradient(180deg,#fff,#f1f6ec);border-color:rgba(31,138,19,.3)}
+[data-theme="light"] .welcome-title span{text-shadow:none}
+[data-theme="light"] .footer-graffiti{color:var(--purple-deep);text-shadow:2px 2px 0 rgba(11,13,9,.12)}
+
+/* banner de novidades na home */
+.novidades-banner{max-width:var(--maxw);margin:2.4rem auto 0;padding:0 1.2rem}
+.novidades-banner-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.7rem}
+.novidades-banner-kicker{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:.82rem;letter-spacing:.3px;color:var(--green-bright)}
+.novidades-banner-more{font-size:.8rem;font-weight:700;color:var(--green-bright);white-space:nowrap;transition:.2s}
+.novidades-banner-more:hover{color:var(--purple-soft)}
+.novidades-banner-link{
+  display:block;width:100%;border-radius:20px;overflow:hidden;
+  background:var(--bg-800);
+  border:1px solid rgba(123,237,90,.26);
+  box-shadow:0 22px 52px rgba(0,0,0,.5);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.novidades-banner-link:hover{transform:translateY(-4px);box-shadow:0 28px 60px rgba(0,0,0,.55)}
+.novidades-banner picture{display:block}
+.novidades-banner img{display:block;width:100%;height:auto;aspect-ratio:8/3;object-fit:cover}
+[data-theme="light"] .novidades-banner-link{border-color:rgba(31,138,19,.2);box-shadow:0 18px 40px rgba(25,45,18,.18)}
+@media (max-width:640px){
+  .novidades-banner-head{gap:.5rem}
+  .novidades-banner-kicker{font-size:.74rem}
+  .novidades-banner-more{font-size:.72rem}
+}
+@media (max-width:520px){
+  .novidades-banner img{aspect-ratio:4/5}
+}
+
+/* ======================================================================
+   POLIMENTO FINAL — cards, promoções, mobile e menos ruído
+   ====================================================================== */
+
+/* cards: sentence case, card inteiro clicável, sem animação em cascata */
+.card{animation:none}
+.card[data-open]{cursor:pointer}
+.card-name{text-transform:none;letter-spacing:0}
+
+/* um único selo (novidade/desconto) em tom de etiqueta */
+.card-flag,.card-badge-off{
+  position:absolute;top:.6rem;right:.6rem;z-index:3;
+  background:var(--paint-yellow);color:var(--ink);
+  border:1.5px solid var(--ink);border-radius:8px;
+  font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;
+  font-size:.62rem;letter-spacing:.3px;text-transform:uppercase;
+  padding:.28rem .55rem;box-shadow:2px 2px 0 rgba(0,0,0,.45);
+  transform:rotate(-2deg);
+}
+.prod-flag{position:static;transform:none;box-shadow:none}
+[data-theme="light"] .card-flag,[data-theme="light"] .card-badge-off{box-shadow:2px 2px 0 rgba(11,13,9,.2)}
+
+/* promoções em carrossel horizontal (encurta a home) */
+#promoGrid{
+  display:flex;gap:1rem;overflow-x:auto;padding:0 1.2rem 1rem;
+  scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--green-deep) transparent;
+}
+#promoGrid .card{flex:0 0 clamp(220px,26vw,260px);scroll-snap-align:start}
+#promoGrid::-webkit-scrollbar{height:6px}
+#promoGrid::-webkit-scrollbar-thumb{background:var(--green-deep);border-radius:999px}
+@media (max-width:640px){#promoGrid .card{flex-basis:72vw}}
+
+/* menos ruído no fundo e no hover */
+.smoke{opacity:.1}
+.stars{opacity:.5}
+.card:hover{transform:translateY(-4px);box-shadow:7px 9px 0 rgba(70,214,44,.35)}
+
+/* barra de atalhos no celular */
+.mobile-bar{display:none}
+@media (max-width:640px){
+  .mobile-bar{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;
+    position:fixed;left:0;right:0;bottom:0;z-index:44;
+    padding:.45rem .7rem calc(.45rem + env(safe-area-inset-bottom));
+    background:rgba(13,16,12,.97);
+    border-top:1px solid rgba(70,214,44,.25);
+    backdrop-filter:blur(10px);
+  }
+  .mobile-bar button,.mobile-bar a{
+    display:flex;align-items:center;justify-content:center;min-height:44px;
+    background:transparent;border:1px solid rgba(70,214,44,.25);border-radius:12px;
+    color:var(--text);font-family:"Bricolage Grotesque",system-ui,sans-serif;
+    font-size:.74rem;font-weight:800;letter-spacing:.2px;cursor:pointer;transition:.2s;
+  }
+  .mobile-bar a{color:var(--green-bright);border-color:rgba(37,211,102,.45)}
+  .mobile-bar button:active,.mobile-bar a:active{transform:translateY(1px)}
+  body{padding-bottom:78px}
+  .float-whats{display:none}
+}
+[data-theme="light"] .mobile-bar{background:rgba(255,255,255,.97);border-top-color:rgba(31,138,19,.2)}
+[data-theme="light"] .mobile-bar button{color:var(--text);border-color:rgba(31,138,19,.25)}
+
+/* ======================================================================
+   A LOJA — depoimentos + entrega e pagamento
+   ====================================================================== */
+.loja-extra{margin:2rem 0 0;display:grid;grid-template-columns:1.05fr .95fr;gap:1.4rem;align-items:start}
+.loja-block{
+  background:linear-gradient(180deg,rgba(31,138,19,.12),rgba(20,24,17,.6));
+  border:1px solid rgba(70,214,44,.2);border-radius:22px;padding:1.6rem;box-shadow:var(--shadow);
+}
+.loja-block-title{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.25rem;color:var(--green-bright);margin-bottom:.25rem}
+.loja-block-sub{color:var(--muted);font-size:.86rem;margin-bottom:1.1rem}
+.depoimentos{display:grid;gap:.8rem}
+.depoimento{
+  background:rgba(255,255,255,.035);border:1px solid rgba(70,214,44,.16);
+  border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.1rem;
+}
+.depoimento p{color:var(--text);font-size:.92rem;line-height:1.5}
+.depoimento footer{color:var(--muted);font-size:.76rem;margin-top:.55rem}
+.loja-block-link{display:inline-block;margin-top:1rem;color:var(--green-bright);font-size:.82rem;font-weight:700;transition:.2s}
+.loja-block-link:hover{color:var(--purple-soft)}
+.entrega-list{list-style:none;display:grid;gap:.7rem;margin:1rem 0}
+.entrega-list li{display:flex;flex-direction:column;gap:.15rem;padding-bottom:.7rem;border-bottom:1px dashed rgba(123,237,90,.16)}
+.entrega-list li:last-child{border-bottom:none;padding-bottom:0}
+.entrega-list strong{font-size:.9rem;color:var(--text)}
+.entrega-list span{color:var(--muted);font-size:.84rem;line-height:1.45}
+.entrega-list b{color:var(--green-bright)}
+.frete-details{border-top:1px dashed rgba(123,237,90,.16);padding-top:.9rem}
+.frete-details summary{cursor:pointer;color:var(--green-bright);font-weight:700;font-size:.86rem;list-style:none;display:flex;align-items:center;gap:.45rem}
+.frete-details summary::-webkit-details-marker{display:none}
+.frete-details summary::before{
+  content:"+";display:inline-grid;place-items:center;width:18px;height:18px;
+  border:1px solid currentColor;border-radius:50%;font-size:.75rem;line-height:1;
+}
+.frete-details[open] summary::before{content:"−"}
+.frete-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.35rem .9rem;margin-top:.7rem}
+.frete-list li{
+  display:flex;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--muted);
+  padding:.3rem 0;border-bottom:1px dotted rgba(123,237,90,.12);
+}
+.frete-list strong{color:var(--green-bright);font-weight:700;white-space:nowrap}
+.entrega-hint{color:var(--muted);font-size:.78rem;line-height:1.45;margin:.9rem 0}
+.entrega-cta{width:100%}
+[data-theme="light"] .loja-block{background:linear-gradient(180deg,rgba(31,138,19,.06),#fff);border-color:rgba(31,138,19,.18)}
+[data-theme="light"] .depoimento{background:rgba(31,138,19,.04);border-color:rgba(31,138,19,.15);border-left-color:var(--green-deep)}
+[data-theme="light"] .frete-list li{border-bottom-color:rgba(31,138,19,.12)}
+@media (max-width:820px){
+  .loja-extra{grid-template-columns:1fr}
+  .frete-list{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .loja-block{padding:1.2rem}
 }

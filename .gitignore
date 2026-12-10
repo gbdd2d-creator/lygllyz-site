@@ -1,5 +1,6 @@
 .vercel
 node_modules
+imagens reais/
 .env
 .env.*
 *.zip

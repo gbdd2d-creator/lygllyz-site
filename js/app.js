@@ -133,7 +133,7 @@
   /* ---------- TROCA DE VIEW (Produtos / A Loja) ---------- */
   let currentView = "inicio";
   function showView(view, opts) {
-    const v = ["inicio", "produtos", "loja"].includes(view) ? view : "inicio";
+    const v = ["inicio", "produtos", "loja", "atacado"].includes(view) ? view : "inicio";
     currentView = v;
     document.querySelectorAll(".view").forEach((s) =>
       s.classList.toggle("is-active", s.dataset.view === v)
@@ -154,7 +154,7 @@
     if (h.startsWith("produto/")) {
       showView("produtos", { noScroll: true });
       openProduct(h.slice(8));
-    } else if (h === "produtos" || h === "loja" || h === "inicio") {
+    } else if (h === "produtos" || h === "loja" || h === "inicio" || h === "atacado") {
       showView(h, { noScroll: true });
     }
   }
@@ -199,8 +199,8 @@
       ? `<span class="card-flag">Novidade</span>`
       : "";
     return `
-      <article class="card reveal" style="--d:${(i % 6) * 0.02}s">
-        <div class="card-media" data-open="${p.id}" title="Ver detalhes">
+      <article class="card" data-open="${p.id}" style="--d:${(i % 6) * 0.02}s">
+        <div class="card-media" title="Ver detalhes">
           <img class="card-media-bg" src="${thumbFor(p)}" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="imgFallback(this)">
           <span class="card-cat">${esc(cat.nome)}</span>
           ${flag}
@@ -222,7 +222,10 @@
   function wireCards(host) {
     if (!host) return;
     host.querySelectorAll("[data-add]").forEach((btn) =>
-      btn.addEventListener("click", () => addToCart(btn.dataset.add))
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        addToCart(btn.dataset.add);
+      })
     );
     host.querySelectorAll("[data-open]").forEach((el) =>
       el.addEventListener("click", () => openProduct(el.dataset.open))
@@ -314,6 +317,7 @@
     piteira:
       '<rect x="3" y="9" width="18" height="6" rx="3"/><line x1="9" y1="9.5" x2="9" y2="14.5"/><line x1="15" y1="9.5" x2="15" y2="14.5"/>',
     vidro: '<line x1="8" y1="3" x2="16" y2="3"/><path d="M10 3v12a2 2 0 0 0 4 0V3"/>',
+    bocal: '<path d="M8 3h8l-1 5a3 3 0 0 1-6 0z"/><path d="M12 14v7"/><path d="M9 18h6"/>',
     bong: '<line x1="9" y1="3" x2="15" y2="3"/><path d="M10.5 3v5l-4.2 9.2A2 2 0 0 0 8.1 20h7.8a2 2 0 0 0 1.8-2.8L13.5 8V3"/>',
     isqueiro:
       '<path d="M12 3c2.2 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3.2 2.2-4.2C11 9 11.5 6.5 12 3z"/>',
@@ -1170,6 +1174,20 @@
         "Olá! Tenho uma dúvida sobre os produtos da Lygllyz Tabacaria. 🦎"
       );
     });
+    set("btn-atacado", (el) => {
+      el.href = whatsLink(
+        "Olá! Quero saber mais sobre os pedidos por encomenda no atacado da Lygllyz. 📦"
+      );
+    });
+    set("barWhats", (el) => {
+      el.href = whatsLink("Olá, Lygllyz Tabacaria! 👋");
+    });
+    set("btn-depoimento", (el) => {
+      el.href = whatsLink("Olá! Quero deixar meu depoimento sobre a Lygllyz Tabacaria. 🦎");
+    });
+    set("btn-entrega", (el) => {
+      el.href = whatsLink("Olá! Quero fazer um pedido e confirmar a entrega. 🛵");
+    });
     set("floatWhats", (el) => {
       el.href = whatsLink("Olá, Lygllyz Tabacaria! 👋");
     });
@@ -1178,6 +1196,28 @@
     });
     const ano = $("ano");
     if (ano) ano.textContent = new Date().getFullYear();
+  }
+
+  /* ---------- A LOJA: ENTREGA E PAGAMENTO ---------- */
+  function renderLojaInfo() {
+    const taxa = document.getElementById("entregaTaxa");
+    if (taxa) taxa.textContent = fmt(Number(CONFIG.taxaEntrega) || 0);
+
+    const horario = document.getElementById("entregaHorario");
+    if (horario) horario.textContent = CONFIG.horario || "";
+
+    const list = document.getElementById("freteList");
+    const details = document.querySelector(".frete-details");
+    const fretes = Array.isArray(CONFIG.fretesFora) ? CONFIG.fretesFora : [];
+    if (details) details.hidden = fretes.length === 0;
+    if (list) {
+      list.innerHTML = fretes
+        .map(
+          (f) =>
+            `<li><span>${esc(f.nome)}</span><strong>${fmt(Number(f.preco))}</strong></li>`
+        )
+        .join("");
+    }
   }
 
   /* ---------- EVENTOS ---------- */
@@ -1344,7 +1384,70 @@
   renderPromos();
   renderCart();
   fillContact();
+  renderLojaInfo();
   wireFidelidade();
+
+  /* ---------- HERO: alterna os pôsteres (com indicadores e pausa) ---------- */
+  (function heroSlider() {
+    const slider = document.querySelector(".hero-slider");
+    const slides = [...document.querySelectorAll(".hero-slide")];
+    if (!slider || slides.length < 2) return;
+    const reduce =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const dots = document.createElement("div");
+    dots.className = "hero-dots";
+    slides.forEach((_, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "hero-dot" + (i === 0 ? " is-active" : "");
+      b.setAttribute("aria-label", "Ver promoção " + (i + 1));
+      b.addEventListener("click", () => {
+        show(i);
+        start();
+      });
+      dots.appendChild(b);
+    });
+    slider.appendChild(dots);
+
+    let idx = 0;
+    let timer = null;
+    let paused = false;
+
+    function show(n) {
+      idx = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        const on = i === idx;
+        s.classList.toggle("is-active", on);
+        s.setAttribute("aria-hidden", on ? "false" : "true");
+        s.tabIndex = on ? 0 : -1;
+      });
+      [...dots.children].forEach((d, i) => {
+        d.classList.toggle("is-active", i === idx);
+        d.setAttribute("aria-current", i === idx ? "true" : "false");
+      });
+    }
+    function stop() {
+      if (timer) clearInterval(timer);
+      timer = null;
+    }
+    function start() {
+      stop();
+      if (reduce) return;
+      timer = setInterval(() => {
+        if (!document.hidden && !paused && currentView === "inicio") show(idx + 1);
+      }, 4500);
+    }
+
+    slider.addEventListener("mouseenter", () => (paused = true));
+    slider.addEventListener("mouseleave", () => (paused = false));
+    slider.addEventListener("focusin", () => (paused = true));
+    slider.addEventListener("focusout", () => (paused = false));
+
+    show(0);
+    start();
+  })();
+
   // a grade de produtos só é montada quando a pessoa abre "Produtos"
   // (ganho grande no primeiro carregamento) ou se a URL pedir
   abrirPelaURL();
