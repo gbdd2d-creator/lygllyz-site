@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meu perfil · Lygllyz</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="icon" href="camaleao-sem-fundo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/fidelidade.css" />
+<link rel="stylesheet" href="css/perfil.css" />
+</head>
+<body class="perfil-page">
+
+<header class="fid-header">
+  <a class="fid-brand" href="/">
+    <img src="camaleao-sem-fundo.png" alt="Lygllyz" />
+    <span><strong>LYGLLYZ</strong><small>TABACARIA</small></span>
+  </a>
+  <nav class="perfil-topnav" aria-label="Atalhos da conta">
+    <a class="fid-back" href="fidelidade.html">Meu cartão</a>
+    <a class="fid-back" href="/#produtos">Comprar</a>
+    <button id="perfilSair" class="fid-back" type="button" hidden>Sair</button>
+  </nav>
+</header>
+
+<main class="perfil-wrap">
+  <p id="perfilErro" class="fid-error" role="alert" hidden></p>
+
+  <!-- LOGIN -->
+  <section id="perfilLogin" class="fid-card perfil-login" hidden>
+    <span class="fid-eyebrow">Minha conta</span>
+    <h1 class="fid-title">Entre para ver seu <span>perfil</span></h1>
+    <p class="fid-text">Acompanhe seus pedidos, carimbos do Smoke Club e dados da conta em um só lugar.</p>
+    <div class="fid-google-slot">
+      <button id="perfilGoogleBtn" type="button" class="fid-google-btn">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+          <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+          <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+          <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+        </svg>
+        Entrar com Google
+      </button>
+    </div>
+    <p class="fid-hint">Ao entrar, você concorda com as <a href="privacidade.html">regras e privacidade</a>.</p>
+  </section>
+
+  <!-- PERFIL -->
+  <section id="perfilApp" hidden>
+    <div class="perfil-head fid-card">
+      <div class="perfil-avatar">
+        <span id="perfilIniciais">?</span>
+        <img id="perfilFoto" alt="" hidden />
+      </div>
+      <div class="perfil-ident">
+        <span class="fid-eyebrow">Meu perfil</span>
+        <h1 id="perfilNome">Cliente</h1>
+        <p id="perfilEmail" class="perfil-sub"></p>
+        <p id="perfilTelefone" class="perfil-sub"></p>
+        <p class="perfil-meta">
+          <span id="perfilProvedor" class="perfil-badge"></span>
+          <span id="perfilDesde"></span>
+        </p>
+      </div>
+    </div>
+
+    <div class="perfil-stats">
+      <div class="fid-info"><span>Pedidos</span><strong id="perfilPedidosCount">0</strong></div>
+      <div class="fid-info"><span>Carimbos</span><strong id="perfilCarimbos">0 / 10</strong></div>
+      <div class="fid-info"><span>Próximo 15%</span><strong id="perfilProximo">#11</strong></div>
+      <div class="fid-info"><span>Cartão</span><strong id="perfilCartao">••••</strong></div>
+    </div>
+
+    <div class="perfil-cols">
+      <section class="fid-card perfil-block">
+        <h2>Meus pedidos</h2>
+        <div id="perfilPedidosList" class="perfil-pedidos"></div>
+        <p id="perfilPedidosVazio" class="fid-hint" hidden>Nenhum pedido ainda. Quando você comprar pelo site, ele aparece aqui.</p>
+        <a class="fid-btn fid-btn-ghost perfil-full" href="fidelidade.html">Ver cartão completo 🎫</a>
+      </section>
+
+      <section class="fid-card perfil-block">
+        <h2>Meus dados</h2>
+        <form id="perfilForm" class="fid-form">
+          <label>Nome
+            <input id="perfilNomeInput" type="text" maxlength="80" autocomplete="name" />
+          </label>
+          <label>Telefone / WhatsApp
+            <input id="perfilTelefoneInput" type="tel" maxlength="30" autocomplete="tel" placeholder="(27) 99999-9999" />
+          </label>
+          <label>E-mail
+            <input id="perfilEmailInput" type="email" disabled />
+          </label>
+          <button type="submit" class="fid-btn fid-btn-green">Salvar dados</button>
+          <p id="perfilSalvo" class="perfil-ok" hidden>Dados salvos! ✅</p>
+        </form>
+        <div class="perfil-actions">
+          <a class="fid-btn fid-btn-ghost" href="/#produtos">Comprar</a>
+          <a class="fid-btn fid-btn-ghost" href="fidelidade.html">Meu cartão</a>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="fid-footer">
+  <p>Lygllyz Tabacaria · Aracruz-ES · Venda proibida para menores de 18 anos.</p>
+</footer>
+
+<script type="module" src="js/perfil.js"></script>
+</body>
+</html>

@@ -89,12 +89,26 @@ function publico(d) {
 async function garantirUsuario(user) {
   const ref = refUsuario(user.uid);
   const snap = await ref.get();
-  if (snap.exists) return snap.data();
+  if (snap.exists) {
+    const d = snap.data();
+    const patch = {};
+    if (!d.foto && user.picture) patch.foto = user.picture;
+    if (!d.email && user.email) patch.email = user.email;
+    if (!d.nome && user.name) patch.nome = user.name;
+    if (!d.telefone && user.phone_number) patch.telefone = user.phone_number;
+    if (Object.keys(patch).length) {
+      patch.atualizadoEm = iso();
+      await ref.update(patch);
+      return { ...d, ...patch };
+    }
+    return d;
+  }
   const doc = {
     uid: user.uid,
     nome: user.name || "",
     telefone: user.phone_number || "",
     email: user.email || "",
+    foto: user.picture || "",
     provedor: (user.firebase && user.firebase.sign_in_provider) || "",
     pedidos: 0,
     pendentes: 0,
@@ -111,21 +125,25 @@ async function garantirUsuario(user) {
  * - reserva o desconto do 11º pedido, se disponível e pedido;
  * - entra como "pendente" (score neutro: cancelar não conta, confirmar conta).
  */
-async function registrarPedido(user, { usarDesconto, resumo }) {
+async function registrarPedido(user, opts = {}) {
+  const { usarDesconto, resumo, valor, itens, entrega, pagamento, origem, confirmado } = opts;
   const ref = refUsuario(user.uid);
   await garantirUsuario(user);
+  const isConfirmado = Boolean(confirmado);
   return db().runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     const d = preencher(snap.data());
     const disponivel = Boolean(d.descontoDisponivel);
     const aplicado = Boolean(usarDesconto) && disponivel;
-    const numeroPedido =
-      Number(d.pedidos || 0) + Number(d.pendentes || 0) + (aplicado ? 0 : 0) + 1;
-    const codigo = "LYG-" + String(numeroPedido).padStart(3, "0") + "-" + String(user.uid).slice(-4).toUpperCase();
+    const numeroPedido = Number(d.pedidos || 0) + Number(d.pendentes || 0) + 1;
+    const codigo =
+      "LYG-" + String(numeroPedido).padStart(3, "0") + "-" + String(user.uid).slice(-4).toUpperCase();
 
+    const pedidoRef = db().collection("pedidos").doc();
     const novo = {
       ...d,
-      pendentes: Number(d.pendentes || 0) + 1,
+      pendentes: isConfirmado ? Number(d.pendentes || 0) : Number(d.pendentes || 0) + 1,
+      pedidos: isConfirmado ? Number(d.pedidos || 0) + 1 : Number(d.pedidos || 0),
       descontoDisponivel: aplicado ? false : disponivel,
       ultimoCodigo: codigo,
       ultimoPedidoEm: iso(),
@@ -134,13 +152,56 @@ async function registrarPedido(user, { usarDesconto, resumo }) {
       ...(aplicado ? { descontoReservadoPedido: numeroPedido } : {}),
     };
     tx.set(ref, novo, { merge: true });
+    tx.set(pedidoRef, {
+      uid: user.uid,
+      numero: numeroPedido,
+      codigo,
+      resumo: String(resumo || "").slice(0, 600),
+      valor:
+        valor != null && Number.isFinite(Number(valor)) ? Number(valor) : null,
+      itens: Array.isArray(itens)
+        ? itens.slice(0, 50).map((it) => ({
+            nome: String(it && it.nome ? it.nome : "").slice(0, 80),
+            qtd: Math.max(0, Number(it && it.qtd) || 0),
+            preco: Math.max(0, Number(it && it.preco) || 0),
+          }))
+        : null,
+      entrega: entrega || null,
+      pagamento: pagamento || null,
+      origem: origem || "site",
+      confirmado: isConfirmado,
+      criadoEm: iso(),
+      ...(isConfirmado ? { confirmadoEm: iso() } : {}),
+    });
     return {
       codigo,
       numeroPedido,
+      pedidoId: pedidoRef.id,
       descontoAplicado: aplicado,
       estado: publico(novo),
     };
   });
+}
+
+/** Histórico de pedidos do cliente (mais recentes primeiro). */
+async function listarPedidos(uid, max = 20) {
+  const snap = await db().collection("pedidos").where("uid", "==", uid).limit(80).get();
+  return snap.docs
+    .map((d) => ({ id: d.id, ...d.data() }))
+    .sort((a, b) => String(b.criadoEm || "").localeCompare(String(a.criadoEm || "")))
+    .slice(0, max);
+}
+
+/** Atualiza nome/telefone do perfil. */
+async function atualizarPerfil(user, dados = {}) {
+  const ref = refUsuario(user.uid);
+  await garantirUsuario(user);
+  const patch = { atualizadoEm: iso() };
+  if (typeof dados.nome === "string") patch.nome = dados.nome.trim().slice(0, 80);
+  if (typeof dados.telefone === "string") patch.telefone = dados.telefone.trim().slice(0, 30);
+  await ref.update(patch);
+  const snap = await ref.get();
+  return snap.data();
 }
 
 module.exports = {
@@ -151,6 +212,8 @@ module.exports = {
   usuarioDoToken,
   garantirUsuario,
   registrarPedido,
+  listarPedidos,
+  atualizarPerfil,
   publico,
   refUsuario,
   db,

@@ -59,18 +59,42 @@ module.exports = async function handler(req, res) {
       const uid = String(body.uid || "");
       if (!uid) return res.status(400).json({ error: "Informe o cliente." });
       const ref = db.collection("usuarios").doc(uid);
+
+      // se existe um pedido do site aguardando confirmação, confirma ele
+      const snap = await db.collection("pedidos").where("uid", "==", uid).limit(80).get();
+      const pending = snap.docs
+        .filter((d) => d.data().confirmado === false)
+        .sort((a, b) => String(b.data().criadoEm || "").localeCompare(String(a.data().criadoEm || "")))[0];
+      const now = new Date().toISOString();
+
+      if (pending) {
+        await db.runTransaction(async (tx) => {
+          const us = await tx.get(ref);
+          const d = us.data() || {};
+          tx.update(ref, {
+            pedidos: Number(d.pedidos || 0) + 1,
+            pendentes: Math.max(0, Number(d.pendentes || 0) - 1),
+            atualizadoEm: now,
+          });
+          tx.update(pending.ref, { confirmado: true, confirmadoEm: now });
+        });
+        const updated = await ref.get();
+        return res.status(200).json({
+          ok: true,
+          pedidoId: pending.id,
+          estado: F.publico({ ...updated.data(), uid }),
+        });
+      }
+
       const user = { uid, name: body.nome || "", firebase: { sign_in_provider: body.provedor || "" } };
-      const r = await F.registrarPedido(user, { usarDesconto: false, resumo: body.motivo || "Pedido confirmado no painel" });
-      const pedido = await db.collection("pedidos").add({
-        uid,
-        numero: r.numeroPedido,
-        codigo: r.codigo,
-        valor: Number(body.valor) || null,
+      const r = await F.registrarPedido(user, {
+        usarDesconto: false,
+        resumo: body.motivo || "Pedido confirmado no painel",
+        valor: body.valor,
         origem: "admin",
-        criadoEm: new Date().toISOString(),
         confirmado: true,
       });
-      return res.status(200).json({ ok: true, pedidoId: pedido.id, estado: r.estado });
+      return res.status(200).json({ ok: true, pedidoId: r.pedidoId, estado: r.estado });
     }
 
     if (acao === "cancelar") {

@@ -967,9 +967,19 @@
         btn.textContent = "Registrando no seu cartão…";
       }
       try {
+        const frete =
+          d.entrega === "entrega"
+            ? d.regiao === "aracruz"
+              ? taxaEntrega()
+              : cityPrice(d.cidade) || 0
+            : 0;
         const res = await fidApi("POST", {
           usarDesconto: d.desconto > 0,
           resumo: cartEntries().map((e) => `${e.q}x ${e.p.nome}`).join(", ").slice(0, 500),
+          valor: Math.round((cartTotal() - d.desconto + frete) * 100) / 100,
+          itens: cartEntries().map((e) => ({ nome: e.p.nome, qtd: e.q, preco: e.p.preco })),
+          entrega: d.entrega,
+          pagamento: d.pagamento,
         });
         fidState = res;
         d.fid = {
