@@ -33,6 +33,11 @@ module.exports = async function handler(req, res) {
       const r = await F.registrarPedido(user, {
         usarDesconto: Boolean(body.usarDesconto),
         resumo: body.resumo,
+        valor: body.valor,
+        itens: body.itens,
+        entrega: body.entrega,
+        pagamento: body.pagamento,
+        origem: "site",
       });
       return res.status(200).json({ fidelidade: true, ...r.estado, codigo: r.codigo, numeroPedido: r.numeroPedido, descontoAplicado: r.descontoAplicado });
     }
