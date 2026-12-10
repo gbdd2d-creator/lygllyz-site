@@ -8,5 +8,8 @@
     "serve": "node server.js",
     "deploy": "vercel --prod",
     "deploy:preview": "vercel"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.10.0"
   }
 }
