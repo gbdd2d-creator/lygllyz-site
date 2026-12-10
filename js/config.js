@@ -8,7 +8,7 @@ const CONFIG = {
   "email": "lygllyzsmokeculture@gmail.com",
   "telefone": "(27) 98871-2842",
   "instagram": "@lygllyz_tabacaria",
-  "endereco": "R. Aguas Claras, 19 - Guanabara, Aracruz - ES",
+  "endereco": "R. Águas Claras, 19 - Guanabara, Aracruz - ES",
   "horario": "Seg a Sáb · 10h às 20h",
   "taxaEntrega": 10,
   "fretesFora": [
