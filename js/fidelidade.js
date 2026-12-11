@@ -255,4 +255,4 @@ function mensagemErro(e, padrao) {
 }
 
 /* exportado para o site principal (a página do cartão usa o bloco acima) */
-export { FID_URL };
+export { FID_URL, firebasePronto };

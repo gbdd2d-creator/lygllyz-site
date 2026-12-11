@@ -964,7 +964,7 @@
         <details class="advanced">
           <summary>Opções avançadas</summary>
           <div class="adv-body">
-            <label class="field">ID do produto <span class="hint">Usado no link. Deixe vazio para gerar automático.</span><input id="pId" placeholder="seda-o2slim" /></label>
+            <label class="field">ID do produto <span class="hint">Usado no link. Deixe vazio para gerar automático. Só letras, números e hífen.</span><input id="pId" placeholder="seda-o2slim" /></label>
             <label class="field">Ordem no catálogo <span class="hint">Menor aparece primeiro.</span><input id="pOrdem" inputmode="numeric" placeholder="9999" /></label>
           </div>
         </details>
@@ -1021,6 +1021,9 @@ let draftInfo = null;
 let storeFilled = false;
 let clientsCount = null;
 let uploadTask = null;
+let productSession = 0;
+let fidReq = 0;
+let fidBusy = false;
 let draftTimer = null;
 let toastTimer = null;
 let eventsBound = false;
@@ -1029,6 +1032,18 @@ const $ = (id) => document.getElementById(id);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const esc = (s) => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const fmt = (n) => "R$ " + Number(n || 0).toFixed(2).replace(".", ",");
+function parseMoney(v){
+  const raw = String(v ?? "").trim();
+  if (!raw) return NaN;
+  let s = raw.replace(/[^\d,.-]/g, "");
+  if (!s) return NaN;
+  if (s.includes(",") && s.includes(".")){
+    s = s.replace(/\./g, "").replace(",", ".");
+  } else if (s.includes(",")){
+    s = s.replace(",", ".");
+  }
+  return parseFloat(s);
+}
 const ic = (name, cls = "") => `<svg class="ic ${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const isLocalhost = () => location.hostname === "localhost" || location.hostname === "127.0.0.1";
 const isNovoProduto = (p) => p.novo !== undefined ? !!p.novo : /novidade/i.test(p.desc || "");
@@ -1060,7 +1075,7 @@ async function apiJson(url, opts = {}){
   if (r.status === 401){
     sessionStorage.removeItem("lyg_auth");
     sessionStorage.removeItem("lyg_local");
-    showLogin();
+    showLogin("Sessão expirada. Entre novamente.");
     const err = new Error("Sessão expirada. Entre novamente.");
     err.status = 401;
     throw err;
@@ -1082,12 +1097,18 @@ function slugify(s){
 /* ================================================================
    LOGIN / SESSÃO
    ================================================================ */
-function showLogin(){
+function showLogin(message = ""){
+  if (dirty) saveDraft();
   sessionStorage.removeItem("lyg_auth");
+  productSession++;
   $("appView").hidden = true;
   $("loginView").hidden = false;
+  $("productModal").hidden = true;
+  document.body.style.overflow = "";
+  $("appView").classList.remove("nav-open");
   $("localHint").hidden = !isLocalhost();
   $("loginPass").value = "";
+  $("loginErr").textContent = message;
   $("loginPass").focus();
 }
 
@@ -1138,6 +1159,8 @@ async function doLogin(e){
 }
 
 async function logout(){
+  if (dirty) saveDraft();
+  dirty = false;
   sessionStorage.removeItem("lyg_auth");
   sessionStorage.removeItem("lyg_local");
   try { await fetch("/api/admin", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ action:"logout" }) }); } catch {}
@@ -1194,6 +1217,7 @@ async function verificarServidor(){
     updatePublishUI();
     return;
   }
+  serverInfo = null;
   try{
     const r = await fetch("/api/admin", { cache:"no-store" });
     if (r.ok){
@@ -1306,7 +1330,6 @@ function restoreDraft(){
   if (!draftInfo) return;
   CONFIG = draftInfo.config;
   CATS = Array.isArray(CONFIG.categorias) && CONFIG.categorias.length ? CONFIG.categorias.slice() : DEF_CATS.slice();
-  if (draftInfo.sha) CONFIG_SHA = draftInfo.sha;
   dirty = true;
   storeFilled = false;
   $("draftNotice").hidden = true;
@@ -1356,7 +1379,9 @@ function updatePublishUI(){
   else if (!CONFIG){ state = "off"; label = "Sem catálogo"; }
   else if (localMode){ state = "busy"; label = dirty ? "Modo local · rascunho" : "Modo local"; }
   else if (publishing){ state = "busy"; label = "Publicando…"; }
+  else if (!serverInfo){ state = "off"; label = "Conexão indisponível"; }
   else if (!tokenOk()){ state = dirty ? "dirty" : "off"; label = dirty ? "Rascunho não publicado" : "Publicação bloqueada"; }
+  else if (!CONFIG_SHA){ state = "off"; label = "Recarregue o catálogo"; }
   else if (dirty){ state = "dirty"; label = "Alterações não publicadas"; }
   else { state = "clean"; label = "Tudo publicado"; }
 
@@ -1366,6 +1391,10 @@ function updatePublishUI(){
   const disabled = !canPublish();
   $("btnPublish").disabled = disabled;
   $("btnDiscard").hidden = !dirty;
+  $("btnDiscard").disabled = publishing;
+  $("pubReloadBtn").disabled = publishing;
+  $("pubCheckBtn").disabled = publishing;
+  $("pubHelpCheck").disabled = publishing;
   $("tokenNotice").hidden = !(!localMode && CONFIG && serverInfo && serverInfo.tokenConfigured === false && currentPage !== "publicacao");
   $("localNotice").hidden = !(localMode && currentPage !== "publicacao");
 
@@ -1378,10 +1407,14 @@ function updatePublishUI(){
     sideText = dirty ? "Alterações salvas neste navegador, sem publicar." : "Prévia neste navegador, sem publicar.";
   } else if (loadingConfig || publishing){
     sideState = "busy"; sideTitle = "Processando…"; sideText = "Aguarde um instante.";
+  } else if (!serverInfo){
+    sideState = "off"; sideTitle = "Conexão indisponível"; sideText = "Não foi possível verificar o servidor. Tente novamente.";
   } else if (!tokenOk()){
     sideState = dirty ? "dirty" : "off";
     sideTitle = dirty ? "Rascunho salvo" : "Somente leitura";
     sideText = dirty ? "Publicação bloqueada. O rascunho está neste navegador." : "A publicação precisa ser liberada.";
+  } else if (!CONFIG_SHA){
+    sideState = "off"; sideTitle = "Recarregue o catálogo"; sideText = "A conexão está ok, mas falta recarregar o catálogo para publicar.";
   } else if (dirty){
     sideState = "dirty"; sideTitle = "Alterações pendentes"; sideText = "Clique em Publicar para atualizar o site.";
   } else {
@@ -1401,6 +1434,8 @@ function updatePublishUI(){
       state === "dirty" ? "Você tem alterações para publicar." :
       localMode ? (dirty ? "Rascunho local salvo." : "Modo de prévia local.") :
       state === "busy" ? "Publicando agora…" :
+      tokenOk() && !CONFIG_SHA ? "Recarregue o catálogo para publicar." :
+      !serverInfo ? "Conexão indisponível." :
       "Publicação bloqueada no momento.";
   }
   renderPublishPage();
@@ -1458,6 +1493,7 @@ function buildConfigJs(){
   const produtos = (CONFIG.produtos || []).map(p => {
     const q = { ...p };
     delete q.destaque;
+    if (!q.img && Array.isArray(q.imgs) && q.imgs.length) q.img = q.imgs[0];
     return q;
   });
   const ids = new Set(produtos.map(p => p.id));
@@ -1537,8 +1573,8 @@ function renderDashboard(){
   const produtos = CONFIG.produtos || [];
   const ativos = produtos.filter(p => !p.esgotado);
   const esgotados = produtos.filter(p => !!p.esgotado);
-  const destaques = (CONFIG.destaques || []).filter(id => produtos.some(p => p.id === id));
-  const semFoto = produtos.filter(p => !(p.img && p.img.trim()) && !(Array.isArray(p.imgs) && p.imgs.length));
+  const destaques = [...new Set(CONFIG.destaques || [])].filter(id => produtos.some(p => p.id === id));
+  const semFoto = produtos.filter(p => !(p.img && p.img.trim()) && !(Array.isArray(p.imgs) && p.imgs.some(x => x && String(x).trim())));
   const vazias = CATS.filter(c => !produtos.some(p => p.cat === c.key));
 
   $("statActive").textContent = ativos.length;
@@ -1613,7 +1649,7 @@ function renderProducts(){
     if (status === "destaque") okStatus = destaques.has(p.id);
     else if (status === "novidade") okStatus = isNovoProduto(p);
     else if (status === "esgotado") okStatus = !!p.esgotado;
-    else if (status === "semfoto") okStatus = !(p.img && p.img.trim()) && !(Array.isArray(p.imgs) && p.imgs.length);
+    else if (status === "semfoto") okStatus = !(p.img && p.img.trim()) && !(Array.isArray(p.imgs) && p.imgs.some(x => x && String(x).trim()));
     return okCat && okTerm && okStatus;
   });
 
@@ -1629,7 +1665,7 @@ function renderProducts(){
   $("prodEmpty").hidden = list.length > 0;
 
   $("prodTbody").innerHTML = list.map(p => {
-    const img = (p.img && p.img.trim()) ? p.img : (Array.isArray(p.imgs) && p.imgs[0]) || "";
+    const img = (p.img && p.img.trim()) ? p.img : ((Array.isArray(p.imgs) && p.imgs.find(x => x && String(x).trim())) || "");
     const catName = currentCat(p.cat)?.nome || p.cat || "—";
     const isD = destaques.has(p.id);
     const novo = isNovoProduto(p);
@@ -1662,6 +1698,7 @@ function renderProducts(){
 let gallery = [];
 
 function openProduct(id = null){
+  productSession++;
   editingId = null;
   gallery = [];
   $("pNome").value = ""; $("pPreco").value = ""; $("pPrecoDe").value = "";
@@ -1678,7 +1715,7 @@ function openProduct(id = null){
 
   if (id){
     const p = CONFIG.produtos.find(x => x.id === id);
-    if (!p) return;
+    if (!p){ toast("Produto não encontrado", "Recarregue o catálogo e tente de novo.", "err"); return; }
     editingId = id;
     $("modalTitle").textContent = "Editar: " + p.nome;
     $("pNome").value = p.nome || "";
@@ -1687,7 +1724,7 @@ function openProduct(id = null){
     $("pId").value = p.id || "";
     $("pDesc").value = p.desc || "";
     $("pImg").value = p.img || "";
-    gallery = Array.isArray(p.imgs) ? p.imgs.slice() : [];
+    gallery = Array.isArray(p.imgs) ? p.imgs.filter(x => x && String(x).trim()) : [];
     $("pNovidade").checked = isNovoProduto(p);
     $("pEsgotado").checked = !!p.esgotado;
     $("pDestaque").checked = (CONFIG.destaques || []).includes(id);
@@ -1701,6 +1738,7 @@ function openProduct(id = null){
 }
 
 function syncGallery(){
+  gallery = gallery.map(x => String(x).trim()).filter(Boolean);
   const main = $("pImg").value.trim();
   if (!main && gallery.length){ $("pImg").value = gallery[0]; }
   const mainNow = $("pImg").value.trim();
@@ -1743,29 +1781,29 @@ function syncGallery(){
 }
 
 function closeProduct(){
+  productSession++;
   $("productModal").hidden = true;
   document.body.style.overflow = "";
   editingId = null;
-  uploadTask = null;
 }
 
 async function saveProduct(){
   const wasEditing = !!editingId;
   const nome = $("pNome").value.trim();
-  const preco = parseFloat(String($("pPreco").value).replace(",", "."));
+  const preco = parseMoney($("pPreco").value);
   if (!nome){ toast("Informe o nome", "O produto precisa de um nome.", "err"); $("pNome").focus(); return; }
   if (isNaN(preco) || preco < 0){ toast("Preço inválido", "Informe um preço válido para o produto.", "err"); $("pPreco").focus(); return; }
   if (uploadTask){ toast("Aguarde o envio", "As fotos ainda estão sendo enviadas."); await uploadTask; }
 
   const cat = $("pCat").value;
   const oldId = editingId;
-  let id = $("pId").value.trim() || slugify(nome) || "produto";
+  let id = slugify($("pId").value.trim() || nome) || "produto";
   while (CONFIG.produtos.some(p => p.id === id && p.id !== editingId)) id += "-2";
 
   const base = editingId ? { ...(CONFIG.produtos.find(p => p.id === editingId) || {}) } : {};
   const desc = $("pDesc").value.trim();
   const img = $("pImg").value.trim();
-  const imgs = gallery.filter(Boolean);
+  const imgs = gallery.map(x => String(x).trim()).filter(Boolean);
   const novo = $("pNovidade").checked;
   const esgotado = $("pEsgotado").checked;
   const destaque = $("pDestaque").checked;
@@ -1784,10 +1822,12 @@ async function saveProduct(){
     ordem
   };
   if (desc) produto.desc = desc; else delete produto.desc;
-  if (img) produto.img = img; else delete produto.img;
+  if (img) produto.img = img;
+  else if (imgs.length) produto.img = imgs[0];
+  else delete produto.img;
   if (imgs.length) produto.imgs = imgs; else delete produto.imgs;
 
-  const de = parseFloat(String($("pPrecoDe").value).replace(",", "."));
+  const de = parseMoney($("pPrecoDe").value);
   if (!isNaN(de) && de > preco) produto.precoDe = de; else delete produto.precoDe;
 
   if (editingId){
@@ -1912,7 +1952,7 @@ function uniqueFileName(name){
   return candidate;
 }
 
-async function uploadOne(file){
+async function uploadOne(file, session){
   if (!file || !file.type.startsWith("image/")) throw new Error("arquivo não é uma imagem");
   if (file.size > 5 * 1024 * 1024) throw new Error("imagem maior que 5 MB");
   const dataUrl = await fileToDataUrl(file);
@@ -1921,12 +1961,14 @@ async function uploadOne(file){
     thumbs.push({ w:360, data: await makeThumb(dataUrl, 360, 0.8) });
     thumbs.push({ w:640, data: await makeThumb(dataUrl, 640, 0.82) });
   }catch{}
+  if (session !== productSession) return null;
   const fileName = uniqueFileName(file.name);
   const res = await apiJson("/api/upload", {
     method:"POST",
     body: JSON.stringify({ name:fileName, data:dataUrl, thumbs })
   });
   const path = res.path || ("img/" + fileName);
+  if (session !== productSession) return path;
   if (!gallery.includes(path)) gallery.push(path);
   if (!$("pImg").value.trim()) $("pImg").value = path;
   syncGallery();
@@ -1937,21 +1979,24 @@ async function uploadFiles(files){
   const list = [...files].filter(f => f.type.startsWith("image/"));
   if (!list.length){ setUploadStatus("Escolha uma imagem JPG, PNG ou WebP.", "err"); return; }
   if (localMode){ setUploadStatus("No modo local não é possível enviar fotos. Use o caminho manual.", "err"); return; }
+  const session = productSession;
   let done = 0;
-  uploadTask = (async () => {
+  const task = (async () => {
     for (let i = 0; i < list.length; i++){
+      if (session !== productSession) return;
       setUploadStatus(`Enviando ${i + 1} de ${list.length}…`);
       try{
-        await uploadOne(list[i]);
+        await uploadOne(list[i], session);
         done++;
       }catch(e){
-        setUploadStatus(`Falha em "${list[i].name}": ${e.message}`, "err");
+        if (session === productSession) setUploadStatus(`Falha em "${list[i].name}": ${e.message}`, "err");
       }
     }
-    if (done) setUploadStatus(`✅ ${done} foto(s) enviada(s).`, "");
+    if (session === productSession && done) setUploadStatus(`✅ ${done} foto(s) enviada(s).`, "");
   })();
-  await uploadTask;
-  uploadTask = null;
+  uploadTask = task;
+  await task;
+  if (uploadTask === task) uploadTask = null;
 }
 
 /* ================================================================
@@ -2001,8 +2046,13 @@ function saveCategoria(key){
   if (!row || !cat) return;
   const nome = row.querySelector(".nm-in").value.trim();
   if (!nome){ toast("Informe o nome", "A categoria precisa de um nome.", "err"); return; }
+  const icon = row.querySelector(".ic-in").value.trim() || "🦎";
+  if (nome === cat.nome && icon === cat.icon){
+    toast("Nada mudou", "Essa categoria já está salva assim.");
+    return;
+  }
   cat.nome = nome;
-  cat.icon = row.querySelector(".ic-in").value.trim() || "🦎";
+  cat.icon = icon;
   CONFIG.categorias = CATS;
   markDirty();
   renderAll();
@@ -2049,10 +2099,13 @@ function renderFretes(){
 }
 
 function collectFretes(keepEmpty = false){
-  const list = $$(".freight-row", $("freightList")).map(r => ({
-    nome: r.querySelector(".f-nome").value.trim(),
-    preco: Number(String(r.querySelector(".f-preco").value).replace(",", ".")) || 0
-  }));
+  const list = $$(".freight-row", $("freightList")).map(r => {
+    const preco = parseMoney(r.querySelector(".f-preco").value);
+    return {
+      nome: r.querySelector(".f-nome").value.trim(),
+      preco: Number.isFinite(preco) && preco >= 0 ? preco : 0
+    };
+  });
   return keepEmpty ? list : list.filter(f => f.nome);
 }
 
@@ -2075,15 +2128,49 @@ function removeFrete(i){
 
 function saveLoja(){
   if (!CONFIG) return;
-  CONFIG.whatsapp = $("sWhatsapp").value.replace(/\D/g, "");
+  const whats = $("sWhatsapp").value.replace(/\D/g, "");
+  if (!whats || whats.length < 10){
+    toast("WhatsApp inválido", "Informe o número com DDD e código do país (ex.: 5527988712842).", "err");
+    $("sWhatsapp").focus();
+    return;
+  }
+  const endereco = $("sEndereco").value.trim();
+  if (!endereco){
+    toast("Informe o endereço", "O endereço aparece no site e no link do Google Maps.", "err");
+    $("sEndereco").focus();
+    return;
+  }
+  const taxa = parseMoney($("sTaxa").value);
+  if (!Number.isFinite(taxa) || taxa < 0){
+    toast("Taxa inválida", "Informe a taxa de entrega em Aracruz (use 0 para grátis).", "err");
+    $("sTaxa").focus();
+    return;
+  }
+  const snapshot = () => JSON.stringify({
+    whatsapp: CONFIG.whatsapp || "",
+    telefone: CONFIG.telefone || "",
+    email: CONFIG.email || "",
+    instagram: CONFIG.instagram || "",
+    endereco: CONFIG.endereco || "",
+    horario: CONFIG.horario || "",
+    taxaEntrega: CONFIG.taxaEntrega ?? 0,
+    mensagemRodape: CONFIG.mensagemRodape || "",
+    fretesFora: CONFIG.fretesFora || []
+  });
+  const before = snapshot();
+  CONFIG.whatsapp = whats;
   CONFIG.telefone = $("sTelefone").value.trim();
   CONFIG.email = $("sEmail").value.trim();
   CONFIG.instagram = $("sInstagram").value.trim();
-  CONFIG.endereco = $("sEndereco").value.trim();
+  CONFIG.endereco = endereco;
   CONFIG.horario = $("sHorario").value.trim();
-  CONFIG.taxaEntrega = Number(String($("sTaxa").value).replace(",", ".")) || 0;
+  CONFIG.taxaEntrega = taxa;
   CONFIG.mensagemRodape = $("sMensagem").value.trim();
   CONFIG.fretesFora = collectFretes();
+  if (before === snapshot()){
+    toast("Nada mudou", "Os dados da loja já estão salvos assim.");
+    return;
+  }
   markDirty();
   renderDashboard();
   toast("Dados salvos", "Ficaram como rascunho. Clique em Publicar para atualizar o site.");
@@ -2093,6 +2180,7 @@ function saveLoja(){
    FIDELIDADE
    ================================================================ */
 async function loadFidelity(){
+  const req = ++fidReq;
   if (localMode){
     $("fidTbody").innerHTML = "";
     $("fidEmpty").hidden = false;
@@ -2104,10 +2192,12 @@ async function loadFidelity(){
   $("fidCount").textContent = "Carregando clientes…";
   try{
     const d = await apiJson("/api/admin-fidelidade?busca=" + q);
+    if (req !== fidReq) return;
     const list = d.clientes || [];
-    clientsCount = list.length;
+    if (!q) clientsCount = list.length;
     $("fidCount").innerHTML = `<b>${list.length}</b> ${list.length === 1 ? "cliente" : "clientes"}`;
     $("fidEmpty").hidden = list.length > 0;
+    $("fidEmpty").innerHTML = ic("card") + (q ? "Nenhum cliente encontrado para essa busca." : "Nenhum cliente ainda. Quando alguém entrar com Google ou celular, aparece aqui.");
     $("fidTbody").innerHTML = list.map(c => {
       const falta = Math.max(0, (c.ciclo || 10) - (c.carimbos || 0));
       const badge = c.descontoDisponivel
@@ -2135,6 +2225,7 @@ async function loadFidelity(){
       if (b.dataset.fid === "desconto") fidDesconto(uid, b.dataset.on === "1");
     }));
   }catch(e){
+    if (req !== fidReq) return;
     $("fidCount").textContent = "Falha ao carregar";
     $("fidEmpty").hidden = false;
     $("fidEmpty").innerHTML = ic("alert") + esc(e.message || "Não foi possível carregar os clientes.");
@@ -2142,6 +2233,8 @@ async function loadFidelity(){
 }
 
 async function fidAction(acao, uid, extra = {}){
+  if (fidBusy) return false;
+  fidBusy = true;
   try{
     await apiJson("/api/admin-fidelidade", { method:"POST", body: JSON.stringify({ acao, uid, ...extra }) });
     await loadFidelity();
@@ -2149,6 +2242,8 @@ async function fidAction(acao, uid, extra = {}){
   }catch(e){
     toast("Não foi possível", e.message, "err");
     return false;
+  }finally{
+    fidBusy = false;
   }
 }
 
@@ -2195,7 +2290,11 @@ function renderPublishPage(){
     state = "";
     title = "Carregando…";
     text = "Buscando o catálogo e as configurações da loja.";
-  } else if (!serverInfo || serverInfo.tokenConfigured !== true){
+  } else if (!serverInfo){
+    state = "blocked";
+    title = "Não foi possível verificar a conexão";
+    text = "Clique em Verificar conexão para tentar de novo. O catálogo continua disponível para edição e rascunho.";
+  } else if (serverInfo.tokenConfigured !== true){
     state = "blocked";
     title = "Publicação bloqueada";
     text = "O painel precisa da chave de publicação (GITHUB_TOKEN) configurada na Vercel. Enquanto isso, você pode editar e guardar rascunhos.";
@@ -2252,11 +2351,13 @@ async function checkConnection(){
   }
   updatePublishUI();
   renderPublishPage();
-  toast(
-    serverInfo?.tokenConfigured ? "Conexão liberada" : "Ainda bloqueado",
-    serverInfo?.tokenConfigured ? "Você já pode publicar alterações." : "A chave GITHUB_TOKEN ainda não foi encontrada.",
-    serverInfo?.tokenConfigured ? "ok" : "err"
-  );
+  if (!serverInfo){
+    toast("Sem conexão", "Não foi possível verificar o servidor. Tente novamente.", "err");
+  } else if (serverInfo.tokenConfigured === true){
+    toast("Conexão liberada", "Você já pode publicar alterações.");
+  } else {
+    toast("Ainda bloqueado", "A chave GITHUB_TOKEN ainda não foi encontrada.", "err");
+  }
 }
 
 /* ================================================================
@@ -2336,8 +2437,8 @@ function bindEvents(){
   $("pubCheckBtn").addEventListener("click", checkConnection);
   $("pubHelpCheck").addEventListener("click", checkConnection);
   $("pubReloadBtn").addEventListener("click", () => {
-    if (dirty && !confirm("Recarregar do site vai descartar o rascunho atual. Continuar?")) return;
-    localStorage.removeItem(DRAFT_KEY);
+    if (dirty && !confirm("Recarregar do site? O rascunho atual será mantido e você poderá restaurá-lo depois.")) return;
+    saveDraft();
     dirty = false;
     loadConfig();
   });

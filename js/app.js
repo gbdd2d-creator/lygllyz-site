@@ -81,7 +81,9 @@
     </svg>`;
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
-  const imgFor = (p) => p.img && p.img.trim() ? p.img : placeholder(p);
+  const imgFor = (p) => (p.img && p.img.trim())
+    ? p.img
+    : ((Array.isArray(p.imgs) && p.imgs.find((x) => x && String(x).trim())) || placeholder(p));
   // versão miniatura (~360px, pasta img/th/) — muito mais leve de decodificar na grade/ícones
   const thumbURL = (src) => {
     if (!src || src.startsWith("data:")) return src;
@@ -1052,7 +1054,7 @@ let currentQty = 1;
   let fidUser = null; // usuário do Firebase
 
   // carrega o Firebase só quando o navegador estiver livre
-  const fidLib = () => import("./firebase-config.js");
+  const fidLib = () => import("./fidelidade.js");
 
   // token do Firebase (identifica o cliente no servidor)
   let _fidSdk = null;
