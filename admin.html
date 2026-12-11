@@ -221,7 +221,7 @@
   .dash-head h2{font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.6px;line-height:1.1}
   .dash-head p{color:var(--muted);font-size:12.5px;margin-top:6px;max-width:62ch}
   .quick-actions{display:flex;gap:8px;flex-wrap:wrap}
-  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:18px}
   .stat{position:relative;overflow:hidden;padding:16px;border-radius:15px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel),rgba(17,23,14,.7))}
   .stat .s-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
   .stat .s-label{font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted2);font-weight:700}
@@ -334,6 +334,21 @@
   .tag.purple{color:var(--purple-soft);border-color:rgba(155,48,255,.3);background:var(--purple-bg)}
   .tag.red{color:var(--red);border-color:rgba(255,92,92,.3);background:var(--red-bg)}
   .fid-actions{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+
+  /* sugestões */
+  .sug-list{display:flex;flex-direction:column;gap:10px}
+  .sug-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02);transition:border-color .18s,background .18s}
+  .sug-item:hover{border-color:var(--line2)}
+  .sug-item.novo{border-color:rgba(70,214,44,.35);background:rgba(70,214,44,.05)}
+  .sug-ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--purple-bg);color:var(--purple-soft);flex:0 0 auto}
+  .sug-item.novo .sug-ic{background:var(--green-soft);color:var(--green)}
+  .sug-main{min-width:0}
+  .sug-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .sug-nome{font-weight:700;font-size:13px}
+  .sug-meta{font-size:11px;color:var(--muted2)}
+  .sug-msg{font-size:13px;line-height:1.55;color:var(--text);margin-top:6px;white-space:pre-wrap;word-break:break-word}
+  .sug-actions{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;align-items:flex-start}
+  .sug-actions .icon-action{width:30px;height:30px}
 
   /* publicação */
   .pub-hero{display:flex;align-items:flex-start;gap:16px;padding:20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(180deg,var(--panel),rgba(17,23,14,.66));margin-bottom:16px}
@@ -485,6 +500,8 @@
     .cat-row .cat-actions{justify-content:flex-end}
     .freight-row{grid-template-columns:1fr 110px auto}
     .fid-steps{grid-template-columns:1fr}
+    .sug-item{grid-template-columns:auto minmax(0,1fr)}
+    .sug-actions{grid-column:1/-1;justify-content:flex-start}
     .save-bar{flex-direction:column;align-items:stretch;gap:9px}
     .save-bar .btn{width:100%}
     .pub-hero{flex-wrap:wrap}
@@ -614,6 +631,10 @@
       <button class="nav-item" data-nav="fidelidade">
         <svg class="ic"><use href="#i-card"/></svg> Fidelidade
       </button>
+      <button class="nav-item" data-nav="sugestoes">
+        <svg class="ic"><use href="#i-spark"/></svg> Sugestões
+        <span class="nav-count" id="navSugCount" hidden>0</span>
+      </button>
       <span class="side-label">Sistema</span>
       <button class="nav-item" data-nav="publicacao">
         <svg class="ic"><use href="#i-upload"/></svg> Publicação
@@ -708,8 +729,13 @@
           </article>
           <article class="stat red">
             <div class="s-top"><span class="s-label">Clientes</span><span class="s-ic"><svg class="ic"><use href="#i-users"/></svg></span></div>
-            <strong id="statClients">—</strong>
+            <strong id="statClients">-</strong>
             <small>no cartão fidelidade</small>
+          </article>
+          <article class="stat">
+            <div class="s-top"><span class="s-label">Sugestões novas</span><span class="s-ic"><svg class="ic"><use href="#i-spark"/></svg></span></div>
+            <strong id="statSugestoes">-</strong>
+            <small>ideias dos clientes</small>
           </article>
         </div>
 
@@ -844,6 +870,27 @@
           </div>
           <div id="fidEmpty" class="empty" hidden><svg class="ic"><use href="#i-card"/></svg>Nenhum cliente ainda. Quando alguém entrar com Google ou celular, aparece aqui.</div>
         </div>
+      </section>
+
+      <!-- ===================== SUGESTÕES ===================== -->
+      <section class="page" data-page="sugestoes" hidden>
+        <section class="panel">
+          <div class="panel-head">
+            <div><h3>Ideias dos clientes</h3><div class="sub">O que o pessoal pede, sugere e comenta sobre a loja.</div></div>
+            <button class="btn ghost sm" id="sugRefresh"><svg class="ic"><use href="#i-refresh"/></svg> Atualizar</button>
+          </div>
+          <div class="toolbar" style="margin-bottom:12px">
+            <div class="search"><svg class="ic"><use href="#i-search"/></svg><input id="sugSearch" type="search" placeholder="Buscar por nome, contato ou mensagem…" autocomplete="off" /></div>
+            <select id="sugFilter" aria-label="Filtrar sugestões">
+              <option value="">Todas</option>
+              <option value="novo">Não lidas</option>
+              <option value="lido">Lidas</option>
+            </select>
+          </div>
+          <div class="list-meta"><span id="sugCountLabel">—</span></div>
+          <div id="sugList" class="sug-list"></div>
+          <div id="sugEmpty" class="empty" hidden><svg class="ic"><use href="#i-spark"/></svg>Nenhuma sugestão ainda. Quando alguém enviar pelo site, aparece aqui.</div>
+        </section>
       </section>
 
       <!-- ===================== PUBLICAÇÃO ===================== -->
@@ -1004,6 +1051,7 @@ const PAGES = {
   categorias:{title:"Categorias",sub:"Organize as seções que aparecem na loja."},
   loja:{title:"Dados da loja",sub:"Contato, endereço, horários e entrega."},
   fidelidade:{title:"Fidelidade",sub:"Acompanhe os cartões e confirme pedidos."},
+  sugestoes:{title:"Sugestões",sub:"Ideias, pedidos e feedback dos clientes."},
   publicacao:{title:"Publicação",sub:"Revise as alterações e coloque a loja no ar."}
 };
 
@@ -1209,6 +1257,7 @@ function init(){
   verificarServidor();
   loadConfig();
   carregarClientesCount();
+  carregarSugestoesCount();
 }
 
 async function verificarServidor(){
@@ -1523,6 +1572,7 @@ function setPage(page, skipScroll = false){
   if (page === "categorias") renderCats();
   if (page === "loja" && !storeFilled){ fillLoja(); storeFilled = true; }
   if (page === "fidelidade") loadFidelity();
+  if (page === "sugestoes") loadSugestoes();
   if (page === "publicacao") renderPublishPage();
   updatePublishUI();
 }
@@ -1582,6 +1632,7 @@ function renderDashboard(){
   $("statSoldOut").textContent = esgotados.length;
   $("statFeatured").textContent = destaques.length;
   $("statClients").textContent = clientsCount === null ? "—" : clientsCount;
+  $("statSugestoes").textContent = localMode ? "—" : sugNovas;
 
   const hora = new Date().getHours();
   const saud = hora < 12 ? "Bom dia" : hora < 18 ? "Boa tarde" : "Boa noite";
@@ -1598,6 +1649,9 @@ function renderDashboard(){
   }
   if (vazias.length){
     items.push({ic:"tag", tone:"purple", title:vazias.length + (vazias.length === 1 ? " categoria vazia" : " categorias vazias"), desc:"Categorias sem nenhum produto cadastrado.", label:"Ver categorias", action:`data-nav="categorias"`});
+  }
+  if (!localMode && sugNovas > 0){
+    items.push({ic:"spark", tone:"purple", title:sugNovas + (sugNovas === 1 ? " sugestão nova" : " sugestões novas"), desc:"Clientes enviaram ideias pelo site.", label:"Ler sugestões", action:`data-nav="sugestoes"`});
   }
 
   const box = $("attentionList");
@@ -2274,6 +2328,97 @@ async function carregarClientesCount(){
 }
 
 /* ================================================================
+   SUGESTÕES DOS CLIENTES
+   ================================================================ */
+let sugReq = 0;
+let sugNovas = 0;
+
+async function loadSugestoes(){
+  const req = ++sugReq;
+  if (localMode){
+    $("sugList").innerHTML = "";
+    $("sugEmpty").hidden = false;
+    $("sugEmpty").innerHTML = ic("spark") + "As sugestões aparecem no painel publicado, conectado ao Firebase.";
+    $("sugCountLabel").textContent = "Modo local";
+    return;
+  }
+  $("sugCountLabel").textContent = "Carregando sugestões…";
+  try{
+    const busca = encodeURIComponent(($("sugSearch")?.value || "").trim());
+    const status = $("sugFilter")?.value || "";
+    const d = await apiJson(`/api/sugestoes?busca=${busca}&status=${status}`);
+    if (req !== sugReq) return;
+    const list = d.sugestoes || [];
+    sugNovas = d.novas || 0;
+    updateSugBadge();
+    $("sugCountLabel").innerHTML = `<b>${list.length}</b> ${list.length === 1 ? "sugestão" : "sugestões"}${sugNovas ? ` · <b style="color:var(--green)">${sugNovas}</b> não lida${sugNovas > 1 ? "s" : ""}` : ""}`;
+    $("sugEmpty").hidden = list.length > 0;
+    if (!list.length){
+      $("sugList").innerHTML = "";
+      $("sugEmpty").innerHTML = ic("spark") + ((busca || status) ? "Nenhuma sugestão encontrada com esses filtros." : "Nenhuma sugestão ainda. Quando alguém enviar pelo site, aparece aqui.");
+      return;
+    }
+    $("sugList").innerHTML = list.map(s => {
+      const quando = s.criadoEm ? new Date(s.criadoEm).toLocaleString("pt-BR", { day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit" }) : "";
+      const tipoNome = { produto:"Sugestão de produto", site:"Melhoria do site", preco:"Preço / promoção", entrega:"Entrega", atendimento:"Atendimento", outro:"Outro assunto" }[s.tipo] || "Outro assunto";
+      return `<div class="sug-item ${s.status === "novo" ? "novo" : ""}">
+        <div class="sug-ic">${ic("spark")}</div>
+        <div class="sug-main">
+          <div class="sug-top">
+            <span class="sug-nome">${esc(s.nome || "Cliente")}</span>
+            <span class="tag ${s.status === "novo" ? "ok" : ""}">${s.status === "novo" ? "Nova" : "Lida"}</span>
+            <span class="tag">${esc(tipoNome)}</span>
+            <span class="sug-meta">${esc(s.contato || "sem contato")}${quando ? " · " + esc(quando) : ""}</span>
+          </div>
+          <div class="sug-msg">${esc(s.mensagem)}</div>
+        </div>
+        <div class="sug-actions">
+          <button class="icon-action" data-sug="lido" data-id="${esc(s.id)}" data-status="${esc(s.status)}" title="${s.status === "novo" ? "Marcar como lida" : "Marcar como não lida"}">${ic("check")}</button>
+          <button class="icon-action danger" data-sug="excluir" data-id="${esc(s.id)}" title="Excluir">${ic("trash")}</button>
+        </div>
+      </div>`;
+    }).join("");
+    $("sugList").querySelectorAll("[data-sug]").forEach(b => b.addEventListener("click", () => sugAcao(b.dataset.sug, b.dataset.id, b.dataset.status)));
+  }catch(e){
+    if (req !== sugReq) return;
+    $("sugList").innerHTML = "";
+    $("sugEmpty").hidden = false;
+    $("sugEmpty").innerHTML = ic("alert") + esc(e.message || "Não foi possível carregar as sugestões.");
+    $("sugCountLabel").textContent = "Falha ao carregar";
+  }
+}
+
+function updateSugBadge(){
+  const badge = $("navSugCount");
+  if (!badge) return;
+  badge.hidden = !sugNovas;
+  badge.textContent = sugNovas || "";
+}
+
+async function sugAcao(acao, id, statusAtual){
+  if (!id) return;
+  if (acao === "excluir" && !confirm("Excluir esta sugestão?")) return;
+  const novoStatus = acao === "lido" ? (statusAtual === "novo" ? "lido" : "novo") : undefined;
+  try{
+    await apiJson("/api/sugestoes", { method:"POST", body: JSON.stringify({ acao, id, status: novoStatus }) });
+    toast(acao === "excluir" ? "Sugestão excluída" : (novoStatus === "novo" ? "Marcada como não lida" : "Marcada como lida"), "");
+    await loadSugestoes();
+  }catch(e){
+    toast("Não foi possível", e.message, "err");
+  }
+}
+
+async function carregarSugestoesCount(){
+  if (localMode) return;
+  try{
+    const d = await apiJson("/api/sugestoes?status=novo");
+    sugNovas = d.novas || 0;
+    updateSugBadge();
+    if (currentPage === "dashboard") renderDashboard();
+  }catch{}
+}
+
+/* ================================================================
    PUBLICAÇÃO / DETALHES
    ================================================================ */
 function renderPublishPage(){
@@ -2431,6 +2576,12 @@ function bindEvents(){
   $("fidRefresh").addEventListener("click", loadFidelity);
   let fidTimer = null;
   $("fidSearch").addEventListener("input", () => { clearTimeout(fidTimer); fidTimer = setTimeout(loadFidelity, 350); });
+
+  // sugestões
+  $("sugRefresh").addEventListener("click", loadSugestoes);
+  $("sugFilter").addEventListener("change", loadSugestoes);
+  let sugTimer = null;
+  $("sugSearch").addEventListener("input", () => { clearTimeout(sugTimer); sugTimer = setTimeout(loadSugestoes, 350); });
 
   // publicação
   $("pubNowBtn").addEventListener("click", saveToGithub);

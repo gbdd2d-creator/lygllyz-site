@@ -135,7 +135,7 @@
   /* ---------- TROCA DE VIEW (Produtos / A Loja) ---------- */
   let currentView = "inicio";
   function showView(view, opts) {
-    const v = ["inicio", "produtos", "loja", "atacado"].includes(view) ? view : "inicio";
+    const v = ["inicio", "produtos", "loja", "atacado", "sugestoes"].includes(view) ? view : "inicio";
     currentView = v;
     document.querySelectorAll(".view").forEach((s) =>
       s.classList.toggle("is-active", s.dataset.view === v)
@@ -156,7 +156,7 @@
     if (h.startsWith("produto/")) {
       showView("produtos", { noScroll: true });
       openProduct(h.slice(8));
-    } else if (h === "produtos" || h === "loja" || h === "inicio" || h === "atacado") {
+    } else if (h === "produtos" || h === "loja" || h === "inicio" || h === "atacado" || h === "sugestoes") {
       showView(h, { noScroll: true });
     }
   }
@@ -1452,6 +1452,79 @@ let currentQty = 1;
     });
   }
 
+  /* ---------- SUGESTÕES E IDEIAS ---------- */
+  function wireSugestao() {
+    const form = $("sugForm"),
+      ok = $("sugOk"),
+      erro = $("sugErro"),
+      msg = $("sugMensagem"),
+      count = $("sugCount"),
+      btn = $("sugEnviar");
+    if (!form) return;
+
+    const mostrar = (el) => {
+      [form, ok, erro].forEach((e) => (e.hidden = e !== el));
+    };
+
+    // links de WhatsApp dos estados de sucesso/erro
+    const wOk = $("sugWhats"), wErro = $("sugErroWhats");
+    if (wOk) wOk.href = whatsLink("Olá, Lygllyz! Acabei de enviar uma sugestão pelo site. 🦎💡");
+    if (wErro) wErro.href = whatsLink("Olá, Lygllyz! Tentei enviar uma sugestão pelo site, mas deu erro. Posso mandar por aqui?");
+
+    // contador de caracteres
+    if (msg && count) {
+      msg.addEventListener("input", () => {
+        count.textContent = msg.value.length;
+        $("sugInlineErro").hidden = true;
+      });
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const texto = msg.value.trim();
+      if (texto.length < 10) {
+        msg.focus();
+        $("sugInlineErro").textContent = "Escreve pelo menos algumas palavras pra gente entender sua ideia.";
+        $("sugInlineErro").hidden = false;
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "Enviando…";
+      try {
+        const r = await fetch("/api/sugestoes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            nome: $("sugNome").value.trim(),
+            contato: $("sugContato").value.trim(),
+            tipo: $("sugTipo").value,
+            mensagem: texto,
+            site: form.querySelector('[name="site"]').value, // honeypot
+          }),
+        });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(d.error || "Tente de novo em instantes.");
+        $("sugOkMsg").textContent = $("sugContato").value.trim()
+          ? "Valeu por ajudar a Lygllyz a ficar melhor. Como você deixou um contato, a gente responde em breve."
+          : "Valeu por ajudar a Lygllyz a ficar melhor. Sua ideia já entrou na lista da loja.";
+        mostrar(ok);
+        form.reset();
+        if (count) count.textContent = "0";
+      } catch (err) {
+        $("sugErroMsg").textContent = "Não foi possível enviar agora: " + err.message;
+        mostrar(erro);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Enviar sugestão 💡";
+      }
+    });
+
+    const nova = $("sugNova");
+    if (nova) nova.addEventListener("click", () => mostrar(form));
+    const tentar = $("sugTentar");
+    if (tentar) tentar.addEventListener("click", () => mostrar(form));
+  }
+
   /* ---------- INIT ---------- */
   const $prodCount = $("prodCount");
   if ($prodCount) $prodCount.textContent = CONFIG.produtos.filter((p) => !p.esgotado).length;
@@ -1464,6 +1537,7 @@ let currentQty = 1;
   fillContact();
   renderLojaInfo();
   wireFidelidade();
+  wireSugestao();
 
   /* ---------- HERO: alterna os pôsteres (com indicadores e pausa) ---------- */
   (function heroSlider() {

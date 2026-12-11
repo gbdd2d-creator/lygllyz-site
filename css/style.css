@@ -1132,6 +1132,57 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
 [data-theme="light"] .atacado-card{background:#fff;border-color:rgba(31,138,19,.2)}
 [data-theme="light"] .atacado-list li{background:rgba(31,138,19,.05);border-color:rgba(31,138,19,.16)}
 
+/* ---------- SUGESTÕES E IDEIAS ---------- */
+.sug-wrap{max-width:1080px;margin:0 auto;padding:3rem 1.2rem 4rem}
+.sug-intro{text-align:center;max-width:620px;margin:0 auto 2.2rem}
+.sug-sub{color:var(--muted);font-size:1.05rem;line-height:1.6;margin:.9rem 0 1.4rem}
+.sug-sub strong{color:var(--green-bright)}
+.sug-benefits{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.7rem;text-align:left}
+.sug-benefits li{display:flex;align-items:flex-start;gap:.65rem;background:var(--panel);border:1px solid rgba(123,237,90,.16);border-radius:12px;padding:.75rem .9rem;color:var(--muted);font-size:.88rem;line-height:1.45}
+.sug-benefits li span{font-size:1.15rem;line-height:1.2}
+.sug-benefits li strong{color:var(--text);display:block;font-size:.92rem}
+.sug-hint{color:var(--muted);font-size:.85rem;margin-top:1.1rem}
+.sug-card{position:relative;background:linear-gradient(180deg,var(--bg-800),var(--bg-900));border:1px solid rgba(123,237,90,.22);border-radius:22px;padding:2rem 1.6rem;box-shadow:var(--shadow);max-width:680px;margin:0 auto}
+.sug-form{display:grid;gap:1rem}
+.sug-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.sug-field{display:flex;flex-direction:column;gap:.35rem;position:relative}
+.sug-field>span{font-size:.82rem;color:var(--purple-soft);font-weight:600}
+.sug-field>span em{color:var(--muted);font-style:normal;font-weight:400;font-size:.76rem}
+.sug-field input,.sug-field select,.sug-field textarea{
+  width:100%;background:rgba(70,214,44,.05);border:1px solid rgba(123,237,90,.28);
+  border-radius:12px;padding:.85rem .95rem;color:var(--text);font-family:inherit;font-size:.95rem;
+}
+.sug-field textarea{resize:vertical;min-height:120px;line-height:1.5}
+.sug-field input::placeholder,.sug-field textarea::placeholder{color:var(--muted);opacity:.6}
+.sug-field input:focus,.sug-field select:focus,.sug-field textarea:focus{outline:none;border-color:var(--green);background:rgba(70,214,44,.1)}
+.sug-field select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%237bed5a' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .95rem center;padding-right:2.4rem}
+.sug-field select option{background:var(--bg-800);color:var(--text)}
+.sug-counter{position:absolute;right:2px;bottom:-1.15rem;font-size:.72rem;color:var(--muted)}
+.sug-inline-erro{font-size:.82rem;color:#ff8f8f;background:rgba(255,92,92,.1);border:1px solid rgba(255,92,92,.35);border-radius:10px;padding:.55rem .8rem;margin-top:-.35rem}
+[data-theme="light"] .sug-inline-erro{color:#b3261e;background:rgba(179,38,30,.08);border-color:rgba(179,38,30,.3)}
+.sug-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
+.sug-submit{width:100%;margin-top:.4rem}
+.sug-privacy{font-size:.74rem;color:var(--muted);line-height:1.45;text-align:center;margin-top:.2rem}
+.sug-ok,.sug-erro{text-align:center;padding:.6rem 0}
+.sug-ok-ic,.sug-erro-ic{font-size:2.6rem;margin-bottom:.5rem}
+.sug-ok h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.5rem;color:var(--green-bright);margin-bottom:.55rem}
+.sug-ok p,.sug-erro p{color:var(--muted);line-height:1.6;max-width:44ch;margin:0 auto 1.2rem}
+.sug-erro-ic{filter:saturate(1.2)}
+.sug-erro p{color:#ffb3b3}
+.sug-ok-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.sug-ok-actions .btn{min-width:190px}
+@media (max-width:640px){
+  .sug-wrap{padding:2.2rem 1.2rem 3.2rem}
+  .sug-card{padding:1.5rem 1.15rem}
+  .sug-row{grid-template-columns:1fr}
+  .sug-ok-actions .btn{width:100%}
+}
+[data-theme="light"] .sug-card{background:#fff;border-color:rgba(31,138,19,.2)}
+[data-theme="light"] .sug-benefits li{background:rgba(31,138,19,.05);border-color:rgba(31,138,19,.16)}
+[data-theme="light"] .sug-field input,[data-theme="light"] .sug-field select,[data-theme="light"] .sug-field textarea{background:#fff;border-color:rgba(31,138,19,.28)}
+[data-theme="light"] .sug-field select option{background:#fff;color:var(--text)}
+[data-theme="light"] .sug-erro p{color:#b3261e}
+
 /* ======================================================================
    MELHORIAS DE DESIGN — legibilidade, cards, mobile e carrossel
    ====================================================================== */

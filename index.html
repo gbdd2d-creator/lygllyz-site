@@ -87,6 +87,7 @@
         <button class="nav-tab" data-view="produtos">Produtos</button>
         <button class="nav-tab" data-view="loja">A Loja</button>
         <button class="nav-tab" data-view="atacado">Atacado</button>
+        <button class="nav-tab" data-view="sugestoes">Sugestões</button>
         <a class="nav-tab nav-perfil" href="perfil.html" title="Meu perfil">Perfil</a>
       </nav>
 
@@ -360,6 +361,91 @@
     </div>
   </section>
 
+  <!-- ===================== VIEW: SUGESTÕES ===================== -->
+  <section class="view view-sugestoes" data-view="sugestoes">
+    <div class="sug-wrap">
+      <div class="sug-intro">
+        <span class="hero-eyebrow">Ideias · Sugestões · Reclamações</span>
+        <h2 class="section-title">Sua ideia move a Lygllyz</h2>
+        <p class="sug-sub">
+          Falta algum produto? Quer ver uma marca na loja? Tem uma ideia de kit, campanha ou
+          melhoria no site? Manda pra gente — <strong>toda sugestão é lida</strong> e as melhores
+          viram realidade. 🦎
+        </p>
+        <ul class="sug-benefits">
+          <li><span>🛒</span> <strong>Produto novo</strong> — peça um item que você quer comprar aqui</li>
+          <li><span>⚡</span> <strong>Melhoria</strong> — diga o que deixa o site ou a entrega melhor</li>
+          <li><span>🎁</span> <strong>Kit e campanha</strong> — sugira combos, brindes e promoções</li>
+          <li><span>💬</span> <strong>Atendimento</strong> — conte como foi sua experiência com a loja</li>
+        </ul>
+        <p class="sug-hint">
+          Sem conta, sem cadastro. Escreve, envia e pronto — se quiser resposta, deixa seu
+          WhatsApp que a gente chama.
+        </p>
+      </div>
+
+      <div class="sug-card">
+        <form id="sugForm" class="sug-form" novalidate>
+          <div class="sug-row">
+            <label class="sug-field">
+              <span>Seu nome <em>(opcional)</em></span>
+              <input id="sugNome" name="nome" type="text" maxlength="80" placeholder="Como você se chama?" autocomplete="name" />
+            </label>
+            <label class="sug-field">
+              <span>WhatsApp ou e-mail <em>(opcional)</em></span>
+              <input id="sugContato" name="contato" type="text" maxlength="120" placeholder="Pra gente te responder" autocomplete="email" />
+            </label>
+          </div>
+
+          <label class="sug-field">
+            <span>Assunto</span>
+            <select id="sugTipo" name="tipo">
+              <option value="produto">Sugestão de produto</option>
+              <option value="site">Melhoria do site</option>
+              <option value="preco">Preço / promoção</option>
+              <option value="entrega">Entrega</option>
+              <option value="atendimento">Atendimento</option>
+              <option value="outro" selected>Outro assunto</option>
+            </select>
+          </label>
+
+          <label class="sug-field">
+            <span>Sua sugestão</span>
+            <textarea id="sugMensagem" name="mensagem" rows="5" maxlength="600"
+              placeholder="Ex.: Queria ver sedas O2 Brown no tamanho 1 1/4…"></textarea>
+            <span class="sug-counter"><span id="sugCount">0</span>/600</span>
+          </label>
+          <p id="sugInlineErro" class="sug-inline-erro" hidden></p>
+
+          <!-- honeypot anti-robô (escondido das pessoas) -->
+          <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="sug-hp" />
+
+          <button id="sugEnviar" class="btn btn-green sug-submit" type="submit">Enviar sugestão 💡</button>
+          <p class="sug-privacy">Ao enviar, você concorda que a Lygllyz use sua mensagem para melhorar a loja. Venda +18.</p>
+        </form>
+
+        <div id="sugOk" class="sug-ok" hidden>
+          <div class="sug-ok-ic">✅</div>
+          <h3>Recebemos sua ideia!</h3>
+          <p id="sugOkMsg">Valeu por ajudar a Lygllyz a ficar melhor. Se você deixou um contato, a gente responde em breve.</p>
+          <div class="sug-ok-actions">
+            <button id="sugNova" class="btn btn-ghost" type="button">Enviar outra sugestão</button>
+            <a id="sugWhats" class="btn btn-green" href="#" target="_blank" rel="noopener">Falar no WhatsApp 💬</a>
+          </div>
+        </div>
+
+        <div id="sugErro" class="sug-erro" hidden>
+          <div class="sug-erro-ic">⚠️</div>
+          <p id="sugErroMsg">Não foi possível enviar agora.</p>
+          <div class="sug-ok-actions">
+            <button id="sugTentar" class="btn btn-ghost" type="button">Tentar de novo</button>
+            <a id="sugErroWhats" class="btn btn-green" href="#" target="_blank" rel="noopener">Falar no WhatsApp 💬</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer">
     <div class="footer-cols">
@@ -382,6 +468,7 @@
           <a href="#grid" data-view="produtos">Produtos</a>
           <a href="#" data-view="loja">A Loja</a>
           <a href="#" data-view="atacado">Atacado</a>
+          <a href="#" data-view="sugestoes">Sugestões 💡</a>
           <a href="perfil.html">Cartão de fidelidade 🎁</a>
           <a id="footer-whats" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
         </nav>
