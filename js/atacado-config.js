@@ -331,7 +331,7 @@ const ATACADO = {
       "nome": "Sadhu Premium Mega Large",
       "cat": "piteira",
       "preco": 107.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/pit-sadhupremium-r2.jpg",
       "imgs": [
@@ -348,7 +348,7 @@ const ATACADO = {
       "nome": "GURU ISPIRIT Mega Large",
       "cat": "piteira",
       "preco": 76.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/pit-guru.jpg",
       "imgs": [
@@ -364,7 +364,7 @@ const ATACADO = {
       "nome": "La Revolución Ultra Longa",
       "cat": "piteira",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/pit-larevolucion.jpg",
       "imgs": [
@@ -379,7 +379,7 @@ const ATACADO = {
       "nome": "Bem Bolado Extra Large",
       "cat": "piteira",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/pit-bembolado.jpg",
       "imgs": [
@@ -395,7 +395,7 @@ const ATACADO = {
       "nome": "Piteira de Vidro Hórus P",
       "cat": "vidro",
       "preco": 12,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/vid-p.jpg",
       "imgs": [
@@ -409,7 +409,7 @@ const ATACADO = {
       "nome": "Piteira de Vidro Hórus M",
       "cat": "vidro",
       "preco": 16,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/vid-m.jpg",
       "imgs": [
@@ -424,7 +424,7 @@ const ATACADO = {
       "nome": "Piteira de Vidro Hórus G",
       "cat": "vidro",
       "preco": 20,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/vid-g.jpg",
       "imgs": [
@@ -439,7 +439,7 @@ const ATACADO = {
       "nome": "Piteira de Vidro Hórus GG",
       "cat": "vidro",
       "preco": 24,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/vid-gg.jpg",
       "imgs": [
@@ -454,7 +454,7 @@ const ATACADO = {
       "nome": "Piteira de Vidro Hórus XG",
       "cat": "vidro",
       "preco": 32,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/vid-xg.jpg",
       "imgs": [
@@ -468,7 +468,7 @@ const ATACADO = {
       "nome": "Case Iguaria P + Brindes",
       "cat": "case",
       "preco": 60,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-iguaria.jpg",
       "imgs": [
@@ -482,7 +482,7 @@ const ATACADO = {
       "nome": "Case Hórus M",
       "cat": "case",
       "preco": 80,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-horusm.jpg",
       "imgs": [
@@ -497,7 +497,7 @@ const ATACADO = {
       "nome": "Case Hórus G",
       "cat": "case",
       "preco": 96,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-horusg.jpg",
       "imgs": [
@@ -511,7 +511,7 @@ const ATACADO = {
       "nome": "Case SADHU Full Print Impermeável G",
       "cat": "case",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-sadhufull.jpg",
       "imgs": [
@@ -526,7 +526,7 @@ const ATACADO = {
       "nome": "Case SADHU Pocket Multicolor Impermeável P",
       "cat": "case",
       "preco": 68.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-sadhupocket.jpg",
       "imgs": [
@@ -541,7 +541,7 @@ const ATACADO = {
       "nome": "Case LowDog Multicolor G",
       "cat": "case",
       "preco": 56.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/case-lowdog.jpg",
       "imgs": [
@@ -556,7 +556,7 @@ const ATACADO = {
       "nome": "RDZ Mini Kit de Bolso Multicolor",
       "cat": "kit",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/kit-bolso.jpg",
       "imgs": [
@@ -571,7 +571,7 @@ const ATACADO = {
       "nome": "Kit LowDog Multicolor",
       "cat": "kit",
       "preco": 96.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/kit-lowdog.jpg",
       "imgs": [
@@ -586,7 +586,7 @@ const ATACADO = {
       "nome": "Mini Kit RDZ Multicores",
       "cat": "kit",
       "preco": 48.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/kit-rdz.jpg",
       "imgs": [
@@ -962,7 +962,7 @@ const ATACADO = {
       "nome": "Kit SADHU Tesoura Full Metal + Cuia",
       "cat": "acessorio",
       "preco": 33.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/kit-sadhu-tesoura-full-metal-cuia-1.jpg",
       "imgs": [
@@ -1128,7 +1128,7 @@ const ATACADO = {
       "nome": "GURU ISPIRIT X-Large",
       "cat": "piteira",
       "preco": 76.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "desc": "Piteiras Guru Ispirit X-Large — papelão firme e tamanho maior. Novidade."
     },
@@ -1211,7 +1211,7 @@ const ATACADO = {
       "nome": "1 unid kit case estojo + seda king + isqueiro + piteira de vidro + ZIPLOCK (com ou sem estampa)",
       "cat": "for-kit-completo",
       "preco": 25.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-case-estojo-seda-king-isqueiro-piteira-de-vidro-ziplock-com-ou-sem-estampa.jpg"
     },
@@ -1229,7 +1229,7 @@ const ATACADO = {
       "nome": "10 unid Piteira de vidro black artística (modelos variados)",
       "cat": "for-piteira-de-vidro",
       "preco": 251.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-black-artistica-modelos-variados.jpg"
     },
@@ -1238,7 +1238,7 @@ const ATACADO = {
       "nome": "10 unida Case estojo rdz para kit cores variadas",
       "cat": "for-case-estojo",
       "preco": 228,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unida-case-estojo-rdz-para-kit-cores-variadas.jpg"
     },
@@ -1247,7 +1247,7 @@ const ATACADO = {
       "nome": "10 unids Case para kit 13 x 9 cm (sem adesivo)",
       "cat": "for-case-estojo",
       "preco": 156,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unids-case-para-kit-13-x-9-cm-sem-adesivo.jpg"
     },
@@ -1283,7 +1283,7 @@ const ATACADO = {
       "nome": "5 unid slick KitHax 16 ml 4 divisórias",
       "cat": "for-slicks-silicone",
       "preco": 120,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid-slick-kithax-16-ml-4-divisorias.jpg"
     },
@@ -1355,7 +1355,7 @@ const ATACADO = {
       "nome": "Kit 10 unids Piteira de vidro artistica especial miniatura (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 237.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-10-unids-piteira-de-vidro-artistica-especial-miniatura-aleatorio.jpg"
     },
@@ -1364,7 +1364,7 @@ const ATACADO = {
       "nome": "Kit rdz completo medio com 8 itens + case (com ou sem estampa)",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-rdz-completo-medio-com-8-itens-case-com-ou-sem-estampa-1.jpg"
     },
@@ -1373,7 +1373,7 @@ const ATACADO = {
       "nome": "kit RDZ slim completos (confirmar cores disponíveis)",
       "cat": "for-kit-completo",
       "preco": 48.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-rdz-slim-completos-confirmar-cores-disponiveis.jpg"
     },
@@ -1391,7 +1391,7 @@ const ATACADO = {
       "nome": "PROMOÇÃO - 10 unids piteiras artísticas variadas",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-promocao---10-unids-piteiras-artisticas-variadas.jpg"
     },
@@ -1471,7 +1471,7 @@ const ATACADO = {
       "nome": "1 und bong Hello Kitty do Mal",
       "cat": "for-bong-pipe",
       "preco": 100,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-bong-hello-kitty-do-mal.jpg"
     },
@@ -1480,7 +1480,7 @@ const ATACADO = {
       "nome": "1 und case cânhamo slim Sadhu",
       "cat": "for-case-estojo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-canhamo-slim-sadhu.jpg"
     },
@@ -1489,7 +1489,7 @@ const ATACADO = {
       "nome": "1 Und case Puff Mini vents",
       "cat": "for-case-estojo",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-puff-mini-vents.jpg"
     },
@@ -1498,7 +1498,7 @@ const ATACADO = {
       "nome": "1 Und case Puff pro vents",
       "cat": "for-case-estojo",
       "preco": 174,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-puff-pro-vents.jpg"
     },
@@ -1507,7 +1507,7 @@ const ATACADO = {
       "nome": "1 Und case Puff slim vents",
       "cat": "for-case-estojo",
       "preco": 93.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-puff-slim-vents.jpg"
     },
@@ -1552,7 +1552,7 @@ const ATACADO = {
       "nome": "1 und Display piteira papel abduzido extra longa",
       "cat": "for-piteiras-de-papel",
       "preco": 137.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-display-piteira-papel-abduzido-extra-longa.jpg"
     },
@@ -1687,7 +1687,7 @@ const ATACADO = {
       "nome": "1 Und. Case Puff pro rosa - modelo novo",
       "cat": "for-case-estojo",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-puff-pro-rosa---modelo-novo.jpg"
     },
@@ -1705,7 +1705,7 @@ const ATACADO = {
       "nome": "1 Und. Piteira de vidro Panda",
       "cat": "for-piteira-de-vidro",
       "preco": 36.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-piteira-de-vidro-panda.jpg"
     },
@@ -1714,7 +1714,7 @@ const ATACADO = {
       "nome": "1 Und. Puff Classic verde - modelo novo",
       "cat": "for-case-estojo",
       "preco": 108,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-puff-classic-verde---modelo-novo.jpg"
     },
@@ -1768,7 +1768,7 @@ const ATACADO = {
       "nome": "1 unid Bandeja plastico hello kitty",
       "cat": "for-bandejas",
       "preco": 15.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-plastico-hello-kitty.jpg"
     },
@@ -1831,7 +1831,7 @@ const ATACADO = {
       "nome": "1 unid Case anti impacto pequena",
       "cat": "for-case-estojo",
       "preco": 26,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-anti-impacto-pequena.jpg"
     },
@@ -1840,7 +1840,7 @@ const ATACADO = {
       "nome": "1 unid Case com senha sem logo",
       "cat": "for-case-estojo",
       "preco": 100,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-com-senha-sem-logo.jpg"
     },
@@ -1849,7 +1849,7 @@ const ATACADO = {
       "nome": "1 unid Case estojo rdz para kit azul",
       "cat": "for-case-estojo",
       "preco": 27.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-azul.jpg"
     },
@@ -1858,7 +1858,7 @@ const ATACADO = {
       "nome": "1 unid Case estojo rdz para kit preto",
       "cat": "for-case-estojo",
       "preco": 27.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-preto.jpg"
     },
@@ -1867,7 +1867,7 @@ const ATACADO = {
       "nome": "1 unid Case estojo rdz para kit verde",
       "cat": "for-case-estojo",
       "preco": 27.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-verde.jpg"
     },
@@ -1876,7 +1876,7 @@ const ATACADO = {
       "nome": "1 unid Case estojo rdz para kit vermelho",
       "cat": "for-case-estojo",
       "preco": 27.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-vermelho.jpg"
     },
@@ -1885,7 +1885,7 @@ const ATACADO = {
       "nome": "1 unid Case estojo slim rdz para kit rosa",
       "cat": "for-case-estojo",
       "preco": 27.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-slim-rdz-para-kit-rosa.jpg"
     },
@@ -1894,7 +1894,7 @@ const ATACADO = {
       "nome": "1 unid Case para kit 13 x 9 cm (com ou sem logo RDZ)",
       "cat": "for-case-estojo",
       "preco": 24.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-para-kit-13-x-9-cm-com-ou-sem-logo-rdz.jpg"
     },
@@ -1903,7 +1903,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Classic Bege",
       "cat": "for-case-estojo",
       "preco": 103.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-bege.jpg"
     },
@@ -1912,7 +1912,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Classic preto",
       "cat": "for-case-estojo",
       "preco": 103.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-preto.jpg"
     },
@@ -1921,7 +1921,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Classic Raw castor",
       "cat": "for-case-estojo",
       "preco": 135.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-raw-castor.jpg"
     },
@@ -1930,7 +1930,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Classic Raw castor (cópia)",
       "cat": "for-case-estojo",
       "preco": 135.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-raw-castor-copia.jpg"
     },
@@ -1939,7 +1939,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Clássico Colors lilás",
       "cat": "for-case-estojo",
       "preco": 105.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classico-colors-lilas.jpg"
     },
@@ -1948,7 +1948,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Clássico Colors marrom",
       "cat": "for-case-estojo",
       "preco": 105.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classico-colors-marrom.jpg"
     },
@@ -1957,7 +1957,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Life Slim Badego",
       "cat": "for-case-estojo",
       "preco": 94.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-badego.jpg"
     },
@@ -1966,7 +1966,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Life Slim Creme",
       "cat": "for-case-estojo",
       "preco": 89.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-creme.jpg"
     },
@@ -1975,7 +1975,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Life Slim Edição Collab Aleda",
       "cat": "for-case-estojo",
       "preco": 93.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-edicao-collab-aleda.jpg"
     },
@@ -1984,7 +1984,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Life Slim Preto",
       "cat": "for-case-estojo",
       "preco": 89.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-preto.jpg"
     },
@@ -1993,7 +1993,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro Colors lilás",
       "cat": "for-case-estojo",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-colors-lilas.jpg"
     },
@@ -2002,7 +2002,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro Colors marrom",
       "cat": "for-case-estojo",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-colors-marrom.jpg"
     },
@@ -2011,7 +2011,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro preta",
       "cat": "for-case-estojo",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-preta.jpg"
     },
@@ -2020,7 +2020,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro RAW black lançamento",
       "cat": "for-case-estojo",
       "preco": 186.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-black-lancamento.jpg"
     },
@@ -2029,7 +2029,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro RAW cream",
       "cat": "for-case-estojo",
       "preco": 186.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-cream.jpg"
     },
@@ -2038,7 +2038,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Pro RAW vermelha lançamento",
       "cat": "for-case-estojo",
       "preco": 186.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-vermelha-lancamento.jpg"
     },
@@ -2047,7 +2047,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Slim Colors Lilás",
       "cat": "for-case-estojo",
       "preco": 94.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-slim-colors-lilas.jpg"
     },
@@ -2056,7 +2056,7 @@ const ATACADO = {
       "nome": "1 unid Case Puff Slim Colors Marrom",
       "cat": "for-case-estojo",
       "preco": 93.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-slim-colors-marrom.jpg"
     },
@@ -2325,7 +2325,7 @@ const ATACADO = {
       "nome": "1 unid kit low dog rosa",
       "cat": "for-kit-completo",
       "preco": 96.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-low-dog-rosa.jpg"
     },
@@ -2334,7 +2334,7 @@ const ATACADO = {
       "nome": "1 unid kit low dog roxo",
       "cat": "for-kit-completo",
       "preco": 94.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-low-dog-roxo.jpg"
     },
@@ -2343,7 +2343,7 @@ const ATACADO = {
       "nome": "1 unid Kit na lata toka hauu",
       "cat": "for-kit-completo",
       "preco": 43.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-na-lata-toka-hauu.jpg"
     },
@@ -2352,7 +2352,7 @@ const ATACADO = {
       "nome": "1 unid Lata toka hauu",
       "cat": "for-case-estojo",
       "preco": 18.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-lata-toka-hauu.jpg"
     },
@@ -2388,7 +2388,7 @@ const ATACADO = {
       "nome": "1 unid Pipe hello Kitty silicone com vidro",
       "cat": "for-bong-pipe",
       "preco": 35.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-pipe-hello-kitty-silicone-com-vidro.jpg"
     },
@@ -2415,7 +2415,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro antiestress 4/5/6/7mm",
       "cat": "for-piteira-de-vidro",
       "preco": 13.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-antiestress-4-5-6-7mm.jpg"
     },
@@ -2424,7 +2424,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro artística bong",
       "cat": "for-piteira-de-vidro",
       "preco": 37.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-bong.jpg"
     },
@@ -2433,7 +2433,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro artística cogumelo",
       "cat": "for-piteira-de-vidro",
       "preco": 35.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-cogumelo.jpg"
     },
@@ -2442,7 +2442,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro artística polvo",
       "cat": "for-piteira-de-vidro",
       "preco": 36.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-polvo.jpg"
     },
@@ -2451,7 +2451,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro artística saco de dinheiro money",
       "cat": "for-piteira-de-vidro",
       "preco": 35,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-saco-de-dinheiro-money.jpg"
     },
@@ -2460,7 +2460,7 @@ const ATACADO = {
       "nome": "1 unid Piteira de vidro Barbie",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-barbie.jpg"
     },
@@ -2469,7 +2469,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro bocal inflado colors rdz",
       "cat": "for-piteira-de-vidro",
       "preco": 14.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-bocal-inflado-colors-rdz.jpg"
     },
@@ -2478,7 +2478,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro chapéu de bruxa",
       "cat": "for-piteira-de-vidro",
       "preco": 33.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-chapeu-de-bruxa.jpg"
     },
@@ -2487,7 +2487,7 @@ const ATACADO = {
       "nome": "1 unid Piteira de vidro de time (escolher time no whats)",
       "cat": "for-piteira-de-vidro",
       "preco": 19.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-de-time-escolher-time-no-whats.jpg"
     },
@@ -2496,7 +2496,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro full black variadas",
       "cat": "for-piteira-de-vidro",
       "preco": 43.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-full-black-variadas.jpg"
     },
@@ -2505,7 +2505,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro gelo",
       "cat": "for-piteira-de-vidro",
       "preco": 36.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gelo.jpg"
     },
@@ -2514,7 +2514,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro gelo rdz",
       "cat": "for-piteira-de-vidro",
       "preco": 14.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gelo-rdz.jpg"
     },
@@ -2523,7 +2523,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro gorro artística natal papai Noel",
       "cat": "for-piteira-de-vidro",
       "preco": 36.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gorro-artistica-natal-papai-noel.jpg"
     },
@@ -2532,7 +2532,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro hello kitty",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-hello-kitty.jpg"
     },
@@ -2541,7 +2541,7 @@ const ATACADO = {
       "nome": "1 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
       "preco": 20.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-rdz-com-bocal.jpg"
     },
@@ -2550,7 +2550,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro RDZ sem bocal",
       "cat": "for-piteira-de-vidro",
       "preco": 14.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-rdz-sem-bocal.jpg"
     },
@@ -2559,7 +2559,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro tentáculos",
       "cat": "for-piteira-de-vidro",
       "preco": 35,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-tentaculos.jpg"
     },
@@ -2568,7 +2568,7 @@ const ATACADO = {
       "nome": "1 unid piteira de vidro vac stack",
       "cat": "for-piteira-de-vidro",
       "preco": 43.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-vac-stack.jpg"
     },
@@ -2577,7 +2577,7 @@ const ATACADO = {
       "nome": "1 unid piteira melzinho",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-melzinho.jpg"
     },
@@ -2694,7 +2694,7 @@ const ATACADO = {
       "nome": "1 unidade piteira anti de vidro estresse 5 e 6 mm",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unidade-piteira-anti-de-vidro-estresse-5-e-6-mm.jpg"
     },
@@ -2703,7 +2703,7 @@ const ATACADO = {
       "nome": "1 unidade piteira de vidro espiral gringa 7cm 7mm",
       "cat": "for-piteira-de-vidro",
       "preco": 32.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unidade-piteira-de-vidro-espiral-gringa-7cm-7mm.jpg"
     },
@@ -2757,7 +2757,7 @@ const ATACADO = {
       "nome": "10 Piteira de vidro melzinho RDZ",
       "cat": "for-piteira-de-vidro",
       "preco": 156,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-piteira-de-vidro-melzinho-rdz.jpg"
     },
@@ -2766,7 +2766,7 @@ const ATACADO = {
       "nome": "10 Piteira de vidro variadas",
       "cat": "for-piteira-de-vidro",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-piteira-de-vidro-variadas.jpg"
     },
@@ -2775,7 +2775,7 @@ const ATACADO = {
       "nome": "10 Piteiras de vidro melzinho rdz (consultar cores disponiveis)",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-piteiras-de-vidro-melzinho-rdz-consultar-cores-disponiveis.jpg"
     },
@@ -2784,7 +2784,7 @@ const ATACADO = {
       "nome": "10 Und piteira de vidro espiral suspensão",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-und-piteira-de-vidro-espiral-suspensao.jpg"
     },
@@ -2793,7 +2793,7 @@ const ATACADO = {
       "nome": "10 uni de Limpadores de piteira",
       "cat": "for-piteira-de-vidro",
       "preco": 4.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-uni-de-limpadores-de-piteira.jpg"
     },
@@ -2847,7 +2847,7 @@ const ATACADO = {
       "nome": "10 unid Kit rdz completo medio (escolher cores no whatspp)",
       "cat": "for-kit-completo",
       "preco": 402.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-kit-rdz-completo-medio-escolher-cores-no-whatspp.jpg"
     },
@@ -2856,7 +2856,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro antiestress 4/5/6/7mm",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-antiestress-4-5-6-7mm.jpg"
     },
@@ -2865,7 +2865,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro bocal inflado colors rd",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-bocal-inflado-colors-rd.jpg"
     },
@@ -2874,7 +2874,7 @@ const ATACADO = {
       "nome": "10 unid Piteira de vidro canudo mel",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-canudo-mel.jpg"
     },
@@ -2883,7 +2883,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro gelo rdz",
       "cat": "for-piteira-de-vidro",
       "preco": 86.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-gelo-rdz.jpg"
     },
@@ -2892,7 +2892,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro melzinho",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-melzinho.jpg"
     },
@@ -2901,7 +2901,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro pote com Melzinho",
       "cat": "for-piteira-de-vidro",
       "preco": 120,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-pote-com-melzinho.jpg"
     },
@@ -2910,7 +2910,7 @@ const ATACADO = {
       "nome": "10 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
       "preco": 121.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-rdz-com-bocal.jpg"
     },
@@ -2919,7 +2919,7 @@ const ATACADO = {
       "nome": "10 unid piteira de vidro RDZ sem bocal",
       "cat": "for-piteira-de-vidro",
       "preco": 106.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-rdz-sem-bocal.jpg"
     },
@@ -2928,7 +2928,7 @@ const ATACADO = {
       "nome": "10 unid Piteira lollipop Barbie (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 106.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-barbie-aleatorio.jpg"
     },
@@ -2937,7 +2937,7 @@ const ATACADO = {
       "nome": "10 unid Piteira lollipop hello kitty (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 106.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-hello-kitty-aleatorio.jpg"
     },
@@ -2946,7 +2946,7 @@ const ATACADO = {
       "nome": "10 unid Piteira lollipop Simpsons (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 106.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-simpsons-aleatorio.jpg"
     },
@@ -3000,7 +3000,7 @@ const ATACADO = {
       "nome": "10 unidades Piteira de vidro Lollypop Barbie",
       "cat": "for-piteira-de-vidro",
       "preco": 108,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade"
     },
     {
@@ -3008,7 +3008,7 @@ const ATACADO = {
       "nome": "10 unids Case para kit 13 x 9 cm (com adesivo)",
       "cat": "for-case-estojo",
       "preco": 156,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unids-case-para-kit-13-x-9-cm-com-adesivo.jpg"
     },
@@ -3053,7 +3053,7 @@ const ATACADO = {
       "nome": "100 Piteira de vidro 5/7cm variadas",
       "cat": "for-piteira-de-vidro",
       "preco": 216,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-100-piteira-de-vidro-57cm-variadas.jpg"
     },
@@ -3062,7 +3062,7 @@ const ATACADO = {
       "nome": "100 Piteira de vidro melzinho rdz",
       "cat": "for-piteira-de-vidro",
       "preco": 793.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-100-piteira-de-vidro-melzinho-rdz.jpg"
     },
@@ -3134,7 +3134,7 @@ const ATACADO = {
       "nome": "1Und. Piteira de vidro Boneco de Neve",
       "cat": "for-piteira-de-vidro",
       "preco": 36.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-1und-piteira-de-vidro-boneco-de-neve.jpg"
     },
@@ -3161,7 +3161,7 @@ const ATACADO = {
       "nome": "20 unid Case para kit 13 x 9 cm",
       "cat": "for-case-estojo",
       "preco": 384,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-20-unid-case-para-kit-13-x-9-cm.jpg"
     },
@@ -3170,7 +3170,7 @@ const ATACADO = {
       "nome": "20 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
       "preco": 235.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-20-unid-piteira-de-vidro-rdz-com-bocal.jpg"
     },
@@ -3179,7 +3179,7 @@ const ATACADO = {
       "nome": "20 unids Case estojo rdz para kit cores variadas",
       "cat": "for-case-estojo",
       "preco": 391,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-20-unids-case-estojo-rdz-para-kit-cores-variadas.jpg"
     },
@@ -3197,7 +3197,7 @@ const ATACADO = {
       "nome": "200 Piteira de vidro simples variados",
       "cat": "for-piteira-de-vidro",
       "preco": 345,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-200-piteira-de-vidro-simples-variados.jpg"
     },
@@ -3206,7 +3206,7 @@ const ATACADO = {
       "nome": "20unid piteira de vidro bocal inflado colors rdz",
       "cat": "for-piteira-de-vidro",
       "preco": 163.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-20unid-piteira-de-vidro-bocal-inflado-colors-rdz.jpg"
     },
@@ -3215,7 +3215,7 @@ const ATACADO = {
       "nome": "25 Piteira de vidro 7cm",
       "cat": "for-piteira-de-vidro",
       "preco": 81.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-25-piteira-de-vidro-7cm.jpg"
     },
@@ -3224,7 +3224,7 @@ const ATACADO = {
       "nome": "25 unid Piteira de vidro 5cm",
       "cat": "for-piteira-de-vidro",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-25-unid-piteira-de-vidro-5cm.jpg"
     },
@@ -3260,7 +3260,7 @@ const ATACADO = {
       "nome": "5 Unid - kits completo case grande RDZ",
       "cat": "for-kit-completo",
       "preco": 222,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid---kits-completo-case-grande-rdz-lilas-azul-bb-preto-verde-rosa-vermelho.jpg"
     },
@@ -3278,7 +3278,7 @@ const ATACADO = {
       "nome": "5 unid Piteira lollipop Barbie (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid-piteira-lollipop-barbie-aleatorio.jpg"
     },
@@ -3287,7 +3287,7 @@ const ATACADO = {
       "nome": "5 unid Piteira lollipop hello kitty (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid-piteira-lollipop-hello-kitty-aleatorio.jpg"
     },
@@ -3296,7 +3296,7 @@ const ATACADO = {
       "nome": "5 unid Piteira lollipop Simpsons (aleatório)",
       "cat": "for-piteira-de-vidro",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid-piteira-lollipop-simpsons-aleatorio.jpg"
     },
@@ -3341,7 +3341,7 @@ const ATACADO = {
       "nome": "50 Piteira de vidro variadas 6/7cm",
       "cat": "for-piteira-de-vidro",
       "preco": 144,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-50-piteira-de-vidro-variadas-67cm.jpg"
     },
@@ -3350,7 +3350,7 @@ const ATACADO = {
       "nome": "50 unid Case para kit 13 x 9 cm (com ou sem logo RDZ )",
       "cat": "for-case-estojo",
       "preco": 805,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-50-unid-case-para-kit-13-x-9-cm-com-ou-sem-logo-rdz.jpg"
     },
@@ -3359,7 +3359,7 @@ const ATACADO = {
       "nome": "50 unid piteira de vidro simples",
       "cat": "for-piteira-de-vidro",
       "preco": 132,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-50-unid-piteira-de-vidro-simples.jpg"
     },
@@ -3368,7 +3368,7 @@ const ATACADO = {
       "nome": "50 unids Case slim estojo rdz para kit cores variadas",
       "cat": "for-case-estojo",
       "preco": 915.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-50-unids-case-slim-estojo-rdz-para-kit-cores-variadas.jpg"
     },
@@ -3610,7 +3610,7 @@ const ATACADO = {
       "nome": "Bong Hello kitty 1 unidade",
       "cat": "for-bong-pipe",
       "preco": 100,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-bong-hello-kitty-1-unidade.jpg"
     },
@@ -3655,7 +3655,7 @@ const ATACADO = {
       "nome": "Caixa expositor com 15 unidades piteira de vidro 7 cm 5mm (cópia)",
       "cat": "for-piteira-de-vidro",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-expositor-com-15-unidades-piteira-de-vidro-7-cm-5mm-copia.jpg"
     },
@@ -3664,7 +3664,7 @@ const ATACADO = {
       "nome": "Caixa Piteira To Na Bê Elementos Hiper Longa C/21",
       "cat": "for-piteiras-de-papel",
       "preco": 137.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-elementos-hiper-longa-c-21.jpg"
     },
@@ -3673,7 +3673,7 @@ const ATACADO = {
       "nome": "Caixa Piteira To Na Bê Large Papel Vergê C/30 Model:Cogumelo Psicodélico",
       "cat": "for-piteiras-de-papel",
       "preco": 116.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-large-papel-verge-c-30-model-cogumelo-psicodelico.jpg"
     },
@@ -3682,7 +3682,7 @@ const ATACADO = {
       "nome": "Caixa Piteira To Na Bê Large Tech House C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 56.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-large-tech-house-c-24.jpg"
     },
@@ -3691,7 +3691,7 @@ const ATACADO = {
       "nome": "Caixa Piteira To Na Bê Premium Extra Large C/24 Model:Baile e Funk",
       "cat": "for-piteiras-de-papel",
       "preco": 107.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-premium-extra-large-c-24-model-baile-e-funk.jpg"
     },
@@ -3700,7 +3700,7 @@ const ATACADO = {
       "nome": "Caixa Piteira To Na Bê Super Large C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 108,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-super-large-c-24.jpg"
     },
@@ -3826,7 +3826,7 @@ const ATACADO = {
       "nome": "Case estojo rdz com espaço para bandeja",
       "cat": "for-case-estojo",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-estojo-rdz-com-espaco-para-bandeja-lilas-preto-rosa.jpg"
     },
@@ -3835,7 +3835,7 @@ const ATACADO = {
       "nome": "Case hello kitty RDZ 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-hello-kitty-rdz-1-unid.jpg"
     },
@@ -3844,7 +3844,7 @@ const ATACADO = {
       "nome": "Case low dog (escolher cor no chat)",
       "cat": "for-case-estojo",
       "preco": 56.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-low-dog-escolher-cor-no-chat.jpg"
     },
@@ -3853,7 +3853,7 @@ const ATACADO = {
       "nome": "Case p kit média Rdz",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-p-kit-media-rdz-barbie-meninas-poderosa-hello-kit.jpg"
     },
@@ -3862,7 +3862,7 @@ const ATACADO = {
       "nome": "Case para isqueiro e back de silicone Cola Ai",
       "cat": "for-acessorios",
       "preco": 43.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-isqueiro-e-back-de-silicone-cola-ai.jpg"
     },
@@ -3871,7 +3871,7 @@ const ATACADO = {
       "nome": "Case para kit 15x9 grande",
       "cat": "for-case-estojo",
       "preco": 25.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-15x9-grande.jpg"
     },
@@ -3880,7 +3880,7 @@ const ATACADO = {
       "nome": "Case para kit Barbie 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-barbie-1-unid.jpg"
     },
@@ -3889,7 +3889,7 @@ const ATACADO = {
       "nome": "Case para kit Barbie 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-barbie-1-unid.jpg"
     },
@@ -3898,7 +3898,7 @@ const ATACADO = {
       "nome": "Case para kit hora da aventura 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-hora-da-aventura-1-unid.jpg"
     },
@@ -3907,7 +3907,7 @@ const ATACADO = {
       "nome": "Case para kit hora da aventura 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-hora-da-aventura-1-unid.jpg"
     },
@@ -3916,7 +3916,7 @@ const ATACADO = {
       "nome": "Case para kit meninas super poderosas 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-meninas-super-poderosas-1-unid.jpg"
     },
@@ -3925,7 +3925,7 @@ const ATACADO = {
       "nome": "Case para kit Rick e Morty 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-rick-e-morty-1-unid.jpg"
     },
@@ -3934,7 +3934,7 @@ const ATACADO = {
       "nome": "Case pocket sadhu",
       "cat": "for-case-estojo",
       "preco": 68.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-pocket-sadhu.jpg"
     },
@@ -3943,7 +3943,7 @@ const ATACADO = {
       "nome": "Case pra kit turma do bairro 1 unid",
       "cat": "for-case-estojo",
       "preco": 28.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-pra-kit-turma-do-bairro-1-unid.jpg"
     },
@@ -3952,7 +3952,7 @@ const ATACADO = {
       "nome": "CASE SADHU GRANDE CLÁSSICA",
       "cat": "for-case-estojo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-case-sadhu-grande-classica.jpg"
     },
@@ -4159,7 +4159,7 @@ const ATACADO = {
       "nome": "Cinzeiro hello kitty porcelana grande",
       "cat": "for-cinzeiro",
       "preco": 35.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-hello-kitty-porcelana-grande.jpg"
     },
@@ -4168,7 +4168,7 @@ const ATACADO = {
       "nome": "Cinzeiro personalizável rosa hello kitty",
       "cat": "for-cinzeiro",
       "preco": 23.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-personalizavel-rosa-hello-kitty.jpg"
     },
@@ -4401,7 +4401,7 @@ const ATACADO = {
       "nome": "Displa Piteira Raw Perforated Wide Tips - Perfuradas",
       "cat": "for-piteiras-de-papel",
       "preco": 204,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-displa-piteira-raw-perforated-wide-tips---perfuradas.jpg"
     },
@@ -4464,7 +4464,7 @@ const ATACADO = {
       "nome": "Display Badauí mega larga display c/ 20 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 99.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-badaui-mega-larga-display-c-20-livretos.jpg"
     },
@@ -4725,7 +4725,7 @@ const ATACADO = {
       "nome": "Display de piteira aLeda extra larga com 20 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 81.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-aleda-extra-larga-com-20-livretos.jpg"
     },
@@ -4734,7 +4734,7 @@ const ATACADO = {
       "nome": "Display de piteira aLeda larga com 20 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-aleda-larga-com-20-livretos.jpg"
     },
@@ -4743,7 +4743,7 @@ const ATACADO = {
       "nome": "Display de piteira bros 66 folhas 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 103.1,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-bros-66-folhas-24-unidades.jpg"
     },
@@ -4752,7 +4752,7 @@ const ATACADO = {
       "nome": "Display De Piteira Guru Spirit Large C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 54.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-large-c-20.jpg"
     },
@@ -4761,7 +4761,7 @@ const ATACADO = {
       "nome": "Display De Piteira Guru Spirit Mega Large Brown C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 73.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-mega-large-brown-c-20.jpg"
     },
@@ -4770,7 +4770,7 @@ const ATACADO = {
       "nome": "Display de Piteira Guru Spirit Mega Large Vergê C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 86.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-mega-large-verge-c-20.jpg"
     },
@@ -4779,7 +4779,7 @@ const ATACADO = {
       "nome": "Display De Piteira Guru Spirit X-Large Brown C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 61.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-x-large-brown-c-20.jpg"
     },
@@ -4788,7 +4788,7 @@ const ATACADO = {
       "nome": "Display De Piteira Guru Spirit X-Large Vergê C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 76.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-x-large-verge-c-20.jpg"
     },
@@ -4797,7 +4797,7 @@ const ATACADO = {
       "nome": "Display De Piteira Mega Large Guru Spirit C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 76.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-mega-large-guru-spirit-c-20.jpg"
     },
@@ -4806,7 +4806,7 @@ const ATACADO = {
       "nome": "Display de piteira Papelito Hiper Longa com 30 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 168,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-papelito-hiper-longa-com-30-unidades.jpg"
     },
@@ -4815,7 +4815,7 @@ const ATACADO = {
       "nome": "Display de Piteira Sadhu Neutral Night Slim 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 45,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-sadhu-neutral-night-slim-24-unidades.jpg"
     },
@@ -4824,7 +4824,7 @@ const ATACADO = {
       "nome": "Display de Piteira Sadhu Night X-Large 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 81.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-sadhu-night-xlarge-24-unidades.jpg"
     },
@@ -4833,7 +4833,7 @@ const ATACADO = {
       "nome": "Display de Piteira Sadhu Triple Night Mega Large C/12",
       "cat": "for-piteiras-de-papel",
       "preco": 112.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-sadhu-triple-night-mega-large-c-12.jpg"
     },
@@ -4842,7 +4842,7 @@ const ATACADO = {
       "nome": "Display de Piteira slim vergê neutral sadhu",
       "cat": "for-piteiras-de-papel",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-slim-verge-neutral-sadhu.jpg"
     },
@@ -4851,7 +4851,7 @@ const ATACADO = {
       "nome": "Display de Piteira tatu do bem (contém 30 blocos)",
       "cat": "for-piteiras-de-papel",
       "preco": 100,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-tatu-do-bem-contem-30-blocos.jpg"
     },
@@ -5031,7 +5031,7 @@ const ATACADO = {
       "nome": "Display de seda Papelito King size Brown + piteira com 24 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 156,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-papelito-king-size-brown-piteira-com-24-unidades.jpg"
     },
@@ -5040,7 +5040,7 @@ const ATACADO = {
       "nome": "Display de seda Papelito King size slim + piteira com 24 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 144,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-papelito-king-size-slim-piteira-com-24-unidades.jpg"
     },
@@ -5049,7 +5049,7 @@ const ATACADO = {
       "nome": "Display de seda Papelito King size Tradicional + piteira com 24 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 144,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-papelito-king-size-tradicional-piteira-com-24-unidades.jpg"
     },
@@ -5166,7 +5166,7 @@ const ATACADO = {
       "nome": "Display expositor com 10 unidades piteira de vidro 7 cm 5mm",
       "cat": "for-piteira-de-vidro",
       "preco": 26,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-expositor-com-10-unidades-piteira-de-vidro-7-cm-5mm.jpg"
     },
@@ -5175,7 +5175,7 @@ const ATACADO = {
       "nome": "Display extra large abduzido display",
       "cat": "for-piteiras-de-papel",
       "preco": 110.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-extra-large-abduzido-display.jpg"
     },
@@ -5436,7 +5436,7 @@ const ATACADO = {
       "nome": "Display Kit Sadhu Seda King Size Brown Large + Tips 12 unids",
       "cat": "for-caixa-de-seda",
       "preco": 61.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-kit-sadhu-seda-king-size-brown-large-tips-12-unids.jpg"
     },
@@ -5445,7 +5445,7 @@ const ATACADO = {
       "nome": "Display Kit Sadhu Seda King Size Morning Slim + Tips 12 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 56.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-kit-sadhu-seda-king-size-morning-slim-tips-12-unidades.jpg"
     },
@@ -5517,7 +5517,7 @@ const ATACADO = {
       "nome": "Display Papel Papelito Ultra longa Dupla com 30 Livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 137.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-papel-papelito-ultra-longa-dupla-com-30-livretos.jpg"
     },
@@ -5526,7 +5526,7 @@ const ATACADO = {
       "nome": "Display Papelito mega longa display com 30 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 150,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-papelito-mega-longa-display-com-30-livretos.jpg"
     },
@@ -5535,7 +5535,7 @@ const ATACADO = {
       "nome": "Display Piteira bem bolado extra large 24 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-extra-large-24-livretos.jpg"
     },
@@ -5544,7 +5544,7 @@ const ATACADO = {
       "nome": "Display Piteira Bem Bolado Girls In Green Hiper Large Vergê C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 142.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-girls-in-green-hiper-large-verge-c-24.jpg"
     },
@@ -5553,7 +5553,7 @@ const ATACADO = {
       "nome": "Display Piteira Bem Bolado Girls In Green Super Large Reciclável C/24 (Verde)",
       "cat": "for-piteiras-de-papel",
       "preco": 126,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-girls-in-green-super-large-reciclavel-c-24-verde.jpg"
     },
@@ -5562,7 +5562,7 @@ const ATACADO = {
       "nome": "Display Piteira Bem Bolado Girls In Green Super Large Vergê C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 127.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-girls-in-green-super-large-verge-c-24.jpg"
     },
@@ -5571,7 +5571,7 @@ const ATACADO = {
       "nome": "Display Piteira bem bolado large 24 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 78.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-large-24-livretos.jpg"
     },
@@ -5580,7 +5580,7 @@ const ATACADO = {
       "nome": "Display piteira bros rosa 66 folha 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 102,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bros-rosa-66-folha-24-unidades.jpg"
     },
@@ -5589,7 +5589,7 @@ const ATACADO = {
       "nome": "Display Piteira Cremaria Extra Large Vermelho C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 72.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-cremaria-extra-large-vermelho-c-24.jpg"
     },
@@ -5598,7 +5598,7 @@ const ATACADO = {
       "nome": "Display piteira Evening neutral tips slim",
       "cat": "for-piteiras-de-papel",
       "preco": 45,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-evening-neutral-tips-slim.jpg"
     },
@@ -5607,7 +5607,7 @@ const ATACADO = {
       "nome": "Display piteira gelo tradicional display com 30 unid",
       "cat": "for-piteiras-de-papel",
       "preco": 107.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-gelo-tradicional-display-com-30-unid.jpg"
     },
@@ -5616,7 +5616,7 @@ const ATACADO = {
       "nome": "Display Piteira king king XL com 24 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 81.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-king-king-xl-com-24-livretos.jpg"
     },
@@ -5625,7 +5625,7 @@ const ATACADO = {
       "nome": "Display piteira large guru Spirit papel vergê",
       "cat": "for-piteiras-de-papel",
       "preco": 61.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-large-guru-spirit-papel-verge.jpg"
     },
@@ -5634,7 +5634,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Evening Mega Large Brown (com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 92.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-evening-mega-large-brown-com-adesivo-24-unidades.jpg"
     },
@@ -5643,7 +5643,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Evening X - Large Brown 24 unidads",
       "cat": "for-piteiras-de-papel",
       "preco": 66.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-evening-x-large-brown-24-unidads.jpg"
     },
@@ -5652,7 +5652,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Extra Longa Collab A Piteira 30 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 140.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-extra-longa-collab-a-piteira-30-unidades.jpg"
     },
@@ -5661,7 +5661,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Mega Large Pink C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 107.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-mega-large-pink-c20.jpg"
     },
@@ -5670,7 +5670,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Morning Large 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 64.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-large-24-unidades.jpg"
     },
@@ -5679,7 +5679,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Morning Mega Large ( com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 93.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-mega-large-com-adesivo-24-unidades.jpg"
     },
@@ -5688,7 +5688,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Morning X - Large 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 78.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-x-large-24-unidades.jpg"
     },
@@ -5697,7 +5697,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Mundial Champions Ultra Large C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-mundial-champions-ultra-large-c-20.jpg"
     },
@@ -5706,7 +5706,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Night Large 24 unid",
       "cat": "for-piteiras-de-papel",
       "preco": 56.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-night-large-24-unid.jpg"
     },
@@ -5715,7 +5715,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Night Mega Large (com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
       "preco": 98.3,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-night-mega-large-com-adesivo-24-unidades.jpg"
     },
@@ -5724,7 +5724,7 @@ const ATACADO = {
       "nome": "Display Piteira Sadhu Tropical Vibes Ultra Large C/20",
       "cat": "for-piteiras-de-papel",
       "preco": 112.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-tropical-vibes-ultra-large-c20.jpg"
     },
@@ -5733,7 +5733,7 @@ const ATACADO = {
       "nome": "Display Piteira Sesh Small C/25",
       "cat": "for-piteiras-de-papel",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sesh-small-c-25.jpg"
     },
@@ -5742,7 +5742,7 @@ const ATACADO = {
       "nome": "Display PITEIRA SUAVE BOSS SIZE c/24",
       "cat": "for-piteiras-de-papel",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-suave-boss-size-c-24.jpg"
     },
@@ -5751,7 +5751,7 @@ const ATACADO = {
       "nome": "Display PITEIRA SUAVE EXTRA LARGE LUCHADORES c/24",
       "cat": "for-piteiras-de-papel",
       "preco": 56.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-suave-extra-large-luchadores-c-24.jpg"
     },
@@ -5760,7 +5760,7 @@ const ATACADO = {
       "nome": "Display Piteira The OG Large C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 75,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-the-og-large-c-24.jpg"
     },
@@ -5769,7 +5769,7 @@ const ATACADO = {
       "nome": "Display Piteira The OG Small C/25",
       "cat": "for-piteiras-de-papel",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-the-og-small-c-25.jpg"
     },
@@ -5778,7 +5778,7 @@ const ATACADO = {
       "nome": "Display Piteira The OG XL C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 91.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-the-og-xl-c-24.jpg"
     },
@@ -5787,7 +5787,7 @@ const ATACADO = {
       "nome": "Display Piteira To Na Bê Large Papel Vergê C/30",
       "cat": "for-piteiras-de-papel",
       "preco": 119.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-large-papel-verge-c-30.jpg"
     },
@@ -5796,7 +5796,7 @@ const ATACADO = {
       "nome": "Display Piteira To Na Bê Mega Longa C/30",
       "cat": "for-piteiras-de-papel",
       "preco": 161.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-mega-longa-c-30.jpg"
     },
@@ -5805,7 +5805,7 @@ const ATACADO = {
       "nome": "Display Piteira To Na Bê X Large Trance C/24",
       "cat": "for-piteiras-de-papel",
       "preco": 64.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-x-large-trance-c-24.jpg"
     },
@@ -6093,7 +6093,7 @@ const ATACADO = {
       "nome": "Display Seda sadhu kit night com 12 unidades",
       "cat": "for-caixa-de-seda",
       "preco": 48.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-kit-night-com-12-unidades.jpg"
     },
@@ -6282,7 +6282,7 @@ const ATACADO = {
       "nome": "Display Tip Types Chillin 6 mm C/10 Bags",
       "cat": "for-piteiras-de-papel",
       "preco": 39.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-tip-types-chillin-6-mm-c-10-bags-1.jpg"
     },
@@ -6596,7 +6596,7 @@ const ATACADO = {
       "nome": "Kit bandeja metal cerejinha completo 14x18",
       "cat": "for-kit-completo",
       "preco": 62.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-metal-cerejinha-completo-14x18.jpg"
     },
@@ -6605,7 +6605,7 @@ const ATACADO = {
       "nome": "Kit bandeja metal completo (consultar cores disponíveis)",
       "cat": "for-kit-completo",
       "preco": 52.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-metal-completo-consultar-cores-disponiveis.jpg"
     },
@@ -6614,7 +6614,7 @@ const ATACADO = {
       "nome": "Kit bandeja metal Hello Kitty 18x14 Completo",
       "cat": "for-kit-completo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-metal-hello-kitty-18x14-completo.jpg"
     },
@@ -6623,7 +6623,7 @@ const ATACADO = {
       "nome": "Kit bandeja metal Raw 18x14 Completo",
       "cat": "for-kit-completo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-metal-raw-18x14-completo.jpg"
     },
@@ -6632,7 +6632,7 @@ const ATACADO = {
       "nome": "Kit bandeja preto 1 unid",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-preto-1-unid.jpg"
     },
@@ -6641,7 +6641,7 @@ const ATACADO = {
       "nome": "Kit bandeja verde 1 unid",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-verde-1-unid.jpg"
     },
@@ -6650,7 +6650,7 @@ const ATACADO = {
       "nome": "Kit bandeja vermelho 1 unid",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-bandeja-vermelho-1-unid.jpg"
     },
@@ -6659,7 +6659,7 @@ const ATACADO = {
       "nome": "Kit Case estojo RDZ com bandeja + itens rosa",
       "cat": "for-kit-completo",
       "preco": 90.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-case-estojo-rdz-com-bandeja-itens-rosa.jpg"
     },
@@ -6668,7 +6668,7 @@ const ATACADO = {
       "nome": "Kit Case estojo RDZ com bandeja + itens roxo",
       "cat": "for-kit-completo",
       "preco": 90.7,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-case-estojo-rdz-com-bandeja-itens-roxo.jpg"
     },
@@ -6677,7 +6677,7 @@ const ATACADO = {
       "nome": "Kit completo Bandeja Sadhu black 27x14",
       "cat": "for-kit-completo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-bandeja-sadhu-black-27x14.jpg"
     },
@@ -6686,7 +6686,7 @@ const ATACADO = {
       "nome": "Kit completo case grande RDZ",
       "cat": "for-kit-completo",
       "preco": 47.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-case-grande-rdz-lilas-azul-bb-preto-verde-rosa-vermelho.jpg"
     },
@@ -6695,7 +6695,7 @@ const ATACADO = {
       "nome": "Kit completo RAW Classic bege",
       "cat": "for-kit-completo",
       "preco": 230.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-bege.jpg"
     },
@@ -6704,7 +6704,7 @@ const ATACADO = {
       "nome": "Kit completo RAW Classic preto",
       "cat": "for-kit-completo",
       "preco": 230.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-preto.jpg"
     },
@@ -6713,7 +6713,7 @@ const ATACADO = {
       "nome": "Kit completo RAW Classic Vermelha",
       "cat": "for-kit-completo",
       "preco": 230.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-vermelha.jpg"
     },
@@ -6722,7 +6722,7 @@ const ATACADO = {
       "nome": "Kit hello kitty bandeja",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-hello-kitty-bandeja.jpg"
     },
@@ -6731,7 +6731,7 @@ const ATACADO = {
       "nome": "Kit Shoulderbag RDZ portátil completo com bandeja",
       "cat": "for-kit-completo",
       "preco": 136.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-shoulderbag-rdz-portatil-completo-com-bandeja.jpg"
     },
@@ -6740,7 +6740,7 @@ const ATACADO = {
       "nome": "Kit stitch bandeja",
       "cat": "for-kit-completo",
       "preco": 39,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-stitch-bandeja.jpg"
     },
@@ -6758,7 +6758,7 @@ const ATACADO = {
       "nome": "Limpador de vidro para piteiras - bongs - dab de alta pureza",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-limpador-de-vidro-para-piteiras---bongs---dab-de-alta-pureza.jpg"
     },
@@ -6866,7 +6866,7 @@ const ATACADO = {
       "nome": "Marica vidro",
       "cat": "for-piteira-de-vidro",
       "preco": 4.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-marica-vidro.jpg"
     },
@@ -7063,7 +7063,7 @@ const ATACADO = {
       "nome": "Pipe de vidro Hello Kitty",
       "cat": "for-bong-pipe",
       "preco": 33.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-pipe-de-vidro-hello-kitty.jpg"
     },
@@ -7090,7 +7090,7 @@ const ATACADO = {
       "nome": "Piteira de Papel squadafum Display 24 Unid Large",
       "cat": "for-piteiras-de-papel",
       "preco": 89.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-papel-squadafum-display-24-unid-large.jpg"
     },
@@ -7099,7 +7099,7 @@ const ATACADO = {
       "nome": "Piteira de vidro 5mm canudo mel 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-5mm-canudo-mel-1-unidade.jpg"
     },
@@ -7108,7 +7108,7 @@ const ATACADO = {
       "nome": "Piteira de vidro 5mm canudo mel 10 unid",
       "cat": "for-piteira-de-vidro",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-5mm-canudo-mel-10-unid.jpg"
     },
@@ -7117,7 +7117,7 @@ const ATACADO = {
       "nome": "Piteira de vidro 6mm canudo mel 1 unid",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-6mm-canudo-mel-1-unid.jpg"
     },
@@ -7126,7 +7126,7 @@ const ATACADO = {
       "nome": "Piteira de vidro bocal lápis com vapor de prata",
       "cat": "for-piteira-de-vidro",
       "preco": 100,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-bocal-lapis-com-vapor-de-prata.jpg"
     },
@@ -7135,7 +7135,7 @@ const ATACADO = {
       "nome": "Piteira de vidro hello kitty full print 1 unid",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-hello-kitty-full-print-1-unid.jpg"
     },
@@ -7144,7 +7144,7 @@ const ATACADO = {
       "nome": "Piteira de vidro South Park 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-vidro-south-park-1-unidade.jpg"
     },
@@ -7153,7 +7153,7 @@ const ATACADO = {
       "nome": "Piteira do Rick 5mm 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-do-rick-5mm-1-unidade-null.jpg"
     },
@@ -7162,7 +7162,7 @@ const ATACADO = {
       "nome": "Piteira implosion 1 unid",
       "cat": "for-piteira-de-vidro",
       "preco": 36.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-implosion-1-unid.jpg"
     },
@@ -7171,7 +7171,7 @@ const ATACADO = {
       "nome": "Piteira large abduzido display",
       "cat": "for-piteiras-de-papel",
       "preco": 98.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-large-abduzido-display.jpg"
     },
@@ -7180,7 +7180,7 @@ const ATACADO = {
       "nome": "Piteira Lula molusco 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 32.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade"
     },
     {
@@ -7188,7 +7188,7 @@ const ATACADO = {
       "nome": "Piteira meninas super poderosas 1 unid",
       "cat": "for-piteira-de-vidro",
       "preco": 15.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-meninas-super-poderosas-1-unid.jpg"
     },
@@ -7197,7 +7197,7 @@ const ATACADO = {
       "nome": "Piteira Morty 5 mm 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-morty-5-mm-1-unidade-null.jpg"
     },
@@ -7206,7 +7206,7 @@ const ATACADO = {
       "nome": "Piteira olho grego 6mm 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 15.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-olho-grego-6mm-1-unidade.jpg"
     },
@@ -7215,7 +7215,7 @@ const ATACADO = {
       "nome": "Piteira Papelito fun tradicional display com 25 unid",
       "cat": "for-piteiras-de-papel",
       "preco": 50,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-papelito-fun-tradicional-display-com-25-unid.jpg"
     },
@@ -7224,7 +7224,7 @@ const ATACADO = {
       "nome": "Piteira pica la ele 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 36.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-pica-la-ele-1-unidade.jpg"
     },
@@ -7233,7 +7233,7 @@ const ATACADO = {
       "nome": "Piteira Rick full print verde 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-rick-full-print-verde-1-unidade.jpg"
     },
@@ -7242,7 +7242,7 @@ const ATACADO = {
       "nome": "Piteira Simpsons 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 13.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-simpsons-1-unidade.jpg"
     },
@@ -7251,7 +7251,7 @@ const ATACADO = {
       "nome": "Piteira vidro gelo 6mm",
       "cat": "for-piteira-de-vidro",
       "preco": 15.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-vidro-gelo-6mm.jpg"
     },
@@ -7404,7 +7404,7 @@ const ATACADO = {
       "nome": "Puff clássica lil wind",
       "cat": "for-case-estojo",
       "preco": 132,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-puff-classica-lil-wind.jpg"
     },
@@ -7413,7 +7413,7 @@ const ATACADO = {
       "nome": "Puff clássica Raw black",
       "cat": "for-case-estojo",
       "preco": 135.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-puff-classica-raw-black.jpg"
     },
@@ -7422,7 +7422,7 @@ const ATACADO = {
       "nome": "Puff clássica Raw red",
       "cat": "for-case-estojo",
       "preco": 135.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-puff-classica-raw-red.jpg"
     },
@@ -7458,7 +7458,7 @@ const ATACADO = {
       "nome": "SEDA COM PITEIRA SLIM C/ 24 UND (EDIÇÃO ESPECIAL) - LION ROLLING CIRCUS",
       "cat": "for-caixa-de-seda",
       "preco": 101.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-com-piteira-slim-c-24-und-edicao-especial---lion-rolling-circus.jpg"
     },
@@ -7467,7 +7467,7 @@ const ATACADO = {
       "nome": "Seda de vidro 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-de-vidro-1-unidade.jpg"
     },
@@ -7485,7 +7485,7 @@ const ATACADO = {
       "nome": "Shoulder bag guru 1 unidade",
       "cat": "for-case-estojo",
       "preco": 43.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-shoulder-bag-guru-1-unidade.jpg"
     },
@@ -7494,7 +7494,7 @@ const ATACADO = {
       "nome": "Shoulder bag rdz com espaço para bandeja",
       "cat": "for-case-estojo",
       "preco": 87.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-shoulder-bag-rdz-com-espaco-para-bandeja.jpg"
     },
@@ -7692,7 +7692,7 @@ const ATACADO = {
       "nome": "Slick hello kitty 5ml",
       "cat": "for-slicks-silicone",
       "preco": 10.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-hello-kitty-5ml.jpg"
     },
@@ -7710,7 +7710,7 @@ const ATACADO = {
       "nome": "Slick KitHax 16ml 4 divisórias 1 unidade",
       "cat": "for-slicks-silicone",
       "preco": 32.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-kithax-16ml-4-divisorias-1-unidade.jpg"
     },
@@ -7854,7 +7854,7 @@ const ATACADO = {
       "nome": "Snuff portátil com canudo",
       "cat": "for-piteiras-de-papel",
       "preco": 44.9,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-snuff-portatil-com-canudo.jpg"
     },
@@ -7872,7 +7872,7 @@ const ATACADO = {
       "nome": "Suporte case / estojo / bandeja de plástico",
       "cat": "for-case-estojo",
       "preco": 6.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-suporte-case-estojo-bandeja-de-plastico-5-20-1.jpg"
     },
@@ -7881,7 +7881,7 @@ const ATACADO = {
       "nome": "Suporte para Fumo RAW Hands Free Smoker - Kit Mãos Livres",
       "cat": "for-acessorios",
       "preco": 200.4,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-suporte-para-fumo-raw-hands-free-smoker-kit-maos-livres.jpg"
     },
@@ -7890,7 +7890,7 @@ const ATACADO = {
       "nome": "Tabaco Acrema 5 unidade",
       "cat": "for-tabacos",
       "preco": 73.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-tabaco-acrema-5-unidade-10-1-kit-com-27.jpg"
     },
@@ -7917,7 +7917,7 @@ const ATACADO = {
       "nome": "Tabaco Tabaquin 5 unid",
       "cat": "for-tabacos",
       "preco": 57.5,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-tabaco-tabaquin-5-unid-1-kit-com-27-kit-com-12.jpg"
     },
@@ -7926,7 +7926,7 @@ const ATACADO = {
       "nome": "Tesoura com case da patinha",
       "cat": "for-tesouras",
       "preco": 18.2,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-tesoura-com-case-da-patinha.jpg"
     },
@@ -8043,7 +8043,7 @@ const ATACADO = {
       "nome": "Display piteira king XXL com 24 livretos",
       "cat": "for-piteiras-de-papel",
       "preco": 93.8,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-king-xxl-com-24-livretos.jpg"
     },
@@ -8088,7 +8088,7 @@ const ATACADO = {
       "nome": "Piteira Hello kitty branca 6mm 1 unidade",
       "cat": "for-piteira-de-vidro",
       "preco": 15.6,
-      "min": 1,
+      "min": 5,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-hello-kitty-branca-6mm-1-unidade.jpg"
     }
