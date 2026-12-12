@@ -204,7 +204,7 @@ const ATACADO = {
       "id": "seda-o2slim",
       "nome": "O2 Slim",
       "cat": "seda",
-      "preco": 5.5,
+      "preco": 1.1,
       "precoVarejo": 7,
       "min": 24,
       "unidade": "unidade",
@@ -221,7 +221,7 @@ const ATACADO = {
       "id": "seda-o2brown",
       "nome": "O2 Brown Slim",
       "cat": "seda",
-      "preco": 5.5,
+      "preco": 1.1,
       "precoVarejo": 7,
       "min": 24,
       "unidade": "unidade",
@@ -239,7 +239,7 @@ const ATACADO = {
       "id": "seda-kingorig",
       "nome": "King Original",
       "cat": "seda",
-      "preco": 4,
+      "preco": 1.4,
       "precoVarejo": 5,
       "min": 24,
       "unidade": "unidade",
@@ -257,7 +257,7 @@ const ATACADO = {
       "id": "seda-kingunbl",
       "nome": "King Unbleached",
       "cat": "seda",
-      "preco": 4,
+      "preco": 1.1,
       "precoVarejo": 5,
       "min": 24,
       "unidade": "unidade",
@@ -275,7 +275,7 @@ const ATACADO = {
       "id": "seda-kingxl-branca",
       "nome": "King XL Branca 130mm",
       "cat": "seda",
-      "preco": 6.5,
+      "preco": 1.9,
       "precoVarejo": 8,
       "min": 24,
       "unidade": "unidade",
@@ -292,7 +292,7 @@ const ATACADO = {
       "id": "seda-kingxl-brown",
       "nome": "King XL Brown 130mm",
       "cat": "seda",
-      "preco": 6.5,
+      "preco": 1.9,
       "precoVarejo": 8,
       "min": 24,
       "unidade": "unidade",
@@ -310,7 +310,7 @@ const ATACADO = {
       "id": "seda-bluntking",
       "nome": "Blunt KING Original",
       "cat": "seda",
-      "preco": 12,
+      "preco": 7.3,
       "precoVarejo": 15,
       "min": 12,
       "unidade": "unidade",
@@ -324,7 +324,7 @@ const ATACADO = {
       "id": "seda-lion-circus",
       "nome": "Seda Saborizada LION CIRCUS",
       "cat": "seda",
-      "preco": 6.5,
+      "preco": 5.9,
       "precoVarejo": 8,
       "min": 24,
       "unidade": "unidade",
@@ -338,7 +338,7 @@ const ATACADO = {
       "id": "pit-sadhupremium",
       "nome": "Sadhu Premium Mega Large",
       "cat": "piteira",
-      "preco": 7,
+      "preco": 6.1,
       "precoVarejo": 9,
       "min": 24,
       "unidade": "unidade",
@@ -356,7 +356,7 @@ const ATACADO = {
       "id": "pit-guru",
       "nome": "GURU ISPIRIT Mega Large",
       "cat": "piteira",
-      "preco": 6.5,
+      "preco": 4.7,
       "precoVarejo": 8,
       "min": 24,
       "unidade": "unidade",
@@ -373,7 +373,7 @@ const ATACADO = {
       "id": "pit-larevolucion",
       "nome": "La Revolución Ultra Longa",
       "cat": "piteira",
-      "preco": 5.5,
+      "preco": 5.2,
       "precoVarejo": 7,
       "min": 24,
       "unidade": "unidade",
@@ -530,7 +530,7 @@ const ATACADO = {
       "id": "case-sadhufull",
       "nome": "Case SADHU Full Print Impermeável G",
       "cat": "case",
-      "preco": 136,
+      "preco": 87.5,
       "precoVarejo": 170,
       "min": 2,
       "unidade": "unidade",
@@ -546,7 +546,7 @@ const ATACADO = {
       "id": "case-sadhupocket",
       "nome": "Case SADHU Pocket Multicolor Impermeável P",
       "cat": "case",
-      "preco": 96,
+      "preco": 68.7,
       "precoVarejo": 120,
       "min": 2,
       "unidade": "unidade",
@@ -562,7 +562,7 @@ const ATACADO = {
       "id": "case-lowdog",
       "nome": "Case LowDog Multicolor G",
       "cat": "case",
-      "preco": 104,
+      "preco": 56.3,
       "precoVarejo": 130,
       "min": 2,
       "unidade": "unidade",
@@ -578,7 +578,7 @@ const ATACADO = {
       "id": "kit-bolso",
       "nome": "RDZ Mini Kit de Bolso Multicolor",
       "cat": "kit",
-      "preco": 88,
+      "preco": 39,
       "precoVarejo": 110,
       "min": 2,
       "unidade": "unidade",
@@ -594,7 +594,7 @@ const ATACADO = {
       "id": "kit-lowdog",
       "nome": "Kit LowDog Multicolor",
       "cat": "kit",
-      "preco": 160,
+      "preco": 96.3,
       "precoVarejo": 200,
       "min": 2,
       "unidade": "unidade",
@@ -610,7 +610,7 @@ const ATACADO = {
       "id": "kit-rdz",
       "nome": "Mini Kit RDZ Multicores",
       "cat": "kit",
-      "preco": 96,
+      "preco": 48.7,
       "precoVarejo": 120,
       "min": 2,
       "unidade": "unidade",
@@ -626,7 +626,7 @@ const ATACADO = {
       "id": "isq-gti",
       "nome": "Isqueiro GTI Simples",
       "cat": "isqueiro",
-      "preco": 5.5,
+      "preco": 4.1,
       "precoVarejo": 7,
       "min": 24,
       "unidade": "unidade",
@@ -642,7 +642,7 @@ const ATACADO = {
       "id": "isq-firestar",
       "nome": "Firestar Mini Recarregável",
       "cat": "isqueiro",
-      "preco": 12,
+      "preco": 7.1,
       "precoVarejo": 15,
       "min": 12,
       "unidade": "unidade",
@@ -656,7 +656,7 @@ const ATACADO = {
       "id": "isq-macarico",
       "nome": "Isqueiro Maçarico",
       "cat": "macarico",
-      "preco": 20,
+      "preco": 20.8,
       "precoVarejo": 25,
       "min": 12,
       "unidade": "unidade",
@@ -671,7 +671,7 @@ const ATACADO = {
       "id": "mac-sadhu",
       "nome": "Maçarico SADHU Premium Multiplanet",
       "cat": "macarico",
-      "preco": 40,
+      "preco": 22.4,
       "precoVarejo": 50,
       "min": 6,
       "unidade": "unidade",
@@ -702,7 +702,7 @@ const ATACADO = {
       "id": "mac-guru",
       "nome": "Maçarico GURU ISPIRIT",
       "cat": "macarico",
-      "preco": 28,
+      "preco": 13.5,
       "precoVarejo": 35,
       "min": 6,
       "unidade": "unidade",
@@ -717,7 +717,7 @@ const ATACADO = {
       "id": "tab-veiopimenta",
       "nome": "Véio Pimenta ROSIN",
       "cat": "tabaco",
-      "preco": 24,
+      "preco": 15.2,
       "precoVarejo": 30,
       "min": 12,
       "unidade": "unidade",
@@ -732,7 +732,7 @@ const ATACADO = {
       "id": "tab-santorini",
       "nome": "Santorini Premium",
       "cat": "tabaco",
-      "preco": 24,
+      "preco": 15.2,
       "precoVarejo": 30,
       "min": 12,
       "unidade": "unidade",
@@ -747,7 +747,7 @@ const ATACADO = {
       "id": "tab-sesh",
       "nome": "SESH",
       "cat": "tabaco",
-      "preco": 24,
+      "preco": 15.2,
       "precoVarejo": 30,
       "min": 12,
       "unidade": "unidade",
@@ -777,7 +777,7 @@ const ATACADO = {
       "id": "tes-pfullmetal",
       "nome": "Tesoura (P) Full Metal",
       "cat": "tesoura",
-      "preco": 32,
+      "preco": 22.1,
       "precoVarejo": 40,
       "min": 6,
       "unidade": "unidade",
@@ -807,7 +807,7 @@ const ATACADO = {
       "id": "tes-pfmabduzido",
       "nome": "Tesoura (P) Full Metal Abduzido",
       "cat": "tesoura",
-      "preco": 36,
+      "preco": 18.2,
       "precoVarejo": 45,
       "min": 6,
       "unidade": "unidade",
@@ -822,7 +822,7 @@ const ATACADO = {
       "id": "tes-gfmabduzido",
       "nome": "Tesoura (G) Full Metal Abduzido",
       "cat": "tesoura",
-      "preco": 48,
+      "preco": 18.2,
       "precoVarejo": 60,
       "min": 6,
       "unidade": "unidade",
@@ -836,7 +836,7 @@ const ATACADO = {
       "id": "cin-tonabe",
       "nome": "Cinzeiro TONABÊ / SADHU Automotivo",
       "cat": "cinzeiro",
-      "preco": 32,
+      "preco": 15,
       "precoVarejo": 40,
       "min": 6,
       "unidade": "unidade",
@@ -850,7 +850,7 @@ const ATACADO = {
       "id": "ban-sadhu",
       "nome": "Bandeja SADHU c/ área para Beck (M)",
       "cat": "bandeja",
-      "preco": 60,
+      "preco": 27.2,
       "precoVarejo": 75,
       "min": 6,
       "unidade": "unidade",
@@ -872,7 +872,7 @@ const ATACADO = {
       "id": "ban-sadhu-retangular",
       "nome": "Bandeja SADHU Retangular (M)",
       "cat": "bandeja",
-      "preco": 40,
+      "preco": 30.5,
       "precoVarejo": 50,
       "min": 6,
       "unidade": "unidade",
@@ -903,7 +903,7 @@ const ATACADO = {
       "id": "bong-hashcollector",
       "nome": "Hashcollector",
       "cat": "bong",
-      "preco": 80,
+      "preco": 99,
       "precoVarejo": 100,
       "min": 6,
       "unidade": "unidade",
@@ -921,7 +921,7 @@ const ATACADO = {
       "id": "moc-portabeck155",
       "nome": "Mocó Porta Beck SADHU 155mm",
       "cat": "moco",
-      "preco": 16,
+      "preco": 4.8,
       "precoVarejo": 20,
       "min": 12,
       "unidade": "unidade",
@@ -937,7 +937,7 @@ const ATACADO = {
       "id": "moc-portabeck",
       "nome": "Mocó Porta Beck SADHU 110mm",
       "cat": "moco",
-      "preco": 12,
+      "preco": 4.8,
       "precoVarejo": 15,
       "min": 12,
       "unidade": "unidade",
@@ -952,7 +952,7 @@ const ATACADO = {
       "id": "cui-silicone",
       "nome": "Cuia de Silicone",
       "cat": "cuia",
-      "preco": 24,
+      "preco": 6.8,
       "precoVarejo": 30,
       "min": 12,
       "unidade": "unidade",
@@ -966,7 +966,7 @@ const ATACADO = {
       "id": "dec-honeypuff",
       "nome": "Dechavador Acrílico HoneyPuff",
       "cat": "dechavador",
-      "preco": 24,
+      "preco": 16.9,
       "precoVarejo": 30,
       "min": 12,
       "unidade": "unidade",
@@ -981,7 +981,7 @@ const ATACADO = {
       "id": "ace-slick",
       "nome": "Slick de Silicone",
       "cat": "slick",
-      "preco": 16,
+      "preco": 18.2,
       "precoVarejo": 20,
       "min": 12,
       "unidade": "unidade",
@@ -997,7 +997,7 @@ const ATACADO = {
       "id": "ace-antirato",
       "nome": "Anti Rato (BateVolta)",
       "cat": "acessorio",
-      "preco": 20,
+      "preco": 13.5,
       "precoVarejo": 25,
       "min": 12,
       "unidade": "unidade",
@@ -1012,7 +1012,7 @@ const ATACADO = {
       "id": "kit-sadhutesoura",
       "nome": "Kit SADHU Tesoura Full Metal + Cuia",
       "cat": "acessorio",
-      "preco": 56,
+      "preco": 33.8,
       "precoVarejo": 70,
       "min": 6,
       "unidade": "unidade",
@@ -1189,7 +1189,7 @@ const ATACADO = {
       "id": "pit-guru-xl",
       "nome": "GURU ISPIRIT X-Large",
       "cat": "piteira",
-      "preco": 5.5,
+      "preco": 4.2,
       "precoVarejo": 7,
       "min": 24,
       "unidade": "unidade",
@@ -1199,7 +1199,7 @@ const ATACADO = {
       "id": "ace-bolador-lion",
       "nome": "Bolador LION CIRCUS",
       "cat": "acessorio",
-      "preco": 32,
+      "preco": 20.8,
       "precoVarejo": 40,
       "min": 6,
       "unidade": "unidade",
@@ -1209,7 +1209,7 @@ const ATACADO = {
       "id": "ace-slick-tonabe",
       "nome": "Slick Silicone TONABÊ Estampado",
       "cat": "slick",
-      "preco": 20,
+      "preco": 11.8,
       "precoVarejo": 25,
       "min": 12,
       "unidade": "unidade",
@@ -1219,7 +1219,7 @@ const ATACADO = {
       "id": "mac-laser",
       "nome": "Pistola a Laser / Fidgetspiner",
       "cat": "macarico",
-      "preco": 140,
+      "preco": 50,
       "precoVarejo": 175,
       "min": 2,
       "unidade": "unidade",
@@ -1238,7 +1238,7 @@ const ATACADO = {
       "id": "bong-mini",
       "nome": "Mini Bong",
       "cat": "bong",
-      "preco": 72,
+      "preco": 16.8,
       "precoVarejo": 90,
       "min": 6,
       "unidade": "unidade",
@@ -1254,7 +1254,7 @@ const ATACADO = {
       "id": "magic-pipe",
       "nome": "Magic Pipe",
       "cat": "acessorio",
-      "preco": 28,
+      "preco": 34,
       "precoVarejo": 35,
       "min": 6,
       "unidade": "unidade",
@@ -1269,7 +1269,7 @@ const ATACADO = {
       "id": "for-1-unid-gas-para-isqueiro-e-macarico-butano-ntk",
       "nome": "1 unid Gás para isqueiro e maçarico butano ntk",
       "cat": "for-isqueiro-macarico",
-      "preco": 22.5,
+      "preco": 22.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-gas-para-isqueiro-e-macarico-butano-ntk.jpg"
@@ -1278,7 +1278,7 @@ const ATACADO = {
       "id": "for-1-unid-kit-case-estojo-seda-king-isqueiro-piteira-de-vidro-ziplock-com-ou-sem-estampa",
       "nome": "1 unid kit case estojo + seda king + isqueiro + piteira de vidro + ZIPLOCK (com ou sem estampa)",
       "cat": "for-kit-completo",
-      "preco": 26,
+      "preco": 25.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-case-estojo-seda-king-isqueiro-piteira-de-vidro-ziplock-com-ou-sem-estampa.jpg"
@@ -1296,7 +1296,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-de-vidro-black-artistica-modelos-variados",
       "nome": "10 unid Piteira de vidro black artística (modelos variados)",
       "cat": "for-piteira-de-vidro",
-      "preco": 252,
+      "preco": 251.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-black-artistica-modelos-variados.jpg"
@@ -1332,7 +1332,7 @@ const ATACADO = {
       "id": "for-10-unids-incensario-queimador-coletor-de-haxi",
       "nome": "10 unids incensário queimador / coletor de haxi",
       "cat": "for-bong-pipe",
-      "preco": 305,
+      "preco": 304.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unids-incensario-queimador-coletor-de-haxi.jpg"
@@ -1395,7 +1395,7 @@ const ATACADO = {
       "id": "for-display-isqueiro-chama-grande-50-unidades",
       "nome": "Display Isqueiro chama grande 50 unidades",
       "cat": "for-isqueiro-macarico",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-isqueiro-chama-grande-50-unidades.jpg"
@@ -1422,7 +1422,7 @@ const ATACADO = {
       "id": "for-kit-10-unids-piteira-de-vidro-artistica-especial-miniatura-aleatorio",
       "nome": "Kit 10 unids Piteira de vidro artistica especial miniatura (aleatório)",
       "cat": "for-piteira-de-vidro",
-      "preco": 238,
+      "preco": 237.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-10-unids-piteira-de-vidro-artistica-especial-miniatura-aleatorio.jpg"
@@ -1440,7 +1440,7 @@ const ATACADO = {
       "id": "for-kit-rdz-slim-completos-confirmar-cores-disponiveis",
       "nome": "kit RDZ slim completos (confirmar cores disponíveis)",
       "cat": "for-kit-completo",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-rdz-slim-completos-confirmar-cores-disponiveis.jpg"
@@ -1449,7 +1449,7 @@ const ATACADO = {
       "id": "for-magic-pipe-rdz",
       "nome": "Magic Pipe RDZ",
       "cat": "for-bong-pipe",
-      "preco": 39,
+      "preco": 38.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-magic-pipe-rdz.jpg"
@@ -1475,7 +1475,7 @@ const ATACADO = {
       "id": "for-1-display-isqueiro-macarico-chama-colorida-fs76e",
       "nome": "1 Display isqueiro maçarico chama colorida (FS76E)",
       "cat": "for-isqueiro-macarico",
-      "preco": 9,
+      "preco": 8.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-display-isqueiro-macarico-chama-colorida-fs76e.jpg"
@@ -1484,7 +1484,7 @@ const ATACADO = {
       "id": "for-1-und-anel-suporte-artistico-p-cigarros-back-1-10-20",
       "nome": "1 und anel suporte artístico p/ cigarros Back",
       "cat": "for-acessorios",
-      "preco": 13.5,
+      "preco": 13.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-anel-suporte-artistico-p-cigarros-back-1-10-20.jpg"
@@ -1493,7 +1493,7 @@ const ATACADO = {
       "id": "for-1-und-bandeja-de-metal-bros-18x14",
       "nome": "1 Und Bandeja de metal bros 18x14",
       "cat": "for-bandejas",
-      "preco": 25,
+      "preco": 24.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-bandeja-de-metal-bros-18x14.jpg"
@@ -1502,7 +1502,7 @@ const ATACADO = {
       "id": "for-1-und-bolador-maquina-de-enrolar-sadhu-simples",
       "nome": "1 Und bolador máquina de enrolar sadhu simples",
       "cat": "for-acessorios",
-      "preco": 21,
+      "preco": 20.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-bolador-maquina-de-enrolar-sadhu-simples.jpg"
@@ -1520,7 +1520,7 @@ const ATACADO = {
       "id": "for-1-und-bong-de-silicone-com-bowl-de-vidro-baby-yoda",
       "nome": "1 Und Bong de silicone com bowl de vidro Baby Yoda",
       "cat": "for-bong-pipe",
-      "preco": 79,
+      "preco": 78.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-bong-de-silicone-com-bowl-de-vidro-baby-yoda.jpg"
@@ -1529,7 +1529,7 @@ const ATACADO = {
       "id": "for-1-und-bong-de-vidro-30-cm-artistico-de-resina-nave-espacial-chapada",
       "nome": "1 Und Bong de vidro 30 cm artístico de resina nave espacial chapada",
       "cat": "for-bong-pipe",
-      "preco": 332.5,
+      "preco": 332.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-bong-de-vidro-30-cm-artistico-de-resina-nave-espacial-chapada.jpg"
@@ -1574,7 +1574,7 @@ const ATACADO = {
       "id": "for-1-und-case-puff-slim-vents",
       "nome": "1 Und case Puff slim vents",
       "cat": "for-case-estojo",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-case-puff-slim-vents.jpg"
@@ -1583,7 +1583,7 @@ const ATACADO = {
       "id": "for-1-und-chaveiro-cordao-de-pescoco-elements",
       "nome": "1 und chaveiro cordão de pescoço Elements",
       "cat": "for-acessorios",
-      "preco": 25,
+      "preco": 24.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-chaveiro-cordao-de-pescoco-elements.jpg"
@@ -1592,7 +1592,7 @@ const ATACADO = {
       "id": "for-1-und-chaveiro-raw-poker-lanyard-black",
       "nome": "1 und Chaveiro Raw Poker Lanyard black",
       "cat": "for-acessorios",
-      "preco": 27.5,
+      "preco": 27.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-chaveiro-raw-poker-lanyard-black.jpg"
@@ -1601,7 +1601,7 @@ const ATACADO = {
       "id": "for-1-und-dichavador-3-em-1-com-manivela-e-compartimento-de-armazenamento-com-tampa-magnetica",
       "nome": "1 und Dichavador 3 em 1 com manivela, e compartimento de armazenamento com tampa magnética",
       "cat": "for-dichavador",
-      "preco": 100,
+      "preco": 99.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-dichavador-3-em-1-com-manivela-e-compartimento-de-armazenamento-com-tampa-magnetica.jpg"
@@ -1610,7 +1610,7 @@ const ATACADO = {
       "id": "for-1-und-dichavador-pipe-canhao-antiaereo",
       "nome": "1 und Dichavador Pipe Canhão antiaéreo",
       "cat": "for-dichavador",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-dichavador-pipe-canhao-antiaereo.jpg"
@@ -1619,7 +1619,7 @@ const ATACADO = {
       "id": "for-1-und-display-piteira-papel-abduzido-extra-longa",
       "nome": "1 und Display piteira papel abduzido extra longa",
       "cat": "for-piteiras-de-papel",
-      "preco": 138,
+      "preco": 137.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-display-piteira-papel-abduzido-extra-longa.jpg"
@@ -1646,7 +1646,7 @@ const ATACADO = {
       "id": "for-1-und-isqueiro-macarico-de-coracao-espelhado-confirmar-cor",
       "nome": "1 Und isqueiro maçarico de coração espelhado (confirmar cor)",
       "cat": "for-isqueiro-macarico",
-      "preco": 74,
+      "preco": 73.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-isqueiro-macarico-de-coracao-espelhado-confirmar-cor.jpg"
@@ -1673,7 +1673,7 @@ const ATACADO = {
       "id": "for-1-und-isqueiro-macarico-eletrico-recarregavel-com-reconhecimento-de-voz",
       "nome": "1 Und Isqueiro maçarico elétrico recarregável com reconhecimento de voz",
       "cat": "for-isqueiro-macarico",
-      "preco": 99,
+      "preco": 98.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-isqueiro-macarico-eletrico-recarregavel-com-reconhecimento-de-voz.jpg"
@@ -1682,7 +1682,7 @@ const ATACADO = {
       "id": "for-1-und-isqueiro-macarico-rustico-recarregavel-duplo",
       "nome": "1 Und Isqueiro maçarico rústico recarregável duplo",
       "cat": "for-isqueiro-macarico",
-      "preco": 74,
+      "preco": 73.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-isqueiro-macarico-rustico-recarregavel-duplo.jpg"
@@ -1691,7 +1691,7 @@ const ATACADO = {
       "id": "for-1-und-isqueiro-macarico-variados-escolher-no-whats",
       "nome": "1 Und Isqueiro maçarico variados (escolher no whats)",
       "cat": "for-isqueiro-macarico",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-isqueiro-macarico-variados-escolher-no-whats.jpg"
@@ -1709,7 +1709,7 @@ const ATACADO = {
       "id": "for-1-und-pipe-baby-yoda-silicone-com-vidro",
       "nome": "1 Und Pipe baby Yoda silicone com vidro",
       "cat": "for-bong-pipe",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-pipe-baby-yoda-silicone-com-vidro.jpg"
@@ -1718,7 +1718,7 @@ const ATACADO = {
       "id": "for-1-und-pipe-de-silicone-darth-vader",
       "nome": "1 Und Pipe de silicone Darth Vader",
       "cat": "for-bong-pipe",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-pipe-de-silicone-darth-vader.jpg"
@@ -1736,7 +1736,7 @@ const ATACADO = {
       "id": "for-1-und-slick-de-silicone-4-pra-1",
       "nome": "1 und Slick de silicone 4 pra 1",
       "cat": "for-slicks-silicone",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-slick-de-silicone-4-pra-1.jpg"
@@ -1745,7 +1745,7 @@ const ATACADO = {
       "id": "for-1-und-slick-pintinho",
       "nome": "1 und Slick pintinho",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-slick-pintinho.jpg"
@@ -1772,7 +1772,7 @@ const ATACADO = {
       "id": "for-1-und-piteira-de-vidro-panda",
       "nome": "1 Und. Piteira de vidro Panda",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-piteira-de-vidro-panda.jpg"
@@ -1817,7 +1817,7 @@ const ATACADO = {
       "id": "for-1-unid-bandeja-de-metal-sadhu-c-area-para-beck-14-5-x-20-5-escolher-estampa-no-whats",
       "nome": "1 unid Bandeja De Metal Sadhu C/ Área Para Beck 14,5 x 20,5 (escolher estampa no whats",
       "cat": "for-bandejas",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-de-metal-sadhu-c-area-para-beck-14-5-x-20-5-escolher-estampa-no-whats.jpg"
@@ -1826,7 +1826,7 @@ const ATACADO = {
       "id": "for-1-unid-bandeja-de-metal-sadhu-retangular-pequena-summer-escolher-estampa-no-whats",
       "nome": "1 unid Bandeja De Metal Sadhu Retangular Pequena Summer ( escolher estampa no whats)",
       "cat": "for-bandejas",
-      "preco": 23.5,
+      "preco": 23.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-de-metal-sadhu-retangular-pequena-summer-escolher-estampa-no-whats.jpg"
@@ -1835,7 +1835,7 @@ const ATACADO = {
       "id": "for-1-unid-bandeja-plastico-hello-kitty",
       "nome": "1 unid Bandeja plastico hello kitty",
       "cat": "for-bandejas",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-plastico-hello-kitty.jpg"
@@ -1844,7 +1844,7 @@ const ATACADO = {
       "id": "for-1-unid-bandeja-plastico-lilo-e-stitch",
       "nome": "1 unid Bandeja plastico lilo e stitch",
       "cat": "for-bandejas",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-plastico-lilo-e-stitch.jpg"
@@ -1853,7 +1853,7 @@ const ATACADO = {
       "id": "for-1-unid-bandeja-plastico-rick-and-morty",
       "nome": "1 unid Bandeja plastico rick and morty",
       "cat": "for-bandejas",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bandeja-plastico-rick-and-morty.jpg"
@@ -1871,7 +1871,7 @@ const ATACADO = {
       "id": "for-1-unid-bong-bob-esponja-de-silicone-bowl-de-vidro",
       "nome": "1 unid bong bob esponja de silicone bowl de vidro",
       "cat": "for-bong-pipe",
-      "preco": 94,
+      "preco": 93.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bong-bob-esponja-de-silicone-bowl-de-vidro.jpg"
@@ -1880,7 +1880,7 @@ const ATACADO = {
       "id": "for-1-unid-bong-de-vidro-silicone-rick-and-morty",
       "nome": "1 unid bong de vidro silicone rick and morty",
       "cat": "for-bong-pipe",
-      "preco": 94,
+      "preco": 93.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-bong-de-vidro-silicone-rick-and-morty.jpg"
@@ -1916,7 +1916,7 @@ const ATACADO = {
       "id": "for-1-unid-case-estojo-rdz-para-kit-azul",
       "nome": "1 unid Case estojo rdz para kit azul",
       "cat": "for-case-estojo",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-azul.jpg"
@@ -1925,7 +1925,7 @@ const ATACADO = {
       "id": "for-1-unid-case-estojo-rdz-para-kit-preto",
       "nome": "1 unid Case estojo rdz para kit preto",
       "cat": "for-case-estojo",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-preto.jpg"
@@ -1934,7 +1934,7 @@ const ATACADO = {
       "id": "for-1-unid-case-estojo-rdz-para-kit-verde",
       "nome": "1 unid Case estojo rdz para kit verde",
       "cat": "for-case-estojo",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-verde.jpg"
@@ -1943,7 +1943,7 @@ const ATACADO = {
       "id": "for-1-unid-case-estojo-rdz-para-kit-vermelho",
       "nome": "1 unid Case estojo rdz para kit vermelho",
       "cat": "for-case-estojo",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-rdz-para-kit-vermelho.jpg"
@@ -1952,7 +1952,7 @@ const ATACADO = {
       "id": "for-1-unid-case-estojo-slim-rdz-para-kit-rosa",
       "nome": "1 unid Case estojo slim rdz para kit rosa",
       "cat": "for-case-estojo",
-      "preco": 27.5,
+      "preco": 27.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-estojo-slim-rdz-para-kit-rosa.jpg"
@@ -1961,7 +1961,7 @@ const ATACADO = {
       "id": "for-1-unid-case-para-kit-13-x-9-cm-com-ou-sem-logo-rdz",
       "nome": "1 unid Case para kit 13 x 9 cm (com ou sem logo RDZ)",
       "cat": "for-case-estojo",
-      "preco": 25,
+      "preco": 24.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-para-kit-13-x-9-cm-com-ou-sem-logo-rdz.jpg"
@@ -1970,7 +1970,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classic-bege",
       "nome": "1 unid Case Puff Classic Bege",
       "cat": "for-case-estojo",
-      "preco": 104,
+      "preco": 103.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-bege.jpg"
@@ -1979,7 +1979,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classic-preto",
       "nome": "1 unid Case Puff Classic preto",
       "cat": "for-case-estojo",
-      "preco": 104,
+      "preco": 103.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-preto.jpg"
@@ -1988,7 +1988,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classic-raw-castor",
       "nome": "1 unid Case Puff Classic Raw castor",
       "cat": "for-case-estojo",
-      "preco": 136,
+      "preco": 135.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-raw-castor.jpg"
@@ -1997,7 +1997,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classic-raw-castor-copia",
       "nome": "1 unid Case Puff Classic Raw castor (cópia)",
       "cat": "for-case-estojo",
-      "preco": 136,
+      "preco": 135.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classic-raw-castor-copia.jpg"
@@ -2006,7 +2006,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classico-colors-lilas",
       "nome": "1 unid Case Puff Clássico Colors lilás",
       "cat": "for-case-estojo",
-      "preco": 106,
+      "preco": 105.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classico-colors-lilas.jpg"
@@ -2015,7 +2015,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-classico-colors-marrom",
       "nome": "1 unid Case Puff Clássico Colors marrom",
       "cat": "for-case-estojo",
-      "preco": 106,
+      "preco": 105.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-classico-colors-marrom.jpg"
@@ -2024,7 +2024,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-life-slim-badego",
       "nome": "1 unid Case Puff Life Slim Badego",
       "cat": "for-case-estojo",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-badego.jpg"
@@ -2033,7 +2033,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-life-slim-creme",
       "nome": "1 unid Case Puff Life Slim Creme",
       "cat": "for-case-estojo",
-      "preco": 90,
+      "preco": 89.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-creme.jpg"
@@ -2042,7 +2042,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-life-slim-edicao-collab-aleda",
       "nome": "1 unid Case Puff Life Slim Edição Collab Aleda",
       "cat": "for-case-estojo",
-      "preco": 94,
+      "preco": 93.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-edicao-collab-aleda.jpg"
@@ -2051,7 +2051,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-life-slim-preto",
       "nome": "1 unid Case Puff Life Slim Preto",
       "cat": "for-case-estojo",
-      "preco": 90,
+      "preco": 89.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-life-slim-preto.jpg"
@@ -2087,7 +2087,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-pro-raw-black-lancamento",
       "nome": "1 unid Case Puff Pro RAW black lançamento",
       "cat": "for-case-estojo",
-      "preco": 187,
+      "preco": 186.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-black-lancamento.jpg"
@@ -2096,7 +2096,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-pro-raw-cream",
       "nome": "1 unid Case Puff Pro RAW cream",
       "cat": "for-case-estojo",
-      "preco": 187,
+      "preco": 186.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-cream.jpg"
@@ -2105,7 +2105,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-pro-raw-vermelha-lancamento",
       "nome": "1 unid Case Puff Pro RAW vermelha lançamento",
       "cat": "for-case-estojo",
-      "preco": 187,
+      "preco": 186.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-pro-raw-vermelha-lancamento.jpg"
@@ -2114,7 +2114,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-slim-colors-lilas",
       "nome": "1 unid Case Puff Slim Colors Lilás",
       "cat": "for-case-estojo",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-slim-colors-lilas.jpg"
@@ -2123,7 +2123,7 @@ const ATACADO = {
       "id": "for-1-unid-case-puff-slim-colors-marrom",
       "nome": "1 unid Case Puff Slim Colors Marrom",
       "cat": "for-case-estojo",
-      "preco": 94,
+      "preco": 93.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-case-puff-slim-colors-marrom.jpg"
@@ -2132,7 +2132,7 @@ const ATACADO = {
       "id": "for-1-unid-chaveiro-labubu-premium",
       "nome": "1 unid Chaveiro Labubu premium",
       "cat": "for-acessorios",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-chaveiro-labubu-premium.jpg"
@@ -2141,7 +2141,7 @@ const ATACADO = {
       "id": "for-1-unid-cinzeiro-redondo-de-metal-sadhu-escolher-modelo-no-whats",
       "nome": "1 unid Cinzeiro Redondo De Metal Sadhu ( escolher modelo no whats)",
       "cat": "for-cinzeiro",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-cinzeiro-redondo-de-metal-sadhu-escolher-modelo-no-whats.jpg"
@@ -2168,7 +2168,7 @@ const ATACADO = {
       "id": "for-1-unid-clipper-mini",
       "nome": "1 unid clipper mini",
       "cat": "for-isqueiro-macarico",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-clipper-mini.jpg"
@@ -2177,7 +2177,7 @@ const ATACADO = {
       "id": "for-1-unid-cuia-banheira-rdz-silicone-culinario",
       "nome": "1 unid Cuia banheira RDZ silicone culinário",
       "cat": "for-cuia-de-silicone",
-      "preco": 12.5,
+      "preco": 12.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-cuia-banheira-rdz-silicone-culinario.jpg"
@@ -2186,7 +2186,7 @@ const ATACADO = {
       "id": "for-1-unid-cuia-silicone-colorida-rosa",
       "nome": "1 unid Cuia silicone colorida rosa",
       "cat": "for-cuia-de-silicone",
-      "preco": 13.5,
+      "preco": 13.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-cuia-silicone-colorida-rosa.jpg"
@@ -2204,7 +2204,7 @@ const ATACADO = {
       "id": "for-1-unid-dichavador-g-sadhu-acrilico",
       "nome": "1 unid dichavador G sadhu acrílico",
       "cat": "for-dichavador",
-      "preco": 17,
+      "preco": 16.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-dichavador-g-sadhu-acrilico.jpg"
@@ -2213,7 +2213,7 @@ const ATACADO = {
       "id": "for-1-unid-dichavador-metal-passaro",
       "nome": "1 unid dichavador metal pássaro",
       "cat": "for-dichavador",
-      "preco": 100,
+      "preco": 99.9,
       "min": 1,
       "unidade": "unidade"
     },
@@ -2230,7 +2230,7 @@ const ATACADO = {
       "id": "for-1-unid-dichavador-tambor-de-revolver-30-mm",
       "nome": "1 unid dichavador tambor de revólver 30 mm",
       "cat": "for-dichavador",
-      "preco": 23.5,
+      "preco": 23.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-dichavador-tambor-de-revolver-30-mm.jpg"
@@ -2248,7 +2248,7 @@ const ATACADO = {
       "id": "for-1-unid-display-raw-cone-5-stage-rawket-nao-e-caixa",
       "nome": "1 unid display Raw Cone 5 Stage Rawket (não é caixa)",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-display-raw-cone-5-stage-rawket-nao-e-caixa.jpg"
@@ -2257,7 +2257,7 @@ const ATACADO = {
       "id": "for-1-unid-esconderijo-carregador-base",
       "nome": "1 unid esconderijo carregador base",
       "cat": "for-esconderijos-moco",
-      "preco": 32,
+      "preco": 31.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-esconderijo-carregador-base.jpg"
@@ -2266,7 +2266,7 @@ const ATACADO = {
       "id": "for-1-unid-esconderijo-carregador-com-cabo",
       "nome": "1 unid esconderijo carregador com cabo",
       "cat": "for-esconderijos-moco",
-      "preco": 32.5,
+      "preco": 32.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-esconderijo-carregador-com-cabo.jpg"
@@ -2275,7 +2275,7 @@ const ATACADO = {
       "id": "for-1-unid-esconderijo-cinto",
       "nome": "1 unid esconderijo cinto",
       "cat": "for-esconderijos-moco",
-      "preco": 38,
+      "preco": 37.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-esconderijo-cinto.jpg"
@@ -2302,7 +2302,7 @@ const ATACADO = {
       "id": "for-1-unid-esconderijo-garrafa-termica",
       "nome": "1 unid esconderijo garrafa termica",
       "cat": "for-esconderijos-moco",
-      "preco": 132,
+      "preco": 131.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-esconderijo-garrafa-termica.jpg"
@@ -2311,7 +2311,7 @@ const ATACADO = {
       "id": "for-1-unid-esconderijo-oculos",
       "nome": "1 unid esconderijo óculos",
       "cat": "for-esconderijos-moco",
-      "preco": 116.5,
+      "preco": 116.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-esconderijo-oculos.jpg"
@@ -2320,7 +2320,7 @@ const ATACADO = {
       "id": "for-1-unid-essencia-afzal-50g-consultar-sabor",
       "nome": "1 unid Essência afzal 50g (consultar sabor)",
       "cat": "for-narguiles",
-      "preco": 8.5,
+      "preco": 8.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-essencia-afzal-50g-consultar-sabor.jpg"
@@ -2338,7 +2338,7 @@ const ATACADO = {
       "id": "for-1-unid-essencia-ziggy-50g-consultar-sabores-disponiveis",
       "nome": "1 unid Essência ziggy 50g (consultar sabores disponíveis)",
       "cat": "for-narguiles",
-      "preco": 17,
+      "preco": 16.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-essencia-ziggy-50g-consultar-sabores-disponiveis.jpg"
@@ -2347,7 +2347,7 @@ const ATACADO = {
       "id": "for-1-unid-essencia-zomo-50g-consultar-sabores-disponiveis",
       "nome": "1 unid Essência zomo 50g (consultar sabores disponíveis)",
       "cat": "for-narguiles",
-      "preco": 14.5,
+      "preco": 14.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-essencia-zomo-50g-consultar-sabores-disponiveis.jpg"
@@ -2356,7 +2356,7 @@ const ATACADO = {
       "id": "for-1-unid-gas-para-macarico-culinario",
       "nome": "1 unid Gás para maçarico culinário",
       "cat": "for-isqueiro-macarico",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-gas-para-macarico-culinario.jpg"
@@ -2383,7 +2383,7 @@ const ATACADO = {
       "id": "for-1-unid-isqueiro-macarico-sadhu-premium",
       "nome": "1 unid Isqueiro Maçarico Sadhu Premium",
       "cat": "for-isqueiro-macarico",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-isqueiro-macarico-sadhu-premium.jpg"
@@ -2392,7 +2392,7 @@ const ATACADO = {
       "id": "for-1-unid-kit-low-dog-rosa",
       "nome": "1 unid kit low dog rosa",
       "cat": "for-kit-completo",
-      "preco": 96.5,
+      "preco": 96.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-low-dog-rosa.jpg"
@@ -2401,7 +2401,7 @@ const ATACADO = {
       "id": "for-1-unid-kit-low-dog-roxo",
       "nome": "1 unid kit low dog roxo",
       "cat": "for-kit-completo",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-low-dog-roxo.jpg"
@@ -2410,7 +2410,7 @@ const ATACADO = {
       "id": "for-1-unid-kit-na-lata-toka-hauu",
       "nome": "1 unid Kit na lata toka hauu",
       "cat": "for-kit-completo",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-na-lata-toka-hauu.jpg"
@@ -2419,7 +2419,7 @@ const ATACADO = {
       "id": "for-1-unid-lata-toka-hauu",
       "nome": "1 unid Lata toka hauu",
       "cat": "for-case-estojo",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-lata-toka-hauu.jpg"
@@ -2428,7 +2428,7 @@ const ATACADO = {
       "id": "for-1-unid-metal-pipe-heat-cooler",
       "nome": "1 unid Metal Pipe Heat Cooler",
       "cat": "for-bong-pipe",
-      "preco": 50,
+      "preco": 49.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-metal-pipe-heat-cooler.jpg"
@@ -2437,7 +2437,7 @@ const ATACADO = {
       "id": "for-1-unid-moco-esconderijo-pedra-fundo-falso",
       "nome": "1 unid Mocó esconderijo pedra fundo falso",
       "cat": "for-esconderijos-moco",
-      "preco": 38,
+      "preco": 37.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-moco-esconderijo-pedra-fundo-falso.jpg"
@@ -2455,7 +2455,7 @@ const ATACADO = {
       "id": "for-1-unid-pipe-hello-kitty-silicone-com-vidro",
       "nome": "1 unid Pipe hello Kitty silicone com vidro",
       "cat": "for-bong-pipe",
-      "preco": 35.5,
+      "preco": 35.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-pipe-hello-kitty-silicone-com-vidro.jpg"
@@ -2464,7 +2464,7 @@ const ATACADO = {
       "id": "for-1-unid-pipe-soco-jamaicano",
       "nome": "1 unid Pipe Soco jamaicano",
       "cat": "for-bong-pipe",
-      "preco": 56.5,
+      "preco": 56.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-pipe-soco-jamaicano.jpg"
@@ -2473,7 +2473,7 @@ const ATACADO = {
       "id": "for-1-unid-pipe-vaporizador-manual-de-cremas",
       "nome": "1 unid pipe vaporizador manual de cremas",
       "cat": "for-bong-pipe",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-pipe-vaporizador-manual-de-cremas.jpg"
@@ -2482,7 +2482,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-antiestress-4-5-6-7mm",
       "nome": "1 unid piteira de vidro antiestress 4/5/6/7mm",
       "cat": "for-piteira-de-vidro",
-      "preco": 13.5,
+      "preco": 13.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-antiestress-4-5-6-7mm.jpg"
@@ -2491,7 +2491,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-artistica-bong",
       "nome": "1 unid piteira de vidro artística bong",
       "cat": "for-piteira-de-vidro",
-      "preco": 38,
+      "preco": 37.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-bong.jpg"
@@ -2500,7 +2500,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-artistica-cogumelo",
       "nome": "1 unid piteira de vidro artística cogumelo",
       "cat": "for-piteira-de-vidro",
-      "preco": 35.5,
+      "preco": 35.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-cogumelo.jpg"
@@ -2509,7 +2509,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-artistica-polvo",
       "nome": "1 unid piteira de vidro artística polvo",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-artistica-polvo.jpg"
@@ -2527,7 +2527,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-barbie",
       "nome": "1 unid Piteira de vidro Barbie",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-barbie.jpg"
@@ -2536,7 +2536,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-bocal-inflado-colors-rdz",
       "nome": "1 unid piteira de vidro bocal inflado colors rdz",
       "cat": "for-piteira-de-vidro",
-      "preco": 14.5,
+      "preco": 14.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-bocal-inflado-colors-rdz.jpg"
@@ -2545,7 +2545,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-chapeu-de-bruxa",
       "nome": "1 unid piteira de vidro chapéu de bruxa",
       "cat": "for-piteira-de-vidro",
-      "preco": 34,
+      "preco": 33.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-chapeu-de-bruxa.jpg"
@@ -2563,7 +2563,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-full-black-variadas",
       "nome": "1 unid piteira de vidro full black variadas",
       "cat": "for-piteira-de-vidro",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-full-black-variadas.jpg"
@@ -2572,7 +2572,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-gelo",
       "nome": "1 unid piteira de vidro gelo",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gelo.jpg"
@@ -2581,7 +2581,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-gelo-rdz",
       "nome": "1 unid piteira de vidro gelo rdz",
       "cat": "for-piteira-de-vidro",
-      "preco": 14.5,
+      "preco": 14.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gelo-rdz.jpg"
@@ -2590,7 +2590,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-gorro-artistica-natal-papai-noel",
       "nome": "1 unid piteira de vidro gorro artística natal papai Noel",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-gorro-artistica-natal-papai-noel.jpg"
@@ -2599,7 +2599,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-hello-kitty",
       "nome": "1 unid piteira de vidro hello kitty",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-hello-kitty.jpg"
@@ -2608,7 +2608,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-rdz-com-bocal",
       "nome": "1 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
-      "preco": 20.5,
+      "preco": 20.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-rdz-com-bocal.jpg"
@@ -2617,7 +2617,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-rdz-sem-bocal",
       "nome": "1 unid piteira de vidro RDZ sem bocal",
       "cat": "for-piteira-de-vidro",
-      "preco": 14.5,
+      "preco": 14.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-rdz-sem-bocal.jpg"
@@ -2635,7 +2635,7 @@ const ATACADO = {
       "id": "for-1-unid-piteira-de-vidro-vac-stack",
       "nome": "1 unid piteira de vidro vac stack",
       "cat": "for-piteira-de-vidro",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-piteira-de-vidro-vac-stack.jpg"
@@ -2671,7 +2671,7 @@ const ATACADO = {
       "id": "for-1-unid-slick-com-divisoria-7-ml",
       "nome": "1 unid slick com divisória 7 ml",
       "cat": "for-slicks-silicone",
-      "preco": 8.5,
+      "preco": 8.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-slick-com-divisoria-7-ml.jpg"
@@ -2680,7 +2680,7 @@ const ATACADO = {
       "id": "for-1-unid-slick-silicone-4-1-grande-75ml",
       "nome": "1 unid slick silicone 4 / 1 grande 75ml",
       "cat": "for-slicks-silicone",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-slick-silicone-4-1-grande-75ml.jpg"
@@ -2689,7 +2689,7 @@ const ATACADO = {
       "id": "for-1-unid-ziplock-10x14-cookies-especial-metalizado-hermetico",
       "nome": "1 unid ZIPLOCK 10x14 cookies especial metalizado hermético",
       "cat": "for-ziplock",
-      "preco": 3,
+      "preco": 2.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-ziplock-10x14-cookies-especial-metalizado-hermetico.jpg"
@@ -2698,7 +2698,7 @@ const ATACADO = {
       "id": "for-1-unid-ziplock-6x8cm-saco-mylar-bag-metalizado-hermetico-estampa-aleatoria",
       "nome": "1 unid Ziplock 6x8cm saco mylar bag metalizado hermético (estampa aleatória)",
       "cat": "for-ziplock",
-      "preco": 2,
+      "preco": 1.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-ziplock-6x8cm-saco-mylar-bag-metalizado-hermetico-estampa-aleatoria.jpg"
@@ -2707,7 +2707,7 @@ const ATACADO = {
       "id": "for-1-unid-ziplock-7x10-metalizado-hermetico-estampa-aleatoria",
       "nome": "1 unid Ziplock 7x10 metalizado hermético (estampa aleatória)",
       "cat": "for-ziplock",
-      "preco": 2,
+      "preco": 1.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-ziplock-7x10-metalizado-hermetico-estampa-aleatoria.jpg"
@@ -2716,7 +2716,7 @@ const ATACADO = {
       "id": "for-1-unid-ziplock-hermetico-gta-5-com-formato-de-cd-x-box",
       "nome": "1 unid Ziplock hermético GTA 5 com formato de CD x box",
       "cat": "for-ziplock",
-      "preco": 3.5,
+      "preco": 3.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-ziplock-hermetico-gta-5-com-formato-de-cd-x-box.jpg"
@@ -2734,7 +2734,7 @@ const ATACADO = {
       "id": "for-1-unidade-de-celulose-king-size",
       "nome": "1 Unidade de Celulose King size",
       "cat": "for-sedas-unidades",
-      "preco": 5.5,
+      "preco": 5.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unidade-de-celulose-king-size.jpg"
@@ -2770,7 +2770,7 @@ const ATACADO = {
       "id": "for-1-unidade-piteira-de-vidro-espiral-gringa-7cm-7mm",
       "nome": "1 unidade piteira de vidro espiral gringa 7cm 7mm",
       "cat": "for-piteira-de-vidro",
-      "preco": 32.5,
+      "preco": 32.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unidade-piteira-de-vidro-espiral-gringa-7cm-7mm.jpg"
@@ -2779,7 +2779,7 @@ const ATACADO = {
       "id": "for-1-unids-cinzeiro-rdz-de-silicone-culinario",
       "nome": "1 unids cinzeiro Rdz de silicone culinário",
       "cat": "for-cinzeiro",
-      "preco": 15.5,
+      "preco": 15.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unids-cinzeiro-rdz-de-silicone-culinario.jpg"
@@ -2788,7 +2788,7 @@ const ATACADO = {
       "id": "for-1-unids-cuia-ceramica-polymer-clay-grande",
       "nome": "1 unids Cuia cerâmica polymer clay GRANDE",
       "cat": "for-cuia-de-pv-clay",
-      "preco": 45,
+      "preco": 44.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unids-cuia-ceramica-polymer-clay-grande.jpg"
@@ -2860,7 +2860,7 @@ const ATACADO = {
       "id": "for-10-uni-de-limpadores-de-piteira",
       "nome": "10 uni de Limpadores de piteira",
       "cat": "for-piteira-de-vidro",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-uni-de-limpadores-de-piteira.jpg"
@@ -2896,7 +2896,7 @@ const ATACADO = {
       "id": "for-10-unid-essencia-ziggy-50g-mix-sabores",
       "nome": "10 unid Essência ziggy 50g Mix sabores",
       "cat": "for-narguiles",
-      "preco": 132,
+      "preco": 131.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-essencia-ziggy-50g-mix-sabores.jpg"
@@ -2905,7 +2905,7 @@ const ATACADO = {
       "id": "for-10-unid-essencia-zomo-50g-mix-sabores",
       "nome": "10 unid Essência zomo 50g mix sabores",
       "cat": "for-narguiles",
-      "preco": 107,
+      "preco": 106.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-essencia-zomo-50g-mix-sabores.jpg"
@@ -2950,7 +2950,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-de-vidro-gelo-rdz",
       "nome": "10 unid piteira de vidro gelo rdz",
       "cat": "for-piteira-de-vidro",
-      "preco": 86.5,
+      "preco": 86.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-gelo-rdz.jpg"
@@ -2977,7 +2977,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-de-vidro-rdz-com-bocal",
       "nome": "10 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
-      "preco": 121.5,
+      "preco": 121.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-rdz-com-bocal.jpg"
@@ -2986,7 +2986,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-de-vidro-rdz-sem-bocal",
       "nome": "10 unid piteira de vidro RDZ sem bocal",
       "cat": "for-piteira-de-vidro",
-      "preco": 107,
+      "preco": 106.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-de-vidro-rdz-sem-bocal.jpg"
@@ -2995,7 +2995,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-lollipop-barbie-aleatorio",
       "nome": "10 unid Piteira lollipop Barbie (aleatório)",
       "cat": "for-piteira-de-vidro",
-      "preco": 107,
+      "preco": 106.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-barbie-aleatorio.jpg"
@@ -3004,7 +3004,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-lollipop-hello-kitty-aleatorio",
       "nome": "10 unid Piteira lollipop hello kitty (aleatório)",
       "cat": "for-piteira-de-vidro",
-      "preco": 107,
+      "preco": 106.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-hello-kitty-aleatorio.jpg"
@@ -3013,7 +3013,7 @@ const ATACADO = {
       "id": "for-10-unid-piteira-lollipop-simpsons-aleatorio",
       "nome": "10 unid Piteira lollipop Simpsons (aleatório)",
       "cat": "for-piteira-de-vidro",
-      "preco": 107,
+      "preco": 106.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-piteira-lollipop-simpsons-aleatorio.jpg"
@@ -3031,7 +3031,7 @@ const ATACADO = {
       "id": "for-10-unid-sadhu-rosin-bag-p-extrac---4-5cm-x-12cm-45-90-25",
       "nome": "10 Unid SADHU ROSIN BAG P/ EXTRAÇ. - 4,5CM X 12CM",
       "cat": "for-acessorios",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-sadhu-rosin-bag-p-extrac---4-5cm-x-12cm-45-90-25.jpg"
@@ -3040,7 +3040,7 @@ const ATACADO = {
       "id": "for-10-unid-sadhu-rosin-bag-p-extrac---3-5cm-x-8-5cm-45-90-25",
       "nome": "10 Unid SADHU ROSIN BAG P/ EXTRAÇ. - 3,5CM X 8,5CM",
       "cat": "for-acessorios",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-sadhu-rosin-bag-p-extrac---3-5cm-x-8-5cm-45-90-25.jpg"
@@ -3049,7 +3049,7 @@ const ATACADO = {
       "id": "for-10-unid-sadhu-rosin-bag-p-extrac---6cm-x-13cm-45-25-120",
       "nome": "10 Unid SADHU ROSIN BAG P/ EXTRAÇ. - 6CM X 13CM",
       "cat": "for-acessorios",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-sadhu-rosin-bag-p-extrac---6cm-x-13cm-45-25-120.jpg"
@@ -3058,7 +3058,7 @@ const ATACADO = {
       "id": "for-10-unid-moco-porta-back-cone-black-com-trava-a-prova-d-agua",
       "nome": "10 Unid. Mocó porta Back cone black com trava a prova d’água",
       "cat": "for-esconderijos-moco",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unid-moco-porta-back-cone-black-com-trava-a-prova-d-agua.jpg"
@@ -3084,7 +3084,7 @@ const ATACADO = {
       "id": "for-10-unids-isqueiro-macarico-sadhu-premium",
       "nome": "10 unids Isqueiro Maçarico Sadhu Premium",
       "cat": "for-isqueiro-macarico",
-      "preco": 207,
+      "preco": 206.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-10-unids-isqueiro-macarico-sadhu-premium.jpg"
@@ -3147,7 +3147,7 @@ const ATACADO = {
       "id": "for-100-unids-ziplock-10x14-cookies-especial-metalizado-hermetico",
       "nome": "100 unids ZIPLOCK 10x14 cookies especial metalizado hermético",
       "cat": "for-ziplock",
-      "preco": 144,
+      "preco": 143.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-100-unids-ziplock-10x14-cookies-especial-metalizado-hermetico.jpg"
@@ -3165,7 +3165,7 @@ const ATACADO = {
       "id": "for-100-unids-ziplock-7x10-metalizado-hermetico-estampa-aleatoria",
       "nome": "100 unids Ziplock 7x10 metalizado hermético (estampa aleatória)",
       "cat": "for-ziplock",
-      "preco": 108,
+      "preco": 107.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-100-unids-ziplock-7x10-metalizado-hermetico-estampa-aleatoria.jpg"
@@ -3183,7 +3183,7 @@ const ATACADO = {
       "id": "for-12-unid-isqueiros-macarico-grande",
       "nome": "12 Unid. Isqueiros Maçarico grande",
       "cat": "for-isqueiro-macarico",
-      "preco": 230.5,
+      "preco": 230.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-12-unid-isqueiros-macarico-grande.jpg"
@@ -3192,7 +3192,7 @@ const ATACADO = {
       "id": "for-12-unidades-de-gas-butano-nautica-300ml",
       "nome": "12 unidades de gás butano Náutica 300ml",
       "cat": "for-isqueiro-macarico",
-      "preco": 187.5,
+      "preco": 187.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-12-unidades-de-gas-butano-nautica-300ml.jpg"
@@ -3201,7 +3201,7 @@ const ATACADO = {
       "id": "for-1und-piteira-de-vidro-boneco-de-neve",
       "nome": "1Und. Piteira de vidro Boneco de Neve",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1und-piteira-de-vidro-boneco-de-neve.jpg"
@@ -3210,7 +3210,7 @@ const ATACADO = {
       "id": "for-1unid-isqueiro-macarico-moon",
       "nome": "1unid isqueiro maçarico moon",
       "cat": "for-isqueiro-macarico",
-      "preco": 12.5,
+      "preco": 12.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1unid-isqueiro-macarico-moon.jpg"
@@ -3219,7 +3219,7 @@ const ATACADO = {
       "id": "for-20-moco-porta-beck-consultar-cor",
       "nome": "20 Mocó porta beck (consultar cor)",
       "cat": "for-esconderijos-moco",
-      "preco": 71.5,
+      "preco": 71.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-20-moco-porta-beck-consultar-cor.jpg"
@@ -3237,7 +3237,7 @@ const ATACADO = {
       "id": "for-20-unid-piteira-de-vidro-rdz-com-bocal",
       "nome": "20 unid Piteira de vidro RDZ com bocal",
       "cat": "for-piteira-de-vidro",
-      "preco": 235.5,
+      "preco": 235.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-20-unid-piteira-de-vidro-rdz-com-bocal.jpg"
@@ -3273,7 +3273,7 @@ const ATACADO = {
       "id": "for-20unid-piteira-de-vidro-bocal-inflado-colors-rdz",
       "nome": "20unid piteira de vidro bocal inflado colors rdz",
       "cat": "for-piteira-de-vidro",
-      "preco": 163.5,
+      "preco": 163.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-20unid-piteira-de-vidro-bocal-inflado-colors-rdz.jpg"
@@ -3282,7 +3282,7 @@ const ATACADO = {
       "id": "for-25-piteira-de-vidro-7cm",
       "nome": "25 Piteira de vidro 7cm",
       "cat": "for-piteira-de-vidro",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-25-piteira-de-vidro-7cm.jpg"
@@ -3309,7 +3309,7 @@ const ATACADO = {
       "id": "for-4-unidades-de-cone-brown",
       "nome": "4 unidades de cone brown",
       "cat": "for-caixa-de-seda",
-      "preco": 8.5,
+      "preco": 8.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-4-unidades-de-cone-brown.jpg"
@@ -3318,7 +3318,7 @@ const ATACADO = {
       "id": "for-4-unids-cinzeiro-rdz-de-silicone-culinario",
       "nome": "4 unids cinzeiro Rdz de silicone culinário",
       "cat": "for-cinzeiro",
-      "preco": 46.5,
+      "preco": 46.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-4-unids-cinzeiro-rdz-de-silicone-culinario.jpg"
@@ -3336,7 +3336,7 @@ const ATACADO = {
       "id": "for-5-unid-bandeja-de-metal-variadas-18x14escolher-estampa-no-whats",
       "nome": "5 unid Bandeja de metal variadas 18x14(escolher estampa no whats)",
       "cat": "for-bandejas",
-      "preco": 102,
+      "preco": 101.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unid-bandeja-de-metal-variadas-18x14escolher-estampa-no-whats.jpg"
@@ -3372,7 +3372,7 @@ const ATACADO = {
       "id": "for-5-unidades-charuto-half-coronas",
       "nome": "5 unidades Charuto Half coronas",
       "cat": "for-charuto",
-      "preco": 32.5,
+      "preco": 32.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-5-unidades-charuto-half-coronas.jpg"
@@ -3435,7 +3435,7 @@ const ATACADO = {
       "id": "for-50-unids-case-slim-estojo-rdz-para-kit-cores-variadas",
       "nome": "50 unids Case slim estojo rdz para kit cores variadas",
       "cat": "for-case-estojo",
-      "preco": 915.5,
+      "preco": 915.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-50-unids-case-slim-estojo-rdz-para-kit-cores-variadas.jpg"
@@ -3471,7 +3471,7 @@ const ATACADO = {
       "id": "for-alca-puff",
       "nome": "Alça Puff",
       "cat": "for-acessorios",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-alca-puff.jpg"
@@ -3480,7 +3480,7 @@ const ATACADO = {
       "id": "for-aleda-prata-king-size-com-20-unidades",
       "nome": "ALeda prata king size com 20 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-aleda-prata-king-size-com-20-unidades.jpg"
@@ -3525,7 +3525,7 @@ const ATACADO = {
       "id": "for-balanca-disfarcada",
       "nome": "Balança disfarçada",
       "cat": "for-acessorios",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-balanca-disfarcada.jpg"
@@ -3543,7 +3543,7 @@ const ATACADO = {
       "id": "for-bandeja-de-metal-variadas-18x14-escolher-estampa-no-whats-5-1",
       "nome": "Bandeja de metal variadas 18x14(escolher estampa no whats)",
       "cat": "for-bandejas",
-      "preco": 25,
+      "preco": 24.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-bandeja-de-metal-variadas-18x14-escolher-estampa-no-whats-5-1.jpg"
@@ -3561,7 +3561,7 @@ const ATACADO = {
       "id": "for-bandeja-squad-grande",
       "nome": "Bandeja squad grande",
       "cat": "for-bandejas",
-      "preco": 38,
+      "preco": 37.7,
       "min": 1,
       "unidade": "unidade"
     },
@@ -3623,7 +3623,7 @@ const ATACADO = {
       "id": "for-bone-sadhu-c-2-bolsos-laterais-1-unidade",
       "nome": "Boné Sadhu c/ 2 bolsos laterais 1 unidade",
       "cat": "for-acessorios",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-bone-sadhu-c-2-bolsos-laterais-1-unidade.jpg"
@@ -3650,7 +3650,7 @@ const ATACADO = {
       "id": "for-bong-de-vidro-coracao-flor-resina-brilha-no-escuro",
       "nome": "Bong de vidro coração flor resina brilha no escuro",
       "cat": "for-bong-pipe",
-      "preco": 333.5,
+      "preco": 333.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-bong-de-vidro-coracao-flor-resina-brilha-no-escuro.jpg"
@@ -3659,7 +3659,7 @@ const ATACADO = {
       "id": "for-bong-de-vidro-grande-27-cm",
       "nome": "Bong de vidro grande 27 cm",
       "cat": "for-bong-pipe",
-      "preco": 42.5,
+      "preco": 42.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-bong-de-vidro-grande-27-cm.jpg"
@@ -3695,7 +3695,7 @@ const ATACADO = {
       "id": "for-bong-pikachu-de-silicone-1-unidade",
       "nome": "Bong pikachu de silicone 1 unidade",
       "cat": "for-bong-pipe",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-bong-pikachu-de-silicone-1-unidade.jpg"
@@ -3731,7 +3731,7 @@ const ATACADO = {
       "id": "for-caixa-piteira-to-na-be-elementos-hiper-longa-c-21",
       "nome": "Caixa Piteira To Na Bê Elementos Hiper Longa C/21",
       "cat": "for-piteiras-de-papel",
-      "preco": 138,
+      "preco": 137.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-elementos-hiper-longa-c-21.jpg"
@@ -3740,7 +3740,7 @@ const ATACADO = {
       "id": "for-caixa-piteira-to-na-be-large-papel-verge-c-30-model-cogumelo-psicodelico",
       "nome": "Caixa Piteira To Na Bê Large Papel Vergê C/30 Model:Cogumelo Psicodélico",
       "cat": "for-piteiras-de-papel",
-      "preco": 116.5,
+      "preco": 116.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-large-papel-verge-c-30-model-cogumelo-psicodelico.jpg"
@@ -3749,7 +3749,7 @@ const ATACADO = {
       "id": "for-caixa-piteira-to-na-be-large-tech-house-c-24",
       "nome": "Caixa Piteira To Na Bê Large Tech House C/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-large-tech-house-c-24.jpg"
@@ -3758,7 +3758,7 @@ const ATACADO = {
       "id": "for-caixa-piteira-to-na-be-premium-extra-large-c-24-model-baile-e-funk",
       "nome": "Caixa Piteira To Na Bê Premium Extra Large C/24 Model:Baile e Funk",
       "cat": "for-piteiras-de-papel",
-      "preco": 108,
+      "preco": 107.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-piteira-to-na-be-premium-extra-large-c-24-model-baile-e-funk.jpg"
@@ -3794,7 +3794,7 @@ const ATACADO = {
       "id": "for-caixa-slick-de-silicone-personalizado-to-na-be-5ml-c-10",
       "nome": "Caixa Slick de Silicone Personalizado Tô Na Bê 5ml C/10",
       "cat": "for-slicks-silicone",
-      "preco": 104.5,
+      "preco": 104.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-slick-de-silicone-personalizado-to-na-be-5ml-c-10.jpg"
@@ -3803,7 +3803,7 @@ const ATACADO = {
       "id": "for-caixa-tesoura-de-metal-to-na-be-pocket-c-12",
       "nome": "Caixa Tesoura de Metal To Na Bê Pocket C/12",
       "cat": "for-tesouras",
-      "preco": 186,
+      "preco": 185.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-tesoura-de-metal-to-na-be-pocket-c-12.jpg"
@@ -3812,7 +3812,7 @@ const ATACADO = {
       "id": "for-caixa-tesoura-dobravel-to-na-be-invisible-c-12",
       "nome": "Caixa Tesoura Dobrável To Na Bê Invisible C/12",
       "cat": "for-tesouras",
-      "preco": 167,
+      "preco": 166.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-caixa-tesoura-dobravel-to-na-be-invisible-c-12.jpg"
@@ -3821,7 +3821,7 @@ const ATACADO = {
       "id": "for-capa-de-isqueiro-bic-clipper-personagens-psicodelicos-xxt-escolher-modelo-no-whatsapp",
       "nome": "Capa de isqueiro bic/clipper personagens/psicodelicos / Xxt( escolher modelo no WhatsApp)",
       "cat": "for-isqueiro-macarico",
-      "preco": 23.5,
+      "preco": 23.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-capa-de-isqueiro-bic-clipper-personagens-psicodelicos-xxt-escolher-modelo-no-whatsapp.jpg"
@@ -3839,7 +3839,7 @@ const ATACADO = {
       "id": "for-carteira-cigarro-gudan-1-unidade",
       "nome": "Carteira cigarro Gudan 1 unidade",
       "cat": "for-tabacos",
-      "preco": 36.5,
+      "preco": 36.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-carteira-cigarro-gudan-1-unidade.jpg"
@@ -3857,7 +3857,7 @@ const ATACADO = {
       "id": "for-cartela-c-10-isqueiro-cricket-mini",
       "nome": "Cartela C/ 10 ISQUEIRO CRICKET MINI",
       "cat": "for-isqueiro-macarico",
-      "preco": 41,
+      "preco": 40.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cartela-c-10-isqueiro-cricket-mini.jpg"
@@ -3875,7 +3875,7 @@ const ATACADO = {
       "id": "for-cartela-de-isqueiro-bic-mini-com-12-unidades",
       "nome": "Cartela de isqueiro Bic mini com 12 unidades",
       "cat": "for-isqueiro-macarico",
-      "preco": 54,
+      "preco": 53.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cartela-de-isqueiro-bic-mini-com-12-unidades.jpg"
@@ -3902,7 +3902,7 @@ const ATACADO = {
       "id": "for-case-hello-kitty-rdz-1-unid",
       "nome": "Case hello kitty RDZ 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-hello-kitty-rdz-1-unid.jpg"
@@ -3911,7 +3911,7 @@ const ATACADO = {
       "id": "for-case-low-dog-escolher-cor-no-chat",
       "nome": "Case low dog (escolher cor no chat)",
       "cat": "for-case-estojo",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-low-dog-escolher-cor-no-chat.jpg"
@@ -3920,7 +3920,7 @@ const ATACADO = {
       "id": "for-case-p-kit-media-rdz-barbie-meninas-poderosa-hello-kit",
       "nome": "Case p kit média Rdz",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-p-kit-media-rdz-barbie-meninas-poderosa-hello-kit.jpg"
@@ -3929,7 +3929,7 @@ const ATACADO = {
       "id": "for-case-para-isqueiro-e-back-de-silicone-cola-ai",
       "nome": "Case para isqueiro e back de silicone Cola Ai",
       "cat": "for-acessorios",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-isqueiro-e-back-de-silicone-cola-ai.jpg"
@@ -3938,7 +3938,7 @@ const ATACADO = {
       "id": "for-case-para-kit-15x9-grande",
       "nome": "Case para kit 15x9 grande",
       "cat": "for-case-estojo",
-      "preco": 26,
+      "preco": 25.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-15x9-grande.jpg"
@@ -3947,7 +3947,7 @@ const ATACADO = {
       "id": "for-case-para-kit-barbie-1-unid",
       "nome": "Case para kit Barbie 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-barbie-1-unid.jpg"
@@ -3956,7 +3956,7 @@ const ATACADO = {
       "id": "for-case-para-kit-barbie-1-unid",
       "nome": "Case para kit Barbie 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-barbie-1-unid.jpg"
@@ -3965,7 +3965,7 @@ const ATACADO = {
       "id": "for-case-para-kit-hora-da-aventura-1-unid",
       "nome": "Case para kit hora da aventura 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-hora-da-aventura-1-unid.jpg"
@@ -3974,7 +3974,7 @@ const ATACADO = {
       "id": "for-case-para-kit-hora-da-aventura-1-unid",
       "nome": "Case para kit hora da aventura 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-hora-da-aventura-1-unid.jpg"
@@ -3983,7 +3983,7 @@ const ATACADO = {
       "id": "for-case-para-kit-meninas-super-poderosas-1-unid",
       "nome": "Case para kit meninas super poderosas 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-meninas-super-poderosas-1-unid.jpg"
@@ -3992,7 +3992,7 @@ const ATACADO = {
       "id": "for-case-para-kit-rick-e-morty-1-unid",
       "nome": "Case para kit Rick e Morty 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-para-kit-rick-e-morty-1-unid.jpg"
@@ -4001,7 +4001,7 @@ const ATACADO = {
       "id": "for-case-pocket-sadhu",
       "nome": "Case pocket sadhu",
       "cat": "for-case-estojo",
-      "preco": 69,
+      "preco": 68.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-pocket-sadhu.jpg"
@@ -4010,7 +4010,7 @@ const ATACADO = {
       "id": "for-case-pra-kit-turma-do-bairro-1-unid",
       "nome": "Case pra kit turma do bairro 1 unid",
       "cat": "for-case-estojo",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-case-pra-kit-turma-do-bairro-1-unid.jpg"
@@ -4028,7 +4028,7 @@ const ATACADO = {
       "id": "for-charuto-dellis-robusto---1-unid",
       "nome": "Charuto Dellis Robusto - 1 UNID",
       "cat": "for-charuto",
-      "preco": 18,
+      "preco": 17.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-dellis-robusto---1-unid.jpg"
@@ -4037,7 +4037,7 @@ const ATACADO = {
       "id": "for-charuto-dellis-robusto---maco-com-25",
       "nome": "Charuto Dellis Robusto - Maço com 25",
       "cat": "for-charuto",
-      "preco": 307.5,
+      "preco": 307.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-dellis-robusto---maco-com-25.jpg"
@@ -4046,7 +4046,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-churchill-premium---1-unidade",
       "nome": "Charuto Jamm Churchill Premium - 1 Unidade",
       "cat": "for-charuto",
-      "preco": 86.5,
+      "preco": 86.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-churchill-premium---1-unidade.jpg"
@@ -4055,7 +4055,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-gordito-premium---1-unidade",
       "nome": "Charuto Jamm Gordito Premium - 1 Unidade",
       "cat": "for-charuto",
-      "preco": 57.5,
+      "preco": 57.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-gordito-premium---1-unidade.jpg"
@@ -4064,7 +4064,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-half-corona---1-unidade",
       "nome": "Charuto Jamm Half Corona - 1 Unidade",
       "cat": "for-charuto",
-      "preco": 19,
+      "preco": 18.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-half-corona---1-unidade.jpg"
@@ -4073,7 +4073,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-half-corona---50-unidades",
       "nome": "Charuto Jamm Half Corona - 50 Unidades",
       "cat": "for-charuto",
-      "preco": 666,
+      "preco": 665.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-half-corona---50-unidades.jpg"
@@ -4091,7 +4091,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-medium-filler-maco-c-25-unidades",
       "nome": "Charuto Jamm Medium Filler Maço C/25 Unidades",
       "cat": "for-charuto",
-      "preco": 459,
+      "preco": 458.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-medium-filler-maco-c-25-unidades.jpg"
@@ -4100,7 +4100,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-petit-lonsdale---unidade",
       "nome": "Charuto Jamm Petit Lonsdale - Unidade",
       "cat": "for-charuto",
-      "preco": 37,
+      "preco": 36.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-petit-lonsdale---unidade.jpg"
@@ -4109,7 +4109,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-robusto-premium---1-unidade",
       "nome": "Charuto Jamm Robusto Premium - 1 Unidade",
       "cat": "for-charuto",
-      "preco": 56.5,
+      "preco": 56.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-robusto-premium---1-unidade.jpg"
@@ -4118,7 +4118,7 @@ const ATACADO = {
       "id": "for-charuto-jamm-selecao-pressed-jp40-jp50-jp60---petaca-com-3",
       "nome": "Charuto Jamm Seleção Pressed (JP40 JP50 JP60) - Petaca com 3",
       "cat": "for-charuto",
-      "preco": 149,
+      "preco": 148.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-charuto-jamm-selecao-pressed-jp40-jp50-jp60---petaca-com-3.jpg"
@@ -4136,7 +4136,7 @@ const ATACADO = {
       "id": "for-cigarro-black-jade-1-carteira-com-20-unids",
       "nome": "Cigarro Black Jade 1 carteira com 20 unids",
       "cat": "for-cigarro",
-      "preco": 35.5,
+      "preco": 35.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cigarro-black-jade-1-carteira-com-20-unids.jpg"
@@ -4181,7 +4181,7 @@ const ATACADO = {
       "id": "for-cinzeiro-de-aluminio-com-tampa-giratoria",
       "nome": "Cinzeiro de alumínio com tampa giratória",
       "cat": "for-cinzeiro",
-      "preco": 44.5,
+      "preco": 44.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-de-aluminio-com-tampa-giratoria.jpg"
@@ -4190,7 +4190,7 @@ const ATACADO = {
       "id": "for-cinzeiro-de-copo-para-carro",
       "nome": "Cinzeiro de copo para carro",
       "cat": "for-cinzeiro",
-      "preco": 18.5,
+      "preco": 18.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-de-copo-para-carro.jpg"
@@ -4217,7 +4217,7 @@ const ATACADO = {
       "id": "for-cinzeiro-gelo-luxo-de-vidro",
       "nome": "Cinzeiro Gelo luxo de vidro",
       "cat": "for-cinzeiro",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-gelo-luxo-de-vidro.jpg"
@@ -4226,7 +4226,7 @@ const ATACADO = {
       "id": "for-cinzeiro-hello-kitty-porcelana-grande",
       "nome": "Cinzeiro hello kitty porcelana grande",
       "cat": "for-cinzeiro",
-      "preco": 35.5,
+      "preco": 35.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-hello-kitty-porcelana-grande.jpg"
@@ -4235,7 +4235,7 @@ const ATACADO = {
       "id": "for-cinzeiro-personalizavel-rosa-hello-kitty",
       "nome": "Cinzeiro personalizável rosa hello kitty",
       "cat": "for-cinzeiro",
-      "preco": 23.5,
+      "preco": 23.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cinzeiro-personalizavel-rosa-hello-kitty.jpg"
@@ -4244,7 +4244,7 @@ const ATACADO = {
       "id": "for-cordao",
       "nome": "Cordão",
       "cat": "for-acessorios",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cordao.jpg"
@@ -4307,7 +4307,7 @@ const ATACADO = {
       "id": "for-cuia-de-silicone-50mm-1-unidade",
       "nome": "Cuia de silicone 50mm 1 unidade",
       "cat": "for-cuia-de-silicone",
-      "preco": 5.5,
+      "preco": 5.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cuia-de-silicone-50mm-1-unidade.jpg"
@@ -4333,7 +4333,7 @@ const ATACADO = {
       "id": "for-cuia-silicone-rdz-67-mm-grande-1-unidade",
       "nome": "Cuia silicone RDZ 67 mm grande 1 unidade",
       "cat": "for-cuia-de-silicone",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cuia-silicone-rdz-67-mm-grande-1-unidade.jpg"
@@ -4351,7 +4351,7 @@ const ATACADO = {
       "id": "for-cx-charuto-jamm-churchill-premium---10-unidade",
       "nome": "Cx Charuto Jamm Churchill Premium - 10 Unidade",
       "cat": "for-charuto",
-      "preco": 659.5,
+      "preco": 659.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cx-charuto-jamm-churchill-premium---10-unidade.jpg"
@@ -4369,7 +4369,7 @@ const ATACADO = {
       "id": "for-cx-charuto-jamm-robusto-premium---10-unidades",
       "nome": "Cx Charuto Jamm Robusto Premium - 10 Unidades",
       "cat": "for-charuto",
-      "preco": 460,
+      "preco": 459.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-cx-charuto-jamm-robusto-premium---10-unidades.jpg"
@@ -4378,7 +4378,7 @@ const ATACADO = {
       "id": "for-dichavador-40mm-metal-4-partes",
       "nome": "Dichavador 40mm metal 4 partes",
       "cat": "for-dichavador",
-      "preco": 41.5,
+      "preco": 41.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-40mm-metal-4-partes.jpg"
@@ -4387,7 +4387,7 @@ const ATACADO = {
       "id": "for-dichavador-cremaria-1-unidade",
       "nome": "Dichavador Cremaria 1 unidade",
       "cat": "for-dichavador",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-cremaria-1-unidade.jpg"
@@ -4405,7 +4405,7 @@ const ATACADO = {
       "id": "for-dichavador-esfera-do-dragao-metal",
       "nome": "Dichavador esfera do dragão metal",
       "cat": "for-dichavador",
-      "preco": 41.5,
+      "preco": 41.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-esfera-do-dragao-metal.jpg"
@@ -4432,7 +4432,7 @@ const ATACADO = {
       "id": "for-dichavador-pokebola",
       "nome": "Dichavador Pokebola",
       "cat": "for-dichavador",
-      "preco": 41.5,
+      "preco": 41.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-pokebola.jpg"
@@ -4441,7 +4441,7 @@ const ATACADO = {
       "id": "for-dichavador-rosa-1-unid",
       "nome": "Dichavador rosa 1 unid",
       "cat": "for-dichavador",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-rosa-1-unid.jpg"
@@ -4459,7 +4459,7 @@ const ATACADO = {
       "id": "for-dichavador-triturador-sadhu-display-c-6-unidades",
       "nome": "Dichavador Triturador sadhu display c/ 6 unidades",
       "cat": "for-dichavador",
-      "preco": 61.5,
+      "preco": 61.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-dichavador-triturador-sadhu-display-c-6-unidades.jpg"
@@ -4486,7 +4486,7 @@ const ATACADO = {
       "id": "for-display-25-isqueiro-eletrico-firestar-wind-proof",
       "nome": "Display 25 Isqueiro Elétrico Firestar Wind-Proof",
       "cat": "for-isqueiro-macarico",
-      "preco": 156,
+      "preco": 155.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-25-isqueiro-eletrico-firestar-wind-proof.jpg"
@@ -4513,7 +4513,7 @@ const ATACADO = {
       "id": "for-display-aleda-original-com-20-livretos",
       "nome": "Display aLeda original com 20 livretos",
       "cat": "for-caixa-de-seda",
-      "preco": 61.5,
+      "preco": 61.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-aleda-original-com-20-livretos.jpg"
@@ -4522,7 +4522,7 @@ const ATACADO = {
       "id": "for-display-aledinha-ouro-com-20-livretos-1-1-4",
       "nome": "Display aLedinha ouro com 20 livretos 1 1/4",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-aledinha-ouro-com-20-livretos-1-1-4.jpg"
@@ -4531,7 +4531,7 @@ const ATACADO = {
       "id": "for-display-badaui-mega-larga-display-c-20-livretos",
       "nome": "Display Badauí mega larga display c/ 20 livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 100,
+      "preco": 99.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-badaui-mega-larga-display-c-20-livretos.jpg"
@@ -4540,7 +4540,7 @@ const ATACADO = {
       "id": "for-display-blunt-blue-raspberry-guava-blast-25-unidades",
       "nome": "Display blunt blue raspberry guava blast 25 unidades",
       "cat": "for-blunt",
-      "preco": 224.5,
+      "preco": 224.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-blunt-blue-raspberry-guava-blast-25-unidades.jpg"
@@ -4549,7 +4549,7 @@ const ATACADO = {
       "id": "for-display-blunt-natural-flavor-25-unidades",
       "nome": "Display blunt natural flavor 25 unidades",
       "cat": "for-blunt",
-      "preco": 224.5,
+      "preco": 224.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-blunt-natural-flavor-25-unidades.jpg"
@@ -4558,7 +4558,7 @@ const ATACADO = {
       "id": "for-display-blunt-strawberry-blackberry-25-unidades",
       "nome": "Display blunt strawberry blackberry 25 unidades",
       "cat": "for-blunt",
-      "preco": 224.5,
+      "preco": 224.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-blunt-strawberry-blackberry-25-unidades.jpg"
@@ -4567,7 +4567,7 @@ const ATACADO = {
       "id": "for-display-blunt-sunburst-orange-25-unidades",
       "nome": "Display blunt sunburst orange 25 unidades",
       "cat": "for-blunt",
-      "preco": 224.5,
+      "preco": 224.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-blunt-sunburst-orange-25-unidades.jpg"
@@ -4585,7 +4585,7 @@ const ATACADO = {
       "id": "for-display-blunt-tropical-fruit-punch-25-unidades",
       "nome": "Display blunt tropical fruit punch 25 unidades",
       "cat": "for-blunt",
-      "preco": 224.5,
+      "preco": 224.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-blunt-tropical-fruit-punch-25-unidades.jpg"
@@ -4603,7 +4603,7 @@ const ATACADO = {
       "id": "for-display-brasil-edition-king-size-c-25-und---lion-rolling-circus",
       "nome": "DISPLAY BRASIL EDITION KING SIZE C/ 25 UND - LION ROLLING CIRCUS",
       "cat": "for-caixa-de-seda",
-      "preco": 55,
+      "preco": 54.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-brasil-edition-king-size-c-25-und---lion-rolling-circus.jpg"
@@ -4612,7 +4612,7 @@ const ATACADO = {
       "id": "for-display-c-25-isqueiro-cricket-mini",
       "nome": "Display C/ 25 ISQUEIRO CRICKET MINI",
       "cat": "for-isqueiro-macarico",
-      "preco": 91.5,
+      "preco": 91.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-25-isqueiro-cricket-mini.jpg"
@@ -4621,7 +4621,7 @@ const ATACADO = {
       "id": "for-display-c-12-seda-sadhu-evening-roll-large-brown-rolo-5-metros",
       "nome": "Display C/12 Seda Sadhu Evening Roll Large Brown Rolo 5 Metros",
       "cat": "for-caixa-de-seda",
-      "preco": 57.5,
+      "preco": 57.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-12-seda-sadhu-evening-roll-large-brown-rolo-5-metros.jpg"
@@ -4648,7 +4648,7 @@ const ATACADO = {
       "id": "for-display-c-25-seda-o2-brown-long-size-large",
       "nome": "Display C/25 Seda O2 Brown Long Size Large",
       "cat": "for-caixa-de-seda",
-      "preco": 44,
+      "preco": 43.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-25-seda-o2-brown-long-size-large.jpg"
@@ -4657,7 +4657,7 @@ const ATACADO = {
       "id": "for-display-c-25-seda-o2-white-long-size-large",
       "nome": "Display C/25 Seda O2 White Long Size Large",
       "cat": "for-caixa-de-seda",
-      "preco": 44,
+      "preco": 43.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-25-seda-o2-white-long-size-large.jpg"
@@ -4675,7 +4675,7 @@ const ATACADO = {
       "id": "for-display-c-25-seda-pay-pay-gogreen-long-size-large",
       "nome": "DISPLAY C/25 SEDA PAY-PAY GOGREEN LONG SIZE LARGE",
       "cat": "for-caixa-de-seda",
-      "preco": 138,
+      "preco": 137.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-25-seda-pay-pay-gogreen-long-size-large.jpg"
@@ -4684,7 +4684,7 @@ const ATACADO = {
       "id": "for-display-c-50-seda-pay-pay-origin-brazil-edition-king-size-mini-slim",
       "nome": "Display C/50 Seda Pay Pay Origin Brazil Edition King Size Mini Slim",
       "cat": "for-caixa-de-seda",
-      "preco": 219.5,
+      "preco": 219.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-50-seda-pay-pay-origin-brazil-edition-king-size-mini-slim.jpg"
@@ -4693,7 +4693,7 @@ const ATACADO = {
       "id": "for-display-c-50-seda-pay-pay-origin-king-size-mini-slim",
       "nome": "Display C/50 Seda Pay Pay Origin King Size Mini Slim",
       "cat": "for-caixa-de-seda",
-      "preco": 216,
+      "preco": 215.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-50-seda-pay-pay-origin-king-size-mini-slim.jpg"
@@ -4702,7 +4702,7 @@ const ATACADO = {
       "id": "for-display-c-50-seda-sadhu-king-size-brown-evening-large",
       "nome": "Display C/50 Seda Sadhu King Size Brown Evening Large",
       "cat": "for-caixa-de-seda",
-      "preco": 82.5,
+      "preco": 82.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-50-seda-sadhu-king-size-brown-evening-large.jpg"
@@ -4711,7 +4711,7 @@ const ATACADO = {
       "id": "for-display-c-6-cinzeiro-automotivo-sadhu",
       "nome": "Display C/6 Cinzeiro Automotivo Sadhu",
       "cat": "for-cinzeiro",
-      "preco": 86.5,
+      "preco": 86.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c-6-cinzeiro-automotivo-sadhu.jpg"
@@ -4720,7 +4720,7 @@ const ATACADO = {
       "id": "for-display-c6-cinzeiro-silicone-sadhu-pequeno",
       "nome": "Display C/6 Cinzeiro Silicone Sadhu Pequeno",
       "cat": "for-cinzeiro",
-      "preco": 81.5,
+      "preco": 81.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-c6-cinzeiro-silicone-sadhu-pequeno.jpg"
@@ -4738,7 +4738,7 @@ const ATACADO = {
       "id": "for-display-celulose-aleda-king-size-com-20-unidades",
       "nome": "Display celulose aleda king size com 20 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 74,
+      "preco": 73.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-celulose-aleda-king-size-com-20-unidades.jpg"
@@ -4756,7 +4756,7 @@ const ATACADO = {
       "id": "for-display-com-24-clipper",
       "nome": "Display com 24 clipper",
       "cat": "for-isqueiro-macarico",
-      "preco": 138,
+      "preco": 137.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-com-24-clipper.jpg"
@@ -4774,7 +4774,7 @@ const ATACADO = {
       "id": "for-display-da-seda-ocb-bamboo-1-1-4-mini-size-25-unid",
       "nome": "Display da Seda OCB Bamboo 1 1/4 Mini Size 25 unid",
       "cat": "for-caixa-de-seda",
-      "preco": 91.5,
+      "preco": 91.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-da-seda-ocb-bamboo-1-1-4-mini-size-25-unid.jpg"
@@ -4792,7 +4792,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-aleda-extra-larga-com-20-livretos",
       "nome": "Display de piteira aLeda extra larga com 20 livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-aleda-extra-larga-com-20-livretos.jpg"
@@ -4810,7 +4810,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-bros-66-folhas-24-unidades",
       "nome": "Display de piteira bros 66 folhas 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 103.5,
+      "preco": 103.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-bros-66-folhas-24-unidades.jpg"
@@ -4819,7 +4819,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-guru-spirit-large-c-20",
       "nome": "Display De Piteira Guru Spirit Large C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 55,
+      "preco": 54.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-large-c-20.jpg"
@@ -4828,7 +4828,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-guru-spirit-mega-large-brown-c-20",
       "nome": "Display De Piteira Guru Spirit Mega Large Brown C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 74,
+      "preco": 73.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-mega-large-brown-c-20.jpg"
@@ -4837,7 +4837,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-guru-spirit-mega-large-verge-c-20",
       "nome": "Display de Piteira Guru Spirit Mega Large Vergê C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 86.5,
+      "preco": 86.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-mega-large-verge-c-20.jpg"
@@ -4846,7 +4846,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-guru-spirit-x-large-brown-c-20",
       "nome": "Display De Piteira Guru Spirit X-Large Brown C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 61.5,
+      "preco": 61.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-x-large-brown-c-20.jpg"
@@ -4855,7 +4855,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-guru-spirit-x-large-verge-c-20",
       "nome": "Display De Piteira Guru Spirit X-Large Vergê C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 76.5,
+      "preco": 76.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-guru-spirit-x-large-verge-c-20.jpg"
@@ -4864,7 +4864,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-mega-large-guru-spirit-c-20",
       "nome": "Display De Piteira Mega Large Guru Spirit C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 76.5,
+      "preco": 76.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-mega-large-guru-spirit-c-20.jpg"
@@ -4891,7 +4891,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-sadhu-night-xlarge-24-unidades",
       "nome": "Display de Piteira Sadhu Night X-Large 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-sadhu-night-xlarge-24-unidades.jpg"
@@ -4900,7 +4900,7 @@ const ATACADO = {
       "id": "for-display-de-piteira-sadhu-triple-night-mega-large-c-12",
       "nome": "Display de Piteira Sadhu Triple Night Mega Large C/12",
       "cat": "for-piteiras-de-papel",
-      "preco": 113,
+      "preco": 112.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-piteira-sadhu-triple-night-mega-large-c-12.jpg"
@@ -4927,7 +4927,7 @@ const ATACADO = {
       "id": "for-display-de-seda-aleda-king-size-ouro-20-unidades",
       "nome": "Display de seda aLeda king size ouro 20 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-aleda-king-size-ouro-20-unidades.jpg"
@@ -4936,7 +4936,7 @@ const ATACADO = {
       "id": "for-display-de-seda-futurola-tyson-king-size-tips-c-24",
       "nome": "Display de Seda Futurola Tyson King Size + Tips C/24",
       "cat": "for-caixa-de-seda",
-      "preco": 483,
+      "preco": 482.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-futurola-tyson-king-size-tips-c-24.jpg"
@@ -4954,7 +4954,7 @@ const ATACADO = {
       "id": "for-display-de-seda-guru-spirit-brown-longa-slim-c-20",
       "nome": "Display De Seda Guru Spirit Brown Longa Slim C/20",
       "cat": "for-caixa-de-seda",
-      "preco": 65,
+      "preco": 64.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-guru-spirit-brown-longa-slim-c-20.jpg"
@@ -4981,7 +4981,7 @@ const ATACADO = {
       "id": "for-display-de-seda-guru-spirit-king-size-slim-c-40",
       "nome": "Display De Seda Guru Spirit King Size Slim C/40",
       "cat": "for-caixa-de-seda",
-      "preco": 66.5,
+      "preco": 66.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-guru-spirit-king-size-slim-c-40.jpg"
@@ -4990,7 +4990,7 @@ const ATACADO = {
       "id": "for-display-de-seda-guru-spirit-longa-slim-c-20",
       "nome": "Display De Seda Guru Spirit Longa Slim C/20",
       "cat": "for-caixa-de-seda",
-      "preco": 59,
+      "preco": 58.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-guru-spirit-longa-slim-c-20.jpg"
@@ -5008,7 +5008,7 @@ const ATACADO = {
       "id": "for-display-de-seda-king-xl-longa-brown-com-25-unids-marrom",
       "nome": "Display de seda king xl longa Brown com 25 unids marrom",
       "cat": "for-caixa-de-seda",
-      "preco": 44,
+      "preco": 43.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-king-xl-longa-brown-com-25-unids-marrom.jpg"
@@ -5017,7 +5017,7 @@ const ATACADO = {
       "id": "for-display-de-seda-king-xl-longa-com-25-unids-branca",
       "nome": "Display de seda king xl longa com 25 unids branca",
       "cat": "for-caixa-de-seda",
-      "preco": 42.5,
+      "preco": 42.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-king-xl-longa-com-25-unids-branca.jpg"
@@ -5035,7 +5035,7 @@ const ATACADO = {
       "id": "for-display-de-seda-ocb-mini-premium-branca-25-unidades",
       "nome": "Display de seda ocb mini premium branca 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-ocb-mini-premium-branca-25-unidades.jpg"
@@ -5044,7 +5044,7 @@ const ATACADO = {
       "id": "for-display-de-seda-ocb-organica-1-1-4-mini-size-25-unidades",
       "nome": "Display de Seda OCB orgânica 1 1/4 Mini Size 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-ocb-organica-1-1-4-mini-size-25-unidades.jpg"
@@ -5062,7 +5062,7 @@ const ATACADO = {
       "id": "for-display-de-seda-ocb-prata-x-pert-1-1-4-mini-size-25-unidades",
       "nome": "Display de Seda OCB Prata X-Pert 1 1/4 Mini Size 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-ocb-prata-x-pert-1-1-4-mini-size-25-unidades.jpg"
@@ -5071,7 +5071,7 @@ const ATACADO = {
       "id": "for-display-de-seda-ocb-ultimate-1-1-4-mini-size-25-unidades",
       "nome": "Display de Seda OCB ultimate 1 1/4 Mini Size 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-ocb-ultimate-1-1-4-mini-size-25-unidades.jpg"
@@ -5143,7 +5143,7 @@ const ATACADO = {
       "id": "for-display-de-seda-sadhu-black-white-longa-slim-c-21",
       "nome": "Display de Seda Sadhu Black White Longa Slim C/21",
       "cat": "for-caixa-de-seda",
-      "preco": 95,
+      "preco": 94.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-sadhu-black-white-longa-slim-c-21.jpg"
@@ -5161,7 +5161,7 @@ const ATACADO = {
       "id": "for-display-de-seda-tatu-do-bem-small-site-brown-20-unid",
       "nome": "Display de seda Tatu do bem Small site brown 20 Unid.",
       "cat": "for-caixa-de-seda",
-      "preco": 60,
+      "preco": 59.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-tatu-do-bem-small-site-brown-20-unid.jpg"
@@ -5206,7 +5206,7 @@ const ATACADO = {
       "id": "for-display-dichavador-sadhu-g-com-12-unid",
       "nome": "Display dichavador sadhu G com 12 unid",
       "cat": "for-dichavador",
-      "preco": 139.5,
+      "preco": 139.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-dichavador-sadhu-g-com-12-unid.jpg"
@@ -5224,7 +5224,7 @@ const ATACADO = {
       "id": "for-display-dichavador-to-na-be-de-acrilico-c-8-unidades",
       "nome": "Display dichavador To na Bê de acrílico C/8 unidades",
       "cat": "for-dichavador",
-      "preco": 81.5,
+      "preco": 81.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-dichavador-to-na-be-de-acrilico-c-8-unidades.jpg"
@@ -5242,7 +5242,7 @@ const ATACADO = {
       "id": "for-display-extra-large-abduzido-display",
       "nome": "Display extra large abduzido display",
       "cat": "for-piteiras-de-papel",
-      "preco": 110.5,
+      "preco": 110.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-extra-large-abduzido-display.jpg"
@@ -5251,7 +5251,7 @@ const ATACADO = {
       "id": "for-display-fechada-c-12-cinzeiro-turn-off-squadafum-black",
       "nome": "Display Fechada C/12 Cinzeiro Turn Off SquadaFum (black)",
       "cat": "for-cinzeiro",
-      "preco": 156,
+      "preco": 155.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-fechada-c-12-cinzeiro-turn-off-squadafum-black.jpg"
@@ -5260,7 +5260,7 @@ const ATACADO = {
       "id": "for-display-fechada-c-12-cinzeiro-turn-off-squadafum-colors",
       "nome": "Display Fechada C/12 Cinzeiro Turn Off SquadaFum (colors)",
       "cat": "for-cinzeiro",
-      "preco": 156,
+      "preco": 155.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-fechada-c-12-cinzeiro-turn-off-squadafum-colors.jpg"
@@ -5287,7 +5287,7 @@ const ATACADO = {
       "id": "for-display-filtro-de-carvao-ativado-chillin-6-mm-c-10-pacotes",
       "nome": "Display Filtro De Carvão Ativado Chillin 6 mm C/10 Pacotes",
       "cat": "for-filtro",
-      "preco": 74,
+      "preco": 73.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-de-carvao-ativado-chillin-6-mm-c-10-pacotes.jpg"
@@ -5296,7 +5296,7 @@ const ATACADO = {
       "id": "for-display-filtro-extra-longo-sadhu-6x32mm",
       "nome": "Display Filtro extra longo Sadhu 6x32mm",
       "cat": "for-filtro",
-      "preco": 79,
+      "preco": 78.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-extra-longo-sadhu-6x32mm.jpg"
@@ -5323,7 +5323,7 @@ const ATACADO = {
       "id": "for-display-filtro-guru-spirit-longo-slim-5-3-x-22mm-c-10-1",
       "nome": "Display Filtro Guru Spirit Longo Slim 5,3 x 22mm C/10",
       "cat": "for-filtro",
-      "preco": 62.5,
+      "preco": 62.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-guru-spirit-longo-slim-5-3-x-22mm-c-10-1.jpg"
@@ -5332,7 +5332,7 @@ const ATACADO = {
       "id": "for-display-filtro-guru-spirit-tradicional-6-x-15mm-c-10-1",
       "nome": "Display Filtro Guru Spirit Tradicional 6 x 15mm C/10",
       "cat": "for-filtro",
-      "preco": 61.5,
+      "preco": 61.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-guru-spirit-tradicional-6-x-15mm-c-10-1.jpg"
@@ -5341,7 +5341,7 @@ const ATACADO = {
       "id": "for-display-filtro-para-cigarro-hi-tobacco-extra-slim-size-10-unid-1",
       "nome": "Display Filtro Para Cigarro Hi Tobacco Extra Slim Size 10 unid",
       "cat": "for-filtro",
-      "preco": 54,
+      "preco": 53.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-para-cigarro-hi-tobacco-extra-slim-size-10-unid-1.jpg"
@@ -5350,7 +5350,7 @@ const ATACADO = {
       "id": "for-display-filtro-para-cigarro-sesh-slim-6x22mm-c-10-unid-1",
       "nome": "Display Filtro Para Cigarro Sesh Slim 6x22mm C/ 10 unid",
       "cat": "for-filtro",
-      "preco": 75,
+      "preco": 74.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-para-cigarro-sesh-slim-6x22mm-c-10-unid-1.jpg"
@@ -5368,7 +5368,7 @@ const ATACADO = {
       "id": "for-display-filtro-super-longo-sadhu-35x6mm",
       "nome": "Display Filtro super longo Sadhu 35x6mm",
       "cat": "for-filtro",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-super-longo-sadhu-35x6mm.jpg"
@@ -5377,7 +5377,7 @@ const ATACADO = {
       "id": "for-display-filtro-super-longo-slim-sadhu-35x5-3mm",
       "nome": "Display Filtro super longo slim Sadhu 35x5,3mm",
       "cat": "for-filtro",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-filtro-super-longo-slim-sadhu-35x5-3mm.jpg"
@@ -5395,7 +5395,7 @@ const ATACADO = {
       "id": "for-display-gti-king-size-25-livretos-papel-marrom",
       "nome": "Display Gti king size 25 livretos papel marrom",
       "cat": "for-caixa-de-seda",
-      "preco": 31.5,
+      "preco": 31.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-gti-king-size-25-livretos-papel-marrom.jpg"
@@ -5404,7 +5404,7 @@ const ATACADO = {
       "id": "for-display-isqueiro-bic-50-und-tradicional",
       "nome": "Display isqueiro Bic 50 und tradicional",
       "cat": "for-isqueiro-macarico",
-      "preco": 275,
+      "preco": 274.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-isqueiro-bic-50-und-tradicional.jpg"
@@ -5422,7 +5422,7 @@ const ATACADO = {
       "id": "for-display-isqueiro-macarico-sadhu-mundial-champions-c-34",
       "nome": "Display Isqueiro Maçarico Sadhu Mundial Champions C/34",
       "cat": "for-isqueiro-macarico",
-      "preco": 616.5,
+      "preco": 616.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-isqueiro-macarico-sadhu-mundial-champions-c-34.jpg"
@@ -5431,7 +5431,7 @@ const ATACADO = {
       "id": "for-display-keep-kolling-mini-size-classic-25-und",
       "nome": "Display Keep kolling Mini size Classic 25 und",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-keep-kolling-mini-size-classic-25-und.jpg"
@@ -5449,7 +5449,7 @@ const ATACADO = {
       "id": "for-display-king-blunt-nova-king---chocolate-25-unid",
       "nome": "Display King Blunt Nova King - Chocolate 25 unid",
       "cat": "for-blunt",
-      "preco": 158.5,
+      "preco": 158.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-king-blunt-nova-king---chocolate-25-unid.jpg"
@@ -5458,7 +5458,7 @@ const ATACADO = {
       "id": "for-display-king-blunt-nova-king---maca-verde-25-unid",
       "nome": "Display King Blunt Nova King - Maçã verde 25 unid",
       "cat": "for-blunt",
-      "preco": 158.5,
+      "preco": 158.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-king-blunt-nova-king---maca-verde-25-unid.jpg"
@@ -5476,7 +5476,7 @@ const ATACADO = {
       "id": "for-display-king-blunt-nova-king---mix-25-unid",
       "nome": "Display King Blunt Nova King - Mix 25 unid",
       "cat": "for-blunt",
-      "preco": 162,
+      "preco": 161.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-king-blunt-nova-king---mix-25-unid.jpg"
@@ -5485,7 +5485,7 @@ const ATACADO = {
       "id": "for-display-king-blunt-nova-king---morango-24-unid",
       "nome": "Display King Blunt Nova King - Morango 24 unid",
       "cat": "for-blunt",
-      "preco": 158.5,
+      "preco": 158.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-king-blunt-nova-king---morango-24-unid.jpg"
@@ -5494,7 +5494,7 @@ const ATACADO = {
       "id": "for-display-king-blunt-nova-king---uva-25-unid",
       "nome": "Display King Blunt Nova King - Uva 25 unid",
       "cat": "for-blunt",
-      "preco": 158.5,
+      "preco": 158.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-king-blunt-nova-king---uva-25-unid.jpg"
@@ -5503,7 +5503,7 @@ const ATACADO = {
       "id": "for-display-kit-sadhu-seda-king-size-brown-large-tips-12-unids",
       "nome": "Display Kit Sadhu Seda King Size Brown Large + Tips 12 unids",
       "cat": "for-caixa-de-seda",
-      "preco": 61.5,
+      "preco": 61.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-kit-sadhu-seda-king-size-brown-large-tips-12-unids.jpg"
@@ -5512,7 +5512,7 @@ const ATACADO = {
       "id": "for-display-kit-sadhu-seda-king-size-morning-slim-tips-12-unidades",
       "nome": "Display Kit Sadhu Seda King Size Morning Slim + Tips 12 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 56.5,
+      "preco": 56.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-kit-sadhu-seda-king-size-morning-slim-tips-12-unidades.jpg"
@@ -5539,7 +5539,7 @@ const ATACADO = {
       "id": "for-display-lion-rolling-circus-sabores-king-size-15-unid",
       "nome": "Display Lion rolling Circus sabores king size 15 unid",
       "cat": "for-caixa-de-seda",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-lion-rolling-circus-sabores-king-size-15-unid.jpg"
@@ -5566,7 +5566,7 @@ const ATACADO = {
       "id": "for-display-midsize-hash-branca-slim-c-20-unidades",
       "nome": "Display midsize hash branca slim C/20 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 26,
+      "preco": 25.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-midsize-hash-branca-slim-c-20-unidades.jpg"
@@ -5575,7 +5575,7 @@ const ATACADO = {
       "id": "for-display-midsize-hash-brown-slim-c-20-unidades",
       "nome": "Display midsize hash brown slim C/20 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 26,
+      "preco": 25.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-midsize-hash-brown-slim-c-20-unidades.jpg"
@@ -5584,7 +5584,7 @@ const ATACADO = {
       "id": "for-display-papel-papelito-ultra-longa-dupla-com-30-livretos",
       "nome": "Display Papel Papelito Ultra longa Dupla com 30 Livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 138,
+      "preco": 137.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-papel-papelito-ultra-longa-dupla-com-30-livretos.jpg"
@@ -5611,7 +5611,7 @@ const ATACADO = {
       "id": "for-display-piteira-bem-bolado-girls-in-green-hiper-large-verge-c-24",
       "nome": "Display Piteira Bem Bolado Girls In Green Hiper Large Vergê C/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 143,
+      "preco": 142.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-girls-in-green-hiper-large-verge-c-24.jpg"
@@ -5629,7 +5629,7 @@ const ATACADO = {
       "id": "for-display-piteira-bem-bolado-girls-in-green-super-large-verge-c-24",
       "nome": "Display Piteira Bem Bolado Girls In Green Super Large Vergê C/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 127.5,
+      "preco": 127.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-girls-in-green-super-large-verge-c-24.jpg"
@@ -5638,7 +5638,7 @@ const ATACADO = {
       "id": "for-display-piteira-bem-bolado-large-24-livretos",
       "nome": "Display Piteira bem bolado large 24 livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 79,
+      "preco": 78.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-bem-bolado-large-24-livretos.jpg"
@@ -5674,7 +5674,7 @@ const ATACADO = {
       "id": "for-display-piteira-gelo-tradicional-display-com-30-unid",
       "nome": "Display piteira gelo tradicional display com 30 unid",
       "cat": "for-piteiras-de-papel",
-      "preco": 108,
+      "preco": 107.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-gelo-tradicional-display-com-30-unid.jpg"
@@ -5683,7 +5683,7 @@ const ATACADO = {
       "id": "for-display-piteira-king-king-xl-com-24-livretos",
       "nome": "Display Piteira king king XL com 24 livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-king-king-xl-com-24-livretos.jpg"
@@ -5692,7 +5692,7 @@ const ATACADO = {
       "id": "for-display-piteira-large-guru-spirit-papel-verge",
       "nome": "Display piteira large guru Spirit papel vergê",
       "cat": "for-piteiras-de-papel",
-      "preco": 61.5,
+      "preco": 61.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-large-guru-spirit-papel-verge.jpg"
@@ -5701,7 +5701,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-evening-mega-large-brown-com-adesivo-24-unidades",
       "nome": "Display Piteira Sadhu Evening Mega Large Brown (com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 92.5,
+      "preco": 92.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-evening-mega-large-brown-com-adesivo-24-unidades.jpg"
@@ -5710,7 +5710,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-evening-x-large-brown-24-unidads",
       "nome": "Display Piteira Sadhu Evening X - Large Brown 24 unidads",
       "cat": "for-piteiras-de-papel",
-      "preco": 66.5,
+      "preco": 66.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-evening-x-large-brown-24-unidads.jpg"
@@ -5719,7 +5719,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-extra-longa-collab-a-piteira-30-unidades",
       "nome": "Display Piteira Sadhu Extra Longa Collab A Piteira 30 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 140.5,
+      "preco": 140.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-extra-longa-collab-a-piteira-30-unidades.jpg"
@@ -5728,7 +5728,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-mega-large-pink-c20",
       "nome": "Display Piteira Sadhu Mega Large Pink C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 108,
+      "preco": 107.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-mega-large-pink-c20.jpg"
@@ -5737,7 +5737,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-morning-large-24-unidades",
       "nome": "Display Piteira Sadhu Morning Large 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 65,
+      "preco": 64.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-large-24-unidades.jpg"
@@ -5746,7 +5746,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-morning-mega-large-com-adesivo-24-unidades",
       "nome": "Display Piteira Sadhu Morning Mega Large ( com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-mega-large-com-adesivo-24-unidades.jpg"
@@ -5755,7 +5755,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-morning-x-large-24-unidades",
       "nome": "Display Piteira Sadhu Morning X - Large 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 79,
+      "preco": 78.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-morning-x-large-24-unidades.jpg"
@@ -5773,7 +5773,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-night-large-24-unid",
       "nome": "Display Piteira Sadhu Night Large 24 unid",
       "cat": "for-piteiras-de-papel",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-night-large-24-unid.jpg"
@@ -5782,7 +5782,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-night-mega-large-com-adesivo-24-unidades",
       "nome": "Display Piteira Sadhu Night Mega Large (com adesivo) 24 unidades",
       "cat": "for-piteiras-de-papel",
-      "preco": 98.5,
+      "preco": 98.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-night-mega-large-com-adesivo-24-unidades.jpg"
@@ -5791,7 +5791,7 @@ const ATACADO = {
       "id": "for-display-piteira-sadhu-tropical-vibes-ultra-large-c20",
       "nome": "Display Piteira Sadhu Tropical Vibes Ultra Large C/20",
       "cat": "for-piteiras-de-papel",
-      "preco": 112.5,
+      "preco": 112.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-sadhu-tropical-vibes-ultra-large-c20.jpg"
@@ -5818,7 +5818,7 @@ const ATACADO = {
       "id": "for-display-piteira-suave-extra-large-luchadores-c-24",
       "nome": "Display PITEIRA SUAVE EXTRA LARGE LUCHADORES c/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 56.5,
+      "preco": 56.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-suave-extra-large-luchadores-c-24.jpg"
@@ -5845,7 +5845,7 @@ const ATACADO = {
       "id": "for-display-piteira-the-og-xl-c-24",
       "nome": "Display Piteira The OG XL C/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 91.5,
+      "preco": 91.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-the-og-xl-c-24.jpg"
@@ -5854,7 +5854,7 @@ const ATACADO = {
       "id": "for-display-piteira-to-na-be-large-papel-verge-c-30",
       "nome": "Display Piteira To Na Bê Large Papel Vergê C/30",
       "cat": "for-piteiras-de-papel",
-      "preco": 120,
+      "preco": 119.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-large-papel-verge-c-30.jpg"
@@ -5863,7 +5863,7 @@ const ATACADO = {
       "id": "for-display-piteira-to-na-be-mega-longa-c-30",
       "nome": "Display Piteira To Na Bê Mega Longa C/30",
       "cat": "for-piteiras-de-papel",
-      "preco": 162,
+      "preco": 161.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-mega-longa-c-30.jpg"
@@ -5872,7 +5872,7 @@ const ATACADO = {
       "id": "for-display-piteira-to-na-be-x-large-trance-c-24",
       "nome": "Display Piteira To Na Bê X Large Trance C/24",
       "cat": "for-piteiras-de-papel",
-      "preco": 64.5,
+      "preco": 64.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-to-na-be-x-large-trance-c-24.jpg"
@@ -5881,7 +5881,7 @@ const ATACADO = {
       "id": "for-display-pote-hermetico-vidro-uv-sadhu-120ml-c-6",
       "nome": "Display Pote Hermético Vidro UV Sadhu 120ml C/6",
       "cat": "for-potes",
-      "preco": 223.5,
+      "preco": 223.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-pote-hermetico-vidro-uv-sadhu-120ml-c-6.jpg"
@@ -5890,7 +5890,7 @@ const ATACADO = {
       "id": "for-display-raw-classic-supernatural-gigante-30-cm",
       "nome": "Display Raw Classic Supernatural Gigante 30 cm",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-raw-classic-supernatural-gigante-30-cm.jpg"
@@ -5935,7 +5935,7 @@ const ATACADO = {
       "id": "for-display-seda-4-20-free-time-1-1-4-minisize-branca-slim-com-25-unid",
       "nome": "Display seda 4:20 Free time 1 1/4 minisize branca slim com 25 unid",
       "cat": "for-caixa-de-seda",
-      "preco": 30,
+      "preco": 29.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-4-20-free-time-1-1-4-minisize-branca-slim-com-25-unid.jpg"
@@ -5944,7 +5944,7 @@ const ATACADO = {
       "id": "for-display-seda-4-20-free-time-1-1-4-minisize-25-unid-papel-marrom",
       "nome": "Display seda 4:20 Free time 1 1/4 minisize 25 unid papel marrom",
       "cat": "for-caixa-de-seda",
-      "preco": 30,
+      "preco": 29.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-4-20-free-time-1-1-4-minisize-25-unid-papel-marrom.jpg"
@@ -5971,7 +5971,7 @@ const ATACADO = {
       "id": "for-display-seda-bem-bolado-pop-king-size-slim-c-50-unid",
       "nome": "Display Seda Bem Bolado Pop King Size Slim C/50 unid",
       "cat": "for-caixa-de-seda",
-      "preco": 145.5,
+      "preco": 145.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-bem-bolado-pop-king-size-slim-c-50-unid.jpg"
@@ -6007,7 +6007,7 @@ const ATACADO = {
       "id": "for-display-seda-display-tatu-do-bem-canhamo-25-unidades",
       "nome": "Display Seda display tatu do bem Cânhamo 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 65,
+      "preco": 64.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-display-tatu-do-bem-canhamo-25-unidades.jpg"
@@ -6025,7 +6025,7 @@ const ATACADO = {
       "id": "for-display-seda-gti-mini-14-50und",
       "nome": "Display seda GTI Mini 1/4 50und",
       "cat": "for-caixa-de-seda",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-gti-mini-14-50und.jpg"
@@ -6034,7 +6034,7 @@ const ATACADO = {
       "id": "for-display-seda-guru-spirit-king-size-slim-brown-c-40",
       "nome": "Display Seda Guru Spirit King Size Slim Brown C/40",
       "cat": "for-caixa-de-seda",
-      "preco": 67,
+      "preco": 66.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-guru-spirit-king-size-slim-brown-c-40.jpg"
@@ -6088,7 +6088,7 @@ const ATACADO = {
       "id": "for-display-seda-o2-kingsize-slim-50-livretos",
       "nome": "Display seda O2 kingsize slim 50 livretos",
       "cat": "for-caixa-de-seda",
-      "preco": 59,
+      "preco": 58.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-o2-kingsize-slim-50-livretos.jpg"
@@ -6115,7 +6115,7 @@ const ATACADO = {
       "id": "for-display-seda-pay-pay-slim-king-size-com-50-livretos-gogreen",
       "nome": "Display seda pay pay slim king size com 50 livretos Gogreen",
       "cat": "for-caixa-de-seda",
-      "preco": 236,
+      "preco": 235.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-pay-pay-slim-king-size-com-50-livretos-gogreen.jpg"
@@ -6133,7 +6133,7 @@ const ATACADO = {
       "id": "for-display-seda-raw-classic-king-size-com-50-unidades",
       "nome": "Display seda raw classic king size com 50 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 321,
+      "preco": 320.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-raw-classic-king-size-com-50-unidades.jpg"
@@ -6151,7 +6151,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-collab-blue-ice-longa-21-unidades",
       "nome": "Display Seda Sadhu Collab Blue ice Longa 21 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-collab-blue-ice-longa-21-unidades.jpg"
@@ -6160,7 +6160,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-kit-night-com-12-unidades",
       "nome": "Display Seda sadhu kit night com 12 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 49,
+      "preco": 48.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-kit-night-com-12-unidades.jpg"
@@ -6169,7 +6169,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-longa-slim-mundial-champions-c-21",
       "nome": "Display Seda Sadhu Longa Slim Mundial Champions C/21",
       "cat": "for-caixa-de-seda",
-      "preco": 82.5,
+      "preco": 82.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-longa-slim-mundial-champions-c-21.jpg"
@@ -6178,7 +6178,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-morning-roll-slim-rolo-5-metros",
       "nome": "Display Seda Sadhu Morning Roll Slim Rolo 5 Metros",
       "cat": "for-caixa-de-seda",
-      "preco": 54,
+      "preco": 53.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-morning-roll-slim-rolo-5-metros.jpg"
@@ -6187,7 +6187,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-morning-slim-longa-21-unidades",
       "nome": "Display Seda Sadhu Morning Slim Longa 21 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-morning-slim-longa-21-unidades.jpg"
@@ -6196,7 +6196,7 @@ const ATACADO = {
       "id": "for-display-seda-sadhu-night-roll-large-rolo-5-metros-12-unidades",
       "nome": "Display Seda Sadhu Night Roll Large Rolo 5 Metros 12 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 52.5,
+      "preco": 52.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sadhu-night-roll-large-rolo-5-metros-12-unidades.jpg"
@@ -6223,7 +6223,7 @@ const ATACADO = {
       "id": "for-display-seda-sasso-king-size-arroz",
       "nome": "Display seda sasso king size arroz",
       "cat": "for-caixa-de-seda",
-      "preco": 59,
+      "preco": 58.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-sasso-king-size-arroz.jpg"
@@ -6241,7 +6241,7 @@ const ATACADO = {
       "id": "for-display-seda-tatu-do-bem-king-size-slim-longa",
       "nome": "Display Seda Tatu do Bem King Size Slim Longa",
       "cat": "for-caixa-de-seda",
-      "preco": 79,
+      "preco": 78.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-tatu-do-bem-king-size-slim-longa.jpg"
@@ -6250,7 +6250,7 @@ const ATACADO = {
       "id": "for-display-seda-tatu-do-bem-small-size-slim",
       "nome": "Display Seda Tatu do Bem Small Size Slim",
       "cat": "for-caixa-de-seda",
-      "preco": 60,
+      "preco": 59.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-seda-tatu-do-bem-small-size-slim.jpg"
@@ -6295,7 +6295,7 @@ const ATACADO = {
       "id": "for-display-squadafum-king-size---display-25-unidades",
       "nome": "Display Squadafum King Size - Display 25 Unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 98.5,
+      "preco": 98.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-squadafum-king-size---display-25-unidades.jpg"
@@ -6322,7 +6322,7 @@ const ATACADO = {
       "id": "for-display-tabaco-dublin-sabor-ice-menta-6-unidades-10-1",
       "nome": "Display tabaco Dublin sabor ice menta 6 unidades",
       "cat": "for-tabacos",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-tabaco-dublin-sabor-ice-menta-6-unidades-10-1.jpg"
@@ -6331,7 +6331,7 @@ const ATACADO = {
       "id": "for-display-tabaco-sasso-hash-c5bags-25g",
       "nome": "Display Tabaco Sasso Hash C/5Bags 25g",
       "cat": "for-tabacos",
-      "preco": 87.5,
+      "preco": 87.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-tabaco-sasso-hash-c5bags-25g.jpg"
@@ -6349,7 +6349,7 @@ const ATACADO = {
       "id": "for-display-tip-types-chillin-6-mm-c-10-bags-1",
       "nome": "Display Tip Types Chillin 6 mm C/10 Bags",
       "cat": "for-piteiras-de-papel",
-      "preco": 40,
+      "preco": 39.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-tip-types-chillin-6-mm-c-10-bags-1.jpg"
@@ -6393,7 +6393,7 @@ const ATACADO = {
       "id": "for-fluido-vip-60ml-para-isqueiros-de-pedra-e-pavio-ou-outros-a-base-de-fluido",
       "nome": "Fluído Vip 60ml para isqueiros de pedra e pávio ou outros a base de fluído",
       "cat": "for-isqueiro-macarico",
-      "preco": 14.5,
+      "preco": 14.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-fluido-vip-60ml-para-isqueiros-de-pedra-e-pavio-ou-outros-a-base-de-fluido.jpg"
@@ -6402,7 +6402,7 @@ const ATACADO = {
       "id": "for-gas-butano-600ml-1-unidade",
       "nome": "Gás butano 600ml 1 unidade",
       "cat": "for-isqueiro-macarico",
-      "preco": 31.5,
+      "preco": 31.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-gas-butano-600ml-1-unidade.jpg"
@@ -6429,7 +6429,7 @@ const ATACADO = {
       "id": "for-incenso-casa-rittua",
       "nome": "Incenso casa rittua",
       "cat": "for-acessorios",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-incenso-casa-rittua.jpg"
@@ -6438,7 +6438,7 @@ const ATACADO = {
       "id": "for-isqueiro-2-em-1-plasma-e-macarico-1-unid",
       "nome": "Isqueiro 2 em 1 plasma e maçarico 1 unid",
       "cat": "for-isqueiro-macarico",
-      "preco": 99,
+      "preco": 98.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-2-em-1-plasma-e-macarico-1-unid.jpg"
@@ -6447,7 +6447,7 @@ const ATACADO = {
       "id": "for-isqueiro-chama-grande",
       "nome": "Isqueiro chama grande",
       "cat": "for-isqueiro-macarico",
-      "preco": 2.5,
+      "preco": 2.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-chama-grande.jpg"
@@ -6456,7 +6456,7 @@ const ATACADO = {
       "id": "for-isqueiro-clipper-variadoconsultar-disponibilidade",
       "nome": "Isqueiro Clipper variado(consultar disponibilidade)",
       "cat": "for-isqueiro-macarico",
-      "preco": 9,
+      "preco": 8.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-clipper-variadoconsultar-disponibilidade.jpg"
@@ -6465,7 +6465,7 @@ const ATACADO = {
       "id": "for-isqueiro-de-plasma-tatico",
       "nome": "Isqueiro de plasma tático",
       "cat": "for-isqueiro-macarico",
-      "preco": 56.5,
+      "preco": 56.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-de-plasma-tatico.jpg"
@@ -6474,7 +6474,7 @@ const ATACADO = {
       "id": "for-isqueiro-eletrico-usb-plasma-a-prova-d-agua",
       "nome": "Isqueiro elétrico USB plasma a prova d'água",
       "cat": "for-isqueiro-macarico",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-eletrico-usb-plasma-a-prova-d-agua.jpg"
@@ -6501,7 +6501,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-41-canivete-espelho-abridor-macarico",
       "nome": "Isqueiro maçarico 4/1 canivete, espelho, abridor, maçarico",
       "cat": "for-isqueiro-macarico",
-      "preco": 50,
+      "preco": 49.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-41-canivete-espelho-abridor-macarico.jpg"
@@ -6510,7 +6510,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-baralho",
       "nome": "Isqueiro Maçarico Baralho",
       "cat": "for-isqueiro-macarico",
-      "preco": 48.5,
+      "preco": 48.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-baralho.jpg"
@@ -6519,7 +6519,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-baralho-dourado",
       "nome": "Isqueiro Maçarico Baralho dourado",
       "cat": "for-isqueiro-macarico",
-      "preco": 54,
+      "preco": 53.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-baralho-dourado.jpg"
@@ -6528,7 +6528,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-baralho-preto",
       "nome": "Isqueiro maçarico baralho preto",
       "cat": "for-isqueiro-macarico",
-      "preco": 49,
+      "preco": 48.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-baralho-preto.jpg"
@@ -6573,7 +6573,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-grande-1-unid",
       "nome": "Isqueiro Maçarico grande 1 unid",
       "cat": "for-isqueiro-macarico",
-      "preco": 25,
+      "preco": 24.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-grande-1-unid.jpg"
@@ -6582,7 +6582,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-premium-ccristal",
       "nome": "Isqueiro maçarico Premium c/cristal",
       "cat": "for-isqueiro-macarico",
-      "preco": 45,
+      "preco": 44.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-premium-ccristal.jpg"
@@ -6591,7 +6591,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-recarregavel-2-em-1",
       "nome": "Isqueiro Maçarico Recarregável 2 em 1",
       "cat": "for-isqueiro-macarico",
-      "preco": 49,
+      "preco": 48.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-recarregavel-2-em-1.jpg"
@@ -6600,7 +6600,7 @@ const ATACADO = {
       "id": "for-isqueiro-macarico-soco-ingles",
       "nome": "Isqueiro maçarico soco inglês",
       "cat": "for-isqueiro-macarico",
-      "preco": 39,
+      "preco": 38.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-macarico-soco-ingles.jpg"
@@ -6609,7 +6609,7 @@ const ATACADO = {
       "id": "for-isqueiro-raw-blaze-refil-unidade",
       "nome": "Isqueiro Raw blaze refil unidade",
       "cat": "for-isqueiro-macarico",
-      "preco": 12,
+      "preco": 11.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-raw-blaze-refil-unidade.jpg"
@@ -6618,7 +6618,7 @@ const ATACADO = {
       "id": "for-isqueiro-raw-phoenix",
       "nome": "Isqueiro RAW Phoenix",
       "cat": "for-isqueiro-macarico",
-      "preco": 47.5,
+      "preco": 47.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-raw-phoenix.jpg"
@@ -6627,7 +6627,7 @@ const ATACADO = {
       "id": "for-isqueiro-resistencia-slim-colors-1-unidade",
       "nome": "Isqueiro resistência slim colors 1 unidade",
       "cat": "for-isqueiro-macarico",
-      "preco": 22.5,
+      "preco": 22.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-resistencia-slim-colors-1-unidade.jpg"
@@ -6636,7 +6636,7 @@ const ATACADO = {
       "id": "for-isqueiro-tipo-zippo-1-unid",
       "nome": "Isqueiro tipo zippo 1 unid",
       "cat": "for-isqueiro-macarico",
-      "preco": 14.5,
+      "preco": 14.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-tipo-zippo-1-unid.jpg"
@@ -6654,7 +6654,7 @@ const ATACADO = {
       "id": "for-jamm-medium-filler-60-maco-c25",
       "nome": "Jamm Medium Filler 60 - Maço C/25",
       "cat": "for-tabacos",
-      "preco": 1060.5,
+      "preco": 1060.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-jamm-medium-filler-60-maco-c25.jpg"
@@ -6726,7 +6726,7 @@ const ATACADO = {
       "id": "for-kit-case-estojo-rdz-com-bandeja-itens-rosa",
       "nome": "Kit Case estojo RDZ com bandeja + itens rosa",
       "cat": "for-kit-completo",
-      "preco": 91,
+      "preco": 90.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-case-estojo-rdz-com-bandeja-itens-rosa.jpg"
@@ -6735,7 +6735,7 @@ const ATACADO = {
       "id": "for-kit-case-estojo-rdz-com-bandeja-itens-roxo",
       "nome": "Kit Case estojo RDZ com bandeja + itens roxo",
       "cat": "for-kit-completo",
-      "preco": 91,
+      "preco": 90.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-case-estojo-rdz-com-bandeja-itens-roxo.jpg"
@@ -6762,7 +6762,7 @@ const ATACADO = {
       "id": "for-kit-completo-raw-classic-bege",
       "nome": "Kit completo RAW Classic bege",
       "cat": "for-kit-completo",
-      "preco": 230.5,
+      "preco": 230.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-bege.jpg"
@@ -6771,7 +6771,7 @@ const ATACADO = {
       "id": "for-kit-completo-raw-classic-preto",
       "nome": "Kit completo RAW Classic preto",
       "cat": "for-kit-completo",
-      "preco": 230.5,
+      "preco": 230.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-preto.jpg"
@@ -6780,7 +6780,7 @@ const ATACADO = {
       "id": "for-kit-completo-raw-classic-vermelha",
       "nome": "Kit completo RAW Classic Vermelha",
       "cat": "for-kit-completo",
-      "preco": 230.5,
+      "preco": 230.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-completo-raw-classic-vermelha.jpg"
@@ -6798,7 +6798,7 @@ const ATACADO = {
       "id": "for-kit-shoulderbag-rdz-portatil-completo-com-bandeja",
       "nome": "Kit Shoulderbag RDZ portátil completo com bandeja",
       "cat": "for-kit-completo",
-      "preco": 136.5,
+      "preco": 136.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-kit-shoulderbag-rdz-portatil-completo-com-bandeja.jpg"
@@ -6816,7 +6816,7 @@ const ATACADO = {
       "id": "for-latinha-raw-classic-1-unidade",
       "nome": "Latinha Raw classic 1 unidade",
       "cat": "for-acessorios",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-latinha-raw-classic-1-unidade.jpg"
@@ -6825,7 +6825,7 @@ const ATACADO = {
       "id": "for-limpador-de-vidro-para-piteiras---bongs---dab-de-alta-pureza",
       "nome": "Limpador de vidro para piteiras - bongs - dab de alta pureza",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-limpador-de-vidro-para-piteiras---bongs---dab-de-alta-pureza.jpg"
@@ -6843,7 +6843,7 @@ const ATACADO = {
       "id": "for-lupulo-12g-triturado-1-unidade",
       "nome": "Lúpulo 12g triturado 1 unidade",
       "cat": "for-tabacos",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-lupulo-12g-triturado-1-unidade.jpg"
@@ -6852,7 +6852,7 @@ const ATACADO = {
       "id": "for-lupulo-em-flor-6g-1-unidade",
       "nome": "Lúpulo em Flor 6g 1 unidade",
       "cat": "for-tabacos",
-      "preco": 22.5,
+      "preco": 22.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-lupulo-em-flor-6g-1-unidade.jpg"
@@ -6861,7 +6861,7 @@ const ATACADO = {
       "id": "for-lupulo-triturado-6g-1-unidade",
       "nome": "Lúpulo triturado 6g 1 unidade",
       "cat": "for-tabacos",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-lupulo-triturado-6g-1-unidade.jpg"
@@ -6879,7 +6879,7 @@ const ATACADO = {
       "id": "for-macarico-canivete-usb-recarregavel-anti-estresse",
       "nome": "maçarico canivete USB recarregável anti estresse",
       "cat": "for-isqueiro-macarico",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-macarico-canivete-usb-recarregavel-anti-estresse.jpg"
@@ -6888,7 +6888,7 @@ const ATACADO = {
       "id": "for-macarico-chama-1-unidade",
       "nome": "Maçarico chama 1 unidade",
       "cat": "for-isqueiro-macarico",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-macarico-chama-1-unidade.jpg"
@@ -6906,7 +6906,7 @@ const ATACADO = {
       "id": "for-macarico-sadhu-display-c-10-unid-multiplanet",
       "nome": "Maçarico sadhu display c/ 10 unid multiplanet",
       "cat": "for-isqueiro-macarico",
-      "preco": 206.5,
+      "preco": 206.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-macarico-sadhu-display-c-10-unid-multiplanet.jpg"
@@ -6915,7 +6915,7 @@ const ATACADO = {
       "id": "for-macarico-sadhu-display-c-10-unid-multiplanet-2",
       "nome": "Maçarico sadhu display c/ 10 unid multiplanet 2",
       "cat": "for-isqueiro-macarico",
-      "preco": 206.5,
+      "preco": 206.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-macarico-sadhu-display-c-10-unid-multiplanet-2.jpg"
@@ -6933,7 +6933,7 @@ const ATACADO = {
       "id": "for-marica-vidro",
       "nome": "Marica vidro",
       "cat": "for-piteira-de-vidro",
-      "preco": 5,
+      "preco": 4.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-marica-vidro.jpg"
@@ -6942,7 +6942,7 @@ const ATACADO = {
       "id": "for-micro-bong-de-vidro-8-cm",
       "nome": "Micro bong de vidro 8 cm",
       "cat": "for-bong-pipe",
-      "preco": 17,
+      "preco": 16.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-micro-bong-de-vidro-8-cm.jpg"
@@ -6996,7 +6996,7 @@ const ATACADO = {
       "id": "for-mini-espatula",
       "nome": "Mini espátula",
       "cat": "for-acessorios",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade"
     },
@@ -7013,7 +7013,7 @@ const ATACADO = {
       "id": "for-moco-porta-back-cone-black-com-trava-a-prova-d-agua",
       "nome": "Mocó porta Back cone black com trava a prova d’água",
       "cat": "for-esconderijos-moco",
-      "preco": 5.5,
+      "preco": 5.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-moco-porta-back-cone-black-com-trava-a-prova-d-agua.jpg"
@@ -7022,7 +7022,7 @@ const ATACADO = {
       "id": "for-moco-porta-beck-1-unidade-consultar-cor",
       "nome": "Mocó porta beck 1 unidade (consultar cor)",
       "cat": "for-esconderijos-moco",
-      "preco": 5,
+      "preco": 4.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-moco-porta-beck-1-unidade-consultar-cor.jpg"
@@ -7040,7 +7040,7 @@ const ATACADO = {
       "id": "for-nectar-collector-dab-coletor",
       "nome": "Nectar collector dab coletor",
       "cat": "for-bong-pipe",
-      "preco": 31.5,
+      "preco": 31.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-nectar-collector-dab-coletor.jpg"
@@ -7049,7 +7049,7 @@ const ATACADO = {
       "id": "for-nectar-collector-dab-coletor-vidro",
       "nome": "Nectar collector dab coletor vidro",
       "cat": "for-bong-pipe",
-      "preco": 25,
+      "preco": 24.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-nectar-collector-dab-coletor-vidro.jpg"
@@ -7067,7 +7067,7 @@ const ATACADO = {
       "id": "for-pacote-de-folhas-de-aluminio-para-narguile---kavalera-50-folhas",
       "nome": "Pacote de Folhas de Aluminio para Narguile - Kavalera 50 folhas",
       "cat": "for-narguiles",
-      "preco": 13.5,
+      "preco": 13.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pacote-de-folhas-de-aluminio-para-narguile---kavalera-50-folhas.jpg"
@@ -7076,7 +7076,7 @@ const ATACADO = {
       "id": "for-pedra-de-isqueiro-5-unidades",
       "nome": "Pedra de isqueiro 5 unidades",
       "cat": "for-isqueiro-macarico",
-      "preco": 8.5,
+      "preco": 8.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pedra-de-isqueiro-5-unidades.jpg"
@@ -7112,7 +7112,7 @@ const ATACADO = {
       "id": "for-pipe-concha-de-vidro-1-und",
       "nome": "Pipe concha de vidro 1 Und",
       "cat": "for-bong-pipe",
-      "preco": 35.5,
+      "preco": 35.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pipe-concha-de-vidro-1-und.jpg"
@@ -7130,7 +7130,7 @@ const ATACADO = {
       "id": "for-pipe-de-vidro-hello-kitty",
       "nome": "Pipe de vidro Hello Kitty",
       "cat": "for-bong-pipe",
-      "preco": 34,
+      "preco": 33.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pipe-de-vidro-hello-kitty.jpg"
@@ -7139,7 +7139,7 @@ const ATACADO = {
       "id": "for-pipe-de-vidro-rick-e-morty",
       "nome": "Pipe de vidro Rick e Morty",
       "cat": "for-bong-pipe",
-      "preco": 31.5,
+      "preco": 31.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pipe-de-vidro-rick-e-morty.jpg"
@@ -7157,7 +7157,7 @@ const ATACADO = {
       "id": "for-piteira-de-papel-squadafum-display-24-unid-large",
       "nome": "Piteira de Papel squadafum Display 24 Unid Large",
       "cat": "for-piteiras-de-papel",
-      "preco": 90,
+      "preco": 89.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-de-papel-squadafum-display-24-unid-large.jpg"
@@ -7220,7 +7220,7 @@ const ATACADO = {
       "id": "for-piteira-do-rick-5mm-1-unidade-null",
       "nome": "Piteira do Rick 5mm 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-do-rick-5mm-1-unidade-null.jpg"
@@ -7229,7 +7229,7 @@ const ATACADO = {
       "id": "for-piteira-implosion-1-unid",
       "nome": "Piteira implosion 1 unid",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-implosion-1-unid.jpg"
@@ -7238,7 +7238,7 @@ const ATACADO = {
       "id": "for-piteira-large-abduzido-display",
       "nome": "Piteira large abduzido display",
       "cat": "for-piteiras-de-papel",
-      "preco": 98.5,
+      "preco": 98.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-large-abduzido-display.jpg"
@@ -7255,7 +7255,7 @@ const ATACADO = {
       "id": "for-piteira-meninas-super-poderosas-1-unid",
       "nome": "Piteira meninas super poderosas 1 unid",
       "cat": "for-piteira-de-vidro",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-meninas-super-poderosas-1-unid.jpg"
@@ -7264,7 +7264,7 @@ const ATACADO = {
       "id": "for-piteira-morty-5-mm-1-unidade-null",
       "nome": "Piteira Morty 5 mm 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-morty-5-mm-1-unidade-null.jpg"
@@ -7273,7 +7273,7 @@ const ATACADO = {
       "id": "for-piteira-olho-grego-6mm-1-unidade",
       "nome": "Piteira olho grego 6mm 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-olho-grego-6mm-1-unidade.jpg"
@@ -7291,7 +7291,7 @@ const ATACADO = {
       "id": "for-piteira-pica-la-ele-1-unidade",
       "nome": "Piteira pica la ele 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 36.5,
+      "preco": 36.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-pica-la-ele-1-unidade.jpg"
@@ -7318,7 +7318,7 @@ const ATACADO = {
       "id": "for-piteira-vidro-gelo-6mm",
       "nome": "Piteira vidro gelo 6mm",
       "cat": "for-piteira-de-vidro",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-vidro-gelo-6mm.jpg"
@@ -7336,7 +7336,7 @@ const ATACADO = {
       "id": "for-porta-beck-e-isqueiro-41-moco-1-unidade",
       "nome": "Porta beck e isqueiro 4/1 mocó 1 unidade",
       "cat": "for-esconderijos-moco",
-      "preco": 17,
+      "preco": 16.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-porta-beck-e-isqueiro-41-moco-1-unidade.jpg"
@@ -7354,7 +7354,7 @@ const ATACADO = {
       "id": "for-pote-de-vidro-hermetico-com-vedacao-750ml",
       "nome": "Pote de vidro hermético com vedação 750ml",
       "cat": "for-potes",
-      "preco": 31,
+      "preco": 30.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-de-vidro-hermetico-com-vedacao-750ml.jpg"
@@ -7363,7 +7363,7 @@ const ATACADO = {
       "id": "for-pote-de-vidro-hermetico-com-vedacao-1l",
       "nome": "Pote de vidro hermético com vedação 1L",
       "cat": "for-potes",
-      "preco": 38,
+      "preco": 37.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-de-vidro-hermetico-com-vedacao-1l.jpg"
@@ -7372,7 +7372,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-de-plastico-preto",
       "nome": "Pote hermético de plástico preto",
       "cat": "for-potes",
-      "preco": 36.5,
+      "preco": 36.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-de-plastico-preto.jpg"
@@ -7390,7 +7390,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-sadhu-aco-inox-1762ml-laranja",
       "nome": "Pote Hermético Sadhu Aço Inox 1762ml Laranja",
       "cat": "for-potes",
-      "preco": 71.5,
+      "preco": 71.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-sadhu-aco-inox-1762ml-laranja.jpg"
@@ -7399,7 +7399,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-sadhu-aco-inox-943ml-verde",
       "nome": "Pote Hermético Sadhu Aço Inox 943ml Verde",
       "cat": "for-potes",
-      "preco": 66.5,
+      "preco": 66.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-sadhu-aco-inox-943ml-verde.jpg"
@@ -7417,7 +7417,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-sadhu-uv-black-edition-250ml",
       "nome": "Pote Hermético Sadhu UV Black Edition 250ml",
       "cat": "for-potes",
-      "preco": 90,
+      "preco": 89.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-sadhu-uv-black-edition-250ml.jpg"
@@ -7426,7 +7426,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-sadhu-uv-black-edition-500ml",
       "nome": "Pote Hermético Sadhu UV Black Edition 500ml",
       "cat": "for-potes",
-      "preco": 133.5,
+      "preco": 133.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-sadhu-uv-black-edition-500ml.jpg"
@@ -7453,7 +7453,7 @@ const ATACADO = {
       "id": "for-pote-hermetico-sadhu-uv-c-visor-digital-black-edition-500ml",
       "nome": "Pote Hermético Sadhu UV C/ Visor Digital Black Edition 500ml",
       "cat": "for-potes",
-      "preco": 151.5,
+      "preco": 151.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pote-hermetico-sadhu-uv-c-visor-digital-black-edition-500ml.jpg"
@@ -7462,7 +7462,7 @@ const ATACADO = {
       "id": "for-pre-bolado-bomba-master-1-unidade",
       "nome": "Pré bolado bomba master 1 unidade",
       "cat": "for-sedas-unidades",
-      "preco": 25,
+      "preco": 24.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-pre-bolado-bomba-master-1-unidade.jpg"
@@ -7480,7 +7480,7 @@ const ATACADO = {
       "id": "for-puff-classica-raw-black",
       "nome": "Puff clássica Raw black",
       "cat": "for-case-estojo",
-      "preco": 136,
+      "preco": 135.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-puff-classica-raw-black.jpg"
@@ -7489,7 +7489,7 @@ const ATACADO = {
       "id": "for-puff-classica-raw-red",
       "nome": "Puff clássica Raw red",
       "cat": "for-case-estojo",
-      "preco": 136,
+      "preco": 135.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-puff-classica-raw-red.jpg"
@@ -7498,7 +7498,7 @@ const ATACADO = {
       "id": "for-rape",
       "nome": "Rapé",
       "cat": "for-acessorios",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-rape.jpg"
@@ -7516,7 +7516,7 @@ const ATACADO = {
       "id": "for-seda-brasil-edition-slim-king-size-brown-c-25-und---lion-rolling-circus",
       "nome": "SEDA BRASIL EDITION SLIM KING SIZE BROWN C/ 25 UND - LION ROLLING CIRCUS",
       "cat": "for-caixa-de-seda",
-      "preco": 55,
+      "preco": 54.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-brasil-edition-slim-king-size-brown-c-25-und---lion-rolling-circus.jpg"
@@ -7525,7 +7525,7 @@ const ATACADO = {
       "id": "for-seda-com-piteira-slim-c-24-und-edicao-especial---lion-rolling-circus",
       "nome": "SEDA COM PITEIRA SLIM C/ 24 UND (EDIÇÃO ESPECIAL) - LION ROLLING CIRCUS",
       "cat": "for-caixa-de-seda",
-      "preco": 102,
+      "preco": 101.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-com-piteira-slim-c-24-und-edicao-especial---lion-rolling-circus.jpg"
@@ -7534,7 +7534,7 @@ const ATACADO = {
       "id": "for-seda-de-vidro-1-unidade",
       "nome": "Seda de vidro 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-de-vidro-1-unidade.jpg"
@@ -7543,7 +7543,7 @@ const ATACADO = {
       "id": "for-seda-dolar",
       "nome": "Seda dólar",
       "cat": "for-sedas-unidades",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-seda-dolar.jpg"
@@ -7552,7 +7552,7 @@ const ATACADO = {
       "id": "for-shoulder-bag-guru-1-unidade",
       "nome": "Shoulder bag guru 1 unidade",
       "cat": "for-case-estojo",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-shoulder-bag-guru-1-unidade.jpg"
@@ -7615,7 +7615,7 @@ const ATACADO = {
       "id": "for-slick-coracao-2ml-1-unidade",
       "nome": "Slick coração 2ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 8.5,
+      "preco": 8.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-coracao-2ml-1-unidade.jpg"
@@ -7624,7 +7624,7 @@ const ATACADO = {
       "id": "for-slick-darth-vader-3-ml-1-unidade",
       "nome": "Slick Darth Vader 3 ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 8.5,
+      "preco": 8.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-darth-vader-3-ml-1-unidade.jpg"
@@ -7642,7 +7642,7 @@ const ATACADO = {
       "id": "for-slick-de-silicone-3-compartimentos",
       "nome": "Slick de silicone 3 compartimentos",
       "cat": "for-slicks-silicone",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-silicone-3-compartimentos.jpg"
@@ -7651,7 +7651,7 @@ const ATACADO = {
       "id": "for-slick-de-silicone-5ml-pokebola",
       "nome": "Slick de silicone 5ml Pokebola",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-silicone-5ml-pokebola.jpg"
@@ -7660,7 +7660,7 @@ const ATACADO = {
       "id": "for-slick-de-silicone-7x1",
       "nome": "Slick de silicone 7x1",
       "cat": "for-slicks-silicone",
-      "preco": 38,
+      "preco": 37.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-silicone-7x1.jpg"
@@ -7678,7 +7678,7 @@ const ATACADO = {
       "id": "for-slick-de-silicone-monstros-1-unidade",
       "nome": "Slick de silicone monstros 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-silicone-monstros-1-unidade.jpg"
@@ -7696,7 +7696,7 @@ const ATACADO = {
       "id": "for-slick-de-silicone-ursinho-rosa",
       "nome": "Slick de silicone ursinho rosa",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-silicone-ursinho-rosa.jpg"
@@ -7705,7 +7705,7 @@ const ATACADO = {
       "id": "for-slick-de-vidro-5ml-vidro-preto-1-unidade",
       "nome": "Slick de vidro 5ml vidro preto 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 17,
+      "preco": 16.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-vidro-5ml-vidro-preto-1-unidade.jpg"
@@ -7714,7 +7714,7 @@ const ATACADO = {
       "id": "for-slick-de-vidro-9-ml-hash-duhbom-1-unid",
       "nome": "Slick de vidro 9 ml hash Duhbom 1 unid",
       "cat": "for-slicks-silicone",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-de-vidro-9-ml-hash-duhbom-1-unid.jpg"
@@ -7723,7 +7723,7 @@ const ATACADO = {
       "id": "for-slick-deadpool-5-ml-1-unidade",
       "nome": "Slick Deadpool 5 ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-deadpool-5-ml-1-unidade.jpg"
@@ -7732,7 +7732,7 @@ const ATACADO = {
       "id": "for-slick-disco-voador-5ml-1-unidade",
       "nome": "Slick disco voador 5ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-disco-voador-5ml-1-unidade.jpg"
@@ -7750,7 +7750,7 @@ const ATACADO = {
       "id": "for-slick-hamburger-5ml",
       "nome": "Slick hamburger 5ml",
       "cat": "for-slicks-silicone",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-hamburger-5ml.jpg"
@@ -7759,7 +7759,7 @@ const ATACADO = {
       "id": "for-slick-hello-kitty-5ml",
       "nome": "Slick hello kitty 5ml",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-hello-kitty-5ml.jpg"
@@ -7768,7 +7768,7 @@ const ATACADO = {
       "id": "for-slick-homem-de-ferro-5ml-1-unidade",
       "nome": "Slick Homem de ferro 5ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-homem-de-ferro-5ml-1-unidade.jpg"
@@ -7786,7 +7786,7 @@ const ATACADO = {
       "id": "for-slick-lego-9ml",
       "nome": "Slick lego 9ml",
       "cat": "for-slicks-silicone",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-lego-9ml.jpg"
@@ -7795,7 +7795,7 @@ const ATACADO = {
       "id": "for-slick-mm-s-5-ml-1-unidade",
       "nome": "Slick MM’s 5 ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-mm-s-5-ml-1-unidade.jpg"
@@ -7804,7 +7804,7 @@ const ATACADO = {
       "id": "for-slick-mupets",
       "nome": "Slick mupets",
       "cat": "for-slicks-silicone",
-      "preco": 12.5,
+      "preco": 12.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-mupets.jpg"
@@ -7813,7 +7813,7 @@ const ATACADO = {
       "id": "for-slick-nozes-4ml",
       "nome": "Slick nozes 4ml",
       "cat": "for-slicks-silicone",
-      "preco": 9,
+      "preco": 8.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-nozes-4ml.jpg"
@@ -7831,7 +7831,7 @@ const ATACADO = {
       "id": "for-slick-peitinho-coracao-5ml",
       "nome": "Slick peitinho coração 5ml",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-peitinho-coracao-5ml.jpg"
@@ -7840,7 +7840,7 @@ const ATACADO = {
       "id": "for-slick-pokemon-5ml-1-unidade",
       "nome": "Slick Pokémon 5ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-pokemon-5ml-1-unidade.jpg"
@@ -7849,7 +7849,7 @@ const ATACADO = {
       "id": "for-slick-porquinho-5ml",
       "nome": "Slick porquinho 5ml",
       "cat": "for-slicks-silicone",
-      "preco": 10.5,
+      "preco": 10.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-porquinho-5ml.jpg"
@@ -7876,7 +7876,7 @@ const ATACADO = {
       "id": "for-slick-pote-vidro-com-trava-de-seguranca-9ml-1-unid",
       "nome": "Slick pote vidro com trava de segurança 9ml 1 unid",
       "cat": "for-slicks-silicone",
-      "preco": 19,
+      "preco": 18.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-pote-vidro-com-trava-de-seguranca-9ml-1-unid.jpg"
@@ -7903,7 +7903,7 @@ const ATACADO = {
       "id": "for-slick-silicone-2-ml-1-unidade",
       "nome": "slick silicone 2 ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 4.5,
+      "preco": 4.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-silicone-2-ml-1-unidade.jpg"
@@ -7912,7 +7912,7 @@ const ATACADO = {
       "id": "for-slick-wolverine-5ml-1-unidade",
       "nome": "Slick Wolverine 5ml 1 unidade",
       "cat": "for-slicks-silicone",
-      "preco": 11,
+      "preco": 10.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-slick-wolverine-5ml-1-unidade.jpg"
@@ -7921,7 +7921,7 @@ const ATACADO = {
       "id": "for-snuff-portatil-com-canudo",
       "nome": "Snuff portátil com canudo",
       "cat": "for-piteiras-de-papel",
-      "preco": 45,
+      "preco": 44.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-snuff-portatil-com-canudo.jpg"
@@ -7939,7 +7939,7 @@ const ATACADO = {
       "id": "for-suporte-case-estojo-bandeja-de-plastico-5-20-1",
       "nome": "Suporte case / estojo / bandeja de plástico",
       "cat": "for-case-estojo",
-      "preco": 7,
+      "preco": 6.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-suporte-case-estojo-bandeja-de-plastico-5-20-1.jpg"
@@ -7948,7 +7948,7 @@ const ATACADO = {
       "id": "for-suporte-para-fumo-raw-hands-free-smoker-kit-maos-livres",
       "nome": "Suporte para Fumo RAW Hands Free Smoker - Kit Mãos Livres",
       "cat": "for-acessorios",
-      "preco": 200.5,
+      "preco": 200.4,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-suporte-para-fumo-raw-hands-free-smoker-kit-maos-livres.jpg"
@@ -7957,7 +7957,7 @@ const ATACADO = {
       "id": "for-tabaco-acrema-5-unidade-10-1-kit-com-27",
       "nome": "Tabaco Acrema 5 unidade",
       "cat": "for-tabacos",
-      "preco": 74,
+      "preco": 73.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tabaco-acrema-5-unidade-10-1-kit-com-27.jpg"
@@ -7975,7 +7975,7 @@ const ATACADO = {
       "id": "for-tabaco-chapada-5-unidades",
       "nome": "Tabaco chapada 5 unidades",
       "cat": "for-tabacos",
-      "preco": 81.5,
+      "preco": 81.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tabaco-chapada-5-unidades.jpg"
@@ -7993,7 +7993,7 @@ const ATACADO = {
       "id": "for-tesoura-com-case-da-patinha",
       "nome": "Tesoura com case da patinha",
       "cat": "for-tesouras",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tesoura-com-case-da-patinha.jpg"
@@ -8002,7 +8002,7 @@ const ATACADO = {
       "id": "for-tesoura-de-metal-chaveiro-1-unidade-5-20-1",
       "nome": "Tesoura de metal chaveiro 1 unidade",
       "cat": "for-tesouras",
-      "preco": 22.5,
+      "preco": 22.1,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tesoura-de-metal-chaveiro-1-unidade-5-20-1.jpg"
@@ -8020,7 +8020,7 @@ const ATACADO = {
       "id": "for-tesoura-garca-1-unidade",
       "nome": "Tesoura garça 1 unidade",
       "cat": "for-tesouras",
-      "preco": 18.5,
+      "preco": 18.2,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tesoura-garca-1-unidade.jpg"
@@ -8038,7 +8038,7 @@ const ATACADO = {
       "id": "for-tesouras-dobraveis-premium-oculos-1-unidade",
       "nome": "Tesouras dobráveis Premium óculos 1 unidade",
       "cat": "for-tesouras",
-      "preco": 29,
+      "preco": 28.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tesouras-dobraveis-premium-oculos-1-unidade.jpg"
@@ -8047,7 +8047,7 @@ const ATACADO = {
       "id": "for-tubo-para-cigarro-c-48-und-tubete-lion-rolling-circus",
       "nome": "TUBO PARA CIGARRO C/ 48 UND (TUBETE) - LION ROLLING CIRCUS",
       "cat": "for-esconderijos-moco",
-      "preco": 228,
+      "preco": 227.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-tubo-para-cigarro-c-48-und-tubete-lion-rolling-circus.jpg"
@@ -8074,7 +8074,7 @@ const ATACADO = {
       "id": "for-1-und-isqueiro-macarico-dolar-de-metal",
       "nome": "1 Und Isqueiro maçarico dólar de metal",
       "cat": "for-isqueiro-macarico",
-      "preco": 50,
+      "preco": 49.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-und-isqueiro-macarico-dolar-de-metal.jpg"
@@ -8083,7 +8083,7 @@ const ATACADO = {
       "id": "for-display-de-seda-guru-spirit-longa-large-brown-c-20",
       "nome": "Display De Seda Guru Spirit Longa Large Brown C/20",
       "cat": "for-caixa-de-seda",
-      "preco": 59,
+      "preco": 58.7,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-guru-spirit-longa-large-brown-c-20.jpg"
@@ -8101,7 +8101,7 @@ const ATACADO = {
       "id": "for-display-de-seda-ocb-virgin-paper-brown-1-1-4-mini-size-25-unidades",
       "nome": "Display de Seda OCB Virgin Paper Brown 1 1/4 Mini Size 25 unidades",
       "cat": "for-caixa-de-seda",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-de-seda-ocb-virgin-paper-brown-1-1-4-mini-size-25-unidades.jpg"
@@ -8110,7 +8110,7 @@ const ATACADO = {
       "id": "for-display-piteira-king-xxl-com-24-livretos",
       "nome": "Display piteira king XXL com 24 livretos",
       "cat": "for-piteiras-de-papel",
-      "preco": 94,
+      "preco": 93.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-display-piteira-king-xxl-com-24-livretos.jpg"
@@ -8128,7 +8128,7 @@ const ATACADO = {
       "id": "for-isqueiro-de-plasma-recarregavel-usb-tipo-c",
       "nome": "Isqueiro de plasma recarregavel usb tipo c",
       "cat": "for-isqueiro-macarico",
-      "preco": 46.5,
+      "preco": 46.3,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-isqueiro-de-plasma-recarregavel-usb-tipo-c.jpg"
@@ -8137,7 +8137,7 @@ const ATACADO = {
       "id": "for-latinha-raw-black-1-unidade",
       "nome": "Latinha Raw black 1 unidade",
       "cat": "for-acessorios",
-      "preco": 44,
+      "preco": 43.8,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-latinha-raw-black-1-unidade.jpg"
@@ -8155,7 +8155,7 @@ const ATACADO = {
       "id": "for-piteira-hello-kitty-branca-6mm-1-unidade",
       "nome": "Piteira Hello kitty branca 6mm 1 unidade",
       "cat": "for-piteira-de-vidro",
-      "preco": 16,
+      "preco": 15.6,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-piteira-hello-kitty-branca-6mm-1-unidade.jpg"
