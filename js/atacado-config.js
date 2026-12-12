@@ -1210,7 +1210,7 @@ const ATACADO = {
       "id": "for-1-unid-kit-case-estojo-seda-king-isqueiro-piteira-de-vidro-ziplock-com-ou-sem-estampa",
       "nome": "1 unid kit case estojo + seda king + isqueiro + piteira de vidro + ZIPLOCK (com ou sem estampa)",
       "cat": "for-kit-completo",
-      "preco": 23.9,
+      "preco": 25.9,
       "min": 1,
       "unidade": "unidade",
       "img": "img/atacado/for-1-unid-kit-case-estojo-seda-king-isqueiro-piteira-de-vidro-ziplock-com-ou-sem-estampa.jpg"
