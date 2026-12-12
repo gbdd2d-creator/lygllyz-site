@@ -1462,3 +1462,6 @@ select:focus-visible,textarea:focus-visible,.tab:focus-visible{
   .ab-cta{width:100%;text-align:center}
   .ab-mascote{width:58px}
 }
+
+/* imagem sem arquivo (src vazio) nao mostra icone quebrado */
+img[src=""]{display:none}

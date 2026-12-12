@@ -99,11 +99,17 @@
     const file = i < 0 ? src : src.slice(i + 1);
     return dir + "md/" + file.replace(/\.[a-z0-9]+$/i, ".jpg");
   };
+  // srcset: telas de alta densidade (celulares) usam a foto original (750px)
+  const srcsetFor = (src) => {
+    if (!src || src.startsWith("data:")) return "";
+    return `${thumbURL(src)} 360w, ${midURL(src)} 480w, ${src} 750w`;
+  };
 
   // se a miniatura (img/th/) não existe, cai para a imagem original (img/)
   window.imgFallback = (el, forcarOriginal) => {
     if (!el || el.dataset.fb) return;
     el.dataset.fb = "1";
+    el.removeAttribute("srcset");
     if (forcarOriginal && el.dataset.src) {
       el.onerror = null;
       el.src = el.dataset.src;
@@ -112,6 +118,7 @@
     const src = el.getAttribute("src");
     if (!src) return;
     if (src.indexOf("/th/") !== -1) el.setAttribute("src", src.replace("/th/", "/"));
+    else if (src.indexOf("/md/") !== -1 && el.dataset.src) el.setAttribute("src", el.dataset.src);
   };
 
   /* ---------- ESTADO ---------- */
@@ -213,7 +220,7 @@
           <img class="card-media-bg" src="${thumbFor(p)}" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="imgFallback(this)">
           <span class="card-cat">${esc(cat.nome)}</span>
           ${flag}
-          <img class="card-media-fg" src="${thumbFor(p)}" alt="${esc(p.nome)}" loading="lazy" decoding="async" onerror="imgFallback(this)">
+          <img class="card-media-fg" src="${midURL(imgFor(p))}" data-src="${imgFor(p)}" srcset="${srcsetFor(imgFor(p))}" sizes="(max-width: 640px) 92vw, 320px" alt="${esc(p.nome)}" loading="lazy" decoding="async" onerror="imgFallback(this, true)">
         </div>
         <div class="card-body">
           <h3 class="card-name">${esc(p.nome)}</h3>
@@ -480,6 +487,8 @@ let currentQty = 1;
     img.dataset.fb = "";
     img.dataset.src = galleryImgs[galleryIdx];
     img.onerror = () => imgFallback(img, true);
+    img.srcset = srcsetFor(galleryImgs[galleryIdx]);
+    img.sizes = "(max-width: 640px) 92vw, 560px";
     img.src = midURL(galleryImgs[galleryIdx]);
     $("prodThumbs")
       .querySelectorAll(".prod-thumb")
@@ -521,6 +530,8 @@ let currentQty = 1;
     img0.dataset.fb = "";
     img0.dataset.src = galleryImgs[0];
     img0.onerror = () => imgFallback(img0, true);
+    img0.srcset = srcsetFor(galleryImgs[0]);
+    img0.sizes = "(max-width: 640px) 92vw, 560px";
     img0.src = midURL(galleryImgs[0]);
     img0.alt = p.nome;
     $("prodCat").textContent = cat.nome;
