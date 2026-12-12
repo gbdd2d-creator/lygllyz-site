@@ -9,7 +9,7 @@ const CONFIG = {
   "telefone": "(27) 98871-2842",
   "instagram": "@lygllyz_tabacaria",
   "endereco": "R. Águas Claras, 19 - Guanabara, Aracruz - ES",
-  "horario": "Seg a Sáb · 10h às 20h",
+  "horario": "Seg a Sáb · 09h às 19h",
   "taxaEntrega": 10,
   "fretesFora": [
     {
@@ -372,7 +372,7 @@ const CONFIG = {
       "cat": "vidro",
       "nome": "Piteira de Vidro Hórus P",
       "preco": 15,
-      "desc": "Piteira de vidro Hórus 4mm (P). Borossilicato resistente, lavável e reutilizável — sabor puro.",
+      "desc": "Piteira de vidro Hórus P — 5cm de comprimento, calibre 4mm. Vidro borossilicato resistente, lavável e reutilizável — sabor puro.",
       "img": "img/vid-p.jpg",
       "imgs": [
         "img/vid-p.jpg",
@@ -384,7 +384,7 @@ const CONFIG = {
       "cat": "vidro",
       "nome": "Piteira de Vidro Hórus M",
       "preco": 20,
-      "desc": "Piteira de vidro Hórus 5mm (M). Vidro borossilicato, refresca a tragada e dá pra reutilizar.",
+      "desc": "Piteira de vidro Hórus M — 5cm de comprimento, calibre 5mm. Vidro borossilicato que refresca a tragada e dá pra reutilizar.",
       "img": "img/vid-m.jpg",
       "imgs": [
         "img/vid-m.jpg",
@@ -397,7 +397,7 @@ const CONFIG = {
       "cat": "vidro",
       "nome": "Piteira de Vidro Hórus G",
       "preco": 25,
-      "desc": "Piteira de vidro Hórus 6mm (G). Filtra e refresca, lavável — sabor sem papelão.",
+      "desc": "Piteira de vidro Hórus G — disponível em 5cm e 10cm, calibre 6mm. Filtra e refresca, lavável — sabor sem papelão.",
       "img": "img/vid-g.jpg",
       "imgs": [
         "img/vid-g.jpg",
@@ -410,7 +410,7 @@ const CONFIG = {
       "cat": "vidro",
       "nome": "Piteira de Vidro Hórus GG",
       "preco": 30,
-      "desc": "Piteira de vidro Hórus 7mm (GG). Calibre maior, vidro resistente e reutilizável.",
+      "desc": "Piteira de vidro Hórus GG — disponível em 5cm e 10cm, calibre 7mm. Calibre maior, vidro resistente e reutilizável.",
       "img": "img/vid-gg.jpg",
       "imgs": [
         "img/vid-gg.jpg",
@@ -423,7 +423,7 @@ const CONFIG = {
       "cat": "vidro",
       "nome": "Piteira de Vidro Hórus XG",
       "preco": 40,
-      "desc": "Piteira de vidro Hórus 8mm (XG). O maior calibre, pra puxada cheia e suave.",
+      "desc": "Piteira de vidro Hórus XG — disponível em 5cm e 8cm, calibre 8mm. O maior calibre, pra puxada cheia e suave.",
       "img": "img/vid-xg.jpg",
       "imgs": [
         "img/vid-xg.jpg",
@@ -1056,6 +1056,19 @@ const CONFIG = {
         "img/bong-mini.jpg",
         "img/bong-mini-2.jpg",
         "img/bong-mini-3.jpg"
+      ],
+      "novo": true
+    },
+    {
+      "id": "magic-pipe",
+      "cat": "acessorio",
+      "nome": "Magic Pipe",
+      "preco": 35,
+      "desc": "Pipe metálico com tela e 3 bocais de silicone — compacto, resistente e fácil de levar. Cores sortidas.",
+      "img": "img/magic-pipe.jpg",
+      "imgs": [
+        "img/magic-pipe.jpg",
+        "img/magic-pipe-2.jpg"
       ],
       "novo": true
     }
