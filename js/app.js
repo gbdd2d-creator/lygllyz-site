@@ -135,7 +135,12 @@
   /* ---------- TROCA DE VIEW (Produtos / A Loja) ---------- */
   let currentView = "inicio";
   function showView(view, opts) {
-    const v = ["inicio", "produtos", "loja", "atacado", "sugestoes"].includes(view) ? view : "inicio";
+    // Atacado agora é página própria (atacado.html)
+    if (view === "atacado") {
+      window.location.href = "atacado.html";
+      return;
+    }
+    const v = ["inicio", "produtos", "loja", "sugestoes"].includes(view) ? view : "inicio";
     currentView = v;
     document.querySelectorAll(".view").forEach((s) =>
       s.classList.toggle("is-active", s.dataset.view === v)
@@ -156,7 +161,9 @@
     if (h.startsWith("produto/")) {
       showView("produtos", { noScroll: true });
       openProduct(h.slice(8));
-    } else if (h === "produtos" || h === "loja" || h === "inicio" || h === "atacado" || h === "sugestoes") {
+    } else if (h === "atacado") {
+      window.location.href = "atacado.html";
+    } else if (h === "produtos" || h === "loja" || h === "inicio" || h === "sugestoes") {
       showView(h, { noScroll: true });
     }
   }

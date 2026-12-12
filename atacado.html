@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Atacado · Lygllyz Smoke Culture</title>
+<meta name="description" content="Atacado Lygllyz Smoke Culture: preços especiais para revendedores. Monte seu pedido online e retire na loja em Aracruz-ES." />
+<link rel="icon" href="camaleao-sem-fundo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/atacado.css" />
+</head>
+<body>
+
+<!-- ===================== TOPO ===================== -->
+<header class="topo">
+  <a class="topo-brand" href="/">
+    <img src="camaleao-sem-fundo.png" alt="Lygllyz" />
+    <div><strong>LYGLLYZ</strong><small>ATACADO</small></div>
+  </a>
+  <span class="topo-tag">Área do revendedor</span>
+  <div class="topo-espaco"></div>
+  <a class="topo-link" href="/">← Voltar ao site</a>
+  <button id="btnAbrirPedido" class="btn-pedido" type="button">
+    Meu pedido <span class="cont" id="contPedido">0</span>
+  </button>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <p class="hero-eyebrow">Atacado · Revendedores</p>
+  <h1>Preço de atacado para <em>quem revende</em></h1>
+  <p class="hero-sub">
+    Monte seu pedido com preços especiais por quantidade, finalize por aqui e combine a entrega
+    direto com a loja. Sem burocracia: você escolhe, a gente separa. 🦎
+  </p>
+  <div class="hero-chips">
+    <span class="chip"><b id="chipMin">—</b> pedido mínimo</span>
+    <span class="chip roxo"><b id="chipPrazo">—</b> de preparo</span>
+    <span class="chip" id="chipEntrega">—</span>
+    <span class="chip" id="chipPagamento">—</span>
+  </div>
+</section>
+
+<!-- ===================== COMO FUNCIONA ===================== -->
+<section class="como">
+  <div class="como-passo"><span class="como-n">1</span><div><b>Monte seu pedido</b><p>Escolha os produtos e as quantidades. Cada item mostra o mínimo para valer o preço de atacado.</p></div></div>
+  <div class="como-passo"><span class="como-n">2</span><div><b>Envie os dados</b><p>Preencha os dados da loja e finalize. Você recebe um código de pedido.</p></div></div>
+  <div class="como-passo"><span class="como-n">3</span><div><b>Combine a entrega</b><p>A loja confere disponibilidade, prazo e pagamento direto no WhatsApp.</p></div></div>
+</section>
+
+<!-- ===================== CATÁLOGO ===================== -->
+<main class="area">
+  <div class="area-head">
+    <div>
+      <h2>Catálogo de atacado</h2>
+      <p>Preços por unidade para revenda · valores de varejo riscados à título de comparação</p>
+    </div>
+  </div>
+
+  <div class="ferramentas">
+    <input id="busca" type="search" placeholder="Buscar produto…" autocomplete="off" />
+    <select id="filtroCat" aria-label="Filtrar por categoria">
+      <option value="">Todas as categorias</option>
+    </select>
+  </div>
+
+  <p class="contador"><b id="contItens">0</b> produtos encontrados</p>
+  <div id="grade" class="grade"></div>
+  <p id="vazio" class="pedido-vazio" hidden>Nenhum produto encontrado nessa busca.</p>
+</main>
+
+<!-- ===================== PEDIDO (GAVETA) ===================== -->
+<div id="veu" class="veu"></div>
+<aside id="gaveta" class="gaveta" aria-label="Meu pedido">
+  <div class="gaveta-topo">
+    <div>
+      <h3 id="gavetaTitulo">Meu pedido</h3>
+      <small id="gavetaSub">Revise os itens antes de enviar</small>
+    </div>
+    <button id="btnFechar" class="fechar" aria-label="Fechar">✕</button>
+  </div>
+
+  <div class="gaveta-corpo">
+    <!-- ETAPA 1: ITENS -->
+    <div id="etapaItens">
+      <div id="listaPedido"></div>
+    </div>
+
+    <!-- ETAPA 2: DADOS -->
+    <div id="etapaDados" hidden>
+      <div class="form">
+        <label class="campo"><span>Nome da loja *</span><input id="fLoja" type="text" maxlength="120" placeholder="Ex.: Loja do Zé" autocomplete="organization" /></label>
+        <div class="campo-2">
+          <label class="campo"><span>CNPJ ou CPF <i>(opcional)</i></span><input id="fDoc" type="text" maxlength="30" placeholder="00.000.000/0000-00" /></label>
+          <label class="campo"><span>Responsável *</span><input id="fResp" type="text" maxlength="120" placeholder="Quem recebe o pedido" /></label>
+        </div>
+        <label class="campo"><span>WhatsApp ou e-mail *</span><input id="fContato" type="text" maxlength="120" placeholder="Pra loja confirmar o pedido" /></label>
+        <label class="campo"><span>Entrega</span>
+          <select id="fEntrega">
+            <option value="retirada">Retirada na loja (Aracruz)</option>
+            <option value="entrega">Entrega (combinar taxa)</option>
+          </select>
+        </label>
+        <label class="campo" id="campoEndereco" hidden><span>Endereço de entrega</span><textarea id="fEndereco" rows="2" maxlength="200" placeholder="Rua, número, bairro, cidade"></textarea></label>
+        <label class="campo"><span>Observações <i>(opcional)</i></span><textarea id="fObs" rows="3" maxlength="500" placeholder="Forma de pagamento, prazo, cores…"></textarea></label>
+        <p class="form-nota">Ao enviar, a loja recebe seu pedido e confirma disponibilidade, prazo e pagamento. Venda +18 — exclusivo para revendedores.</p>
+      </div>
+    </div>
+
+    <!-- ETAPA 3: SUCESSO -->
+    <div id="etapaSucesso" hidden>
+      <div class="sucesso">
+        <div class="sucesso-ic">✓</div>
+        <h3>Pedido enviado!</h3>
+        <p>Anotamos seu pedido de atacado. Guarde o código abaixo e mande no WhatsApp pra loja confirmar.</p>
+        <div class="codigo-pedido" id="codigoPedido">—</div>
+        <div id="linkWhats"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gaveta-rodape" id="rodapePedido">
+    <div class="pedido-total"><span>Total do pedido</span><b id="totalPedido">R$ 0,00</b></div>
+    <div id="avisoPedido"></div>
+    <button id="btnAvancar" class="btn-largo btn-verde">Continuar</button>
+    <button id="btnLimpar" class="btn-largo btn-fantasma" type="button">Limpar pedido</button>
+  </div>
+</aside>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="rodape">
+  <p><strong>Lygllyz Smoke Culture</strong> · Atacado para revendedores · Aracruz-ES · Venda +18</p>
+  <p><a href="/">Voltar ao site</a> · <a id="rodapeWhats" href="#" target="_blank" rel="noopener">Dúvidas? Chama no WhatsApp</a></p>
+</footer>
+
+<script src="js/atacado-config.js"></script>
+<script src="js/atacado.js"></script>
+</body>
+</html>

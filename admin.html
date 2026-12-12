@@ -635,6 +635,10 @@
         <svg class="ic"><use href="#i-spark"/></svg> Sugestões
         <span class="nav-count" id="navSugCount" hidden>0</span>
       </button>
+      <button class="nav-item" data-nav="atacado">
+        <svg class="ic"><use href="#i-whats"/></svg> Atacado
+        <span class="nav-count" id="navAtacadoCount" hidden>0</span>
+      </button>
       <span class="side-label">Sistema</span>
       <button class="nav-item" data-nav="publicacao">
         <svg class="ic"><use href="#i-upload"/></svg> Publicação
@@ -893,6 +897,76 @@
         </section>
       </section>
 
+      <!-- ===================== ATACADO ===================== -->
+      <section class="page" data-page="atacado" hidden>
+        <section class="panel">
+          <div class="panel-head">
+            <div><h3>Pedidos de atacado</h3><div class="sub">Revendedores que enviaram pedido pelo site. Confirme tudo no WhatsApp.</div></div>
+            <button class="btn ghost sm" id="atPedidosRefresh"><svg class="ic"><use href="#i-refresh"/></svg> Atualizar</button>
+          </div>
+          <div class="toolbar" style="margin-bottom:12px">
+            <div class="search"><svg class="ic"><use href="#i-search"/></svg><input id="atPedidosBusca" type="search" placeholder="Buscar por código, loja ou contato…" autocomplete="off" /></div>
+            <select id="atPedidosStatus" aria-label="Filtrar pedidos">
+              <option value="">Todos os status</option>
+              <option value="novo">Novos</option>
+              <option value="em_separacao">Em separação</option>
+              <option value="entregue">Entregues</option>
+              <option value="cancelado">Cancelados</option>
+            </select>
+          </div>
+          <div class="list-meta"><span id="atPedidosCount">—</span><span id="atPedidosResumo"></span></div>
+          <div id="atPedidosLista" class="sug-list"></div>
+          <div id="atPedidosEmpty" class="empty" hidden><svg class="ic"><use href="#i-whats"/></svg>Nenhum pedido de atacado ainda. Quando um revendedor enviar pelo site, aparece aqui.</div>
+        </section>
+
+        <section class="panel" style="margin-top:16px">
+          <div class="panel-head">
+            <div><h3>Regras do atacado</h3><div class="sub">O que aparece no topo da página de atacado e na validação do pedido.</div></div>
+            <button class="btn primary sm" id="atSalvarRegras"><svg class="ic"><use href="#i-check"/></svg> Salvar regras</button>
+          </div>
+          <div class="form-grid">
+            <label class="field">Pedido mínimo (R$)
+              <span class="prefix"><span>R$</span><input id="atMinimo" type="text" inputmode="decimal" placeholder="200,00" /></span>
+            </label>
+            <label class="field">Prazo de preparo<input id="atPrazo" placeholder="2 a 4 dias úteis" /></label>
+            <label class="field">Entrega<input id="atEntrega" placeholder="Retirada na loja ou entrega combinada" /></label>
+            <label class="field">Pagamento<input id="atPagamento" placeholder="Pix, dinheiro ou cartão" /></label>
+            <label class="field">Horário<input id="atHorario" placeholder="Seg a Sáb · 09h às 19h" /></label>
+            <label class="field">WhatsApp do atacado<input id="atWhats" placeholder="5527988712842" /></label>
+          </div>
+          <label class="field" style="margin-top:13px">Observações (aparecem na página)
+            <textarea id="atObs" rows="3" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--panel-2);color:var(--text);font-size:12px" placeholder="Venda exclusiva para revendedores…"></textarea>
+          </label>
+          <div class="switch-grid" style="margin-top:13px">
+            <label class="switch"><input id="atAtivo" type="checkbox" /><div><strong>Atacado ativo</strong><small>Desligado, a página mostra que os pedidos estão pausados.</small></div></label>
+          </div>
+        </section>
+
+        <section class="panel" style="margin-top:16px">
+          <div class="panel-head">
+            <div><h3>Preços por quantidade</h3><div class="sub">Cada produto tem o preço de atacado e a quantidade mínima pra valer esse preço.</div></div>
+            <div style="display:flex;gap:8px">
+              <button class="btn ghost sm" id="atSyncBtn"><svg class="ic"><use href="#i-refresh"/></svg> Sincronizar com o varejo</button>
+              <button class="btn primary sm" id="atSalvarPrecos"><svg class="ic"><use href="#i-check"/></svg> Salvar preços</button>
+            </div>
+          </div>
+          <div class="toolbar" style="margin-bottom:12px">
+            <div class="search"><svg class="ic"><use href="#i-search"/></svg><input id="atPrecoBusca" type="search" placeholder="Buscar produto…" autocomplete="off" /></div>
+            <select id="atPrecoCat" aria-label="Filtrar por categoria"><option value="">Todas as categorias</option></select>
+          </div>
+          <div class="list-meta"><span id="atPrecoCount">—</span></div>
+          <div class="table-card">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Produto</th><th>Categoria</th><th>Preço varejo</th><th>Preço atacado</th><th>Mínimo</th></tr></thead>
+                <tbody id="atPrecoTbody"></tbody>
+              </table>
+            </div>
+            <div id="atPrecoEmpty" class="empty" hidden><svg class="ic"><use href="#i-box"/></svg>Nenhum produto encontrado.</div>
+          </div>
+        </section>
+      </section>
+
       <!-- ===================== PUBLICAÇÃO ===================== -->
       <section class="page" data-page="publicacao" hidden>
         <div id="pubHero" class="pub-hero">
@@ -1052,11 +1126,18 @@ const PAGES = {
   loja:{title:"Dados da loja",sub:"Contato, endereço, horários e entrega."},
   fidelidade:{title:"Fidelidade",sub:"Acompanhe os cartões e confirme pedidos."},
   sugestoes:{title:"Sugestões",sub:"Ideias, pedidos e feedback dos clientes."},
+  atacado:{title:"Atacado",sub:"Pedidos de revendedores, preços por quantidade e regras do atacado."},
   publicacao:{title:"Publicação",sub:"Revise as alterações e coloque a loja no ar."}
 };
 
 let CONFIG = null;
 let CONFIG_SHA = null;
+let ATACADO = null;
+let ATACADO_SHA = null;
+let atacadoDirty = false;
+let atPedidosReq = 0;
+let atPedidosNovos = 0;
+const ATACADO_DRAFT_TS = "lyg_admin_atacado";
 let CATS = DEF_CATS.slice();
 let currentPage = "dashboard";
 let editingId = null;
@@ -1258,6 +1339,7 @@ function init(){
   loadConfig();
   carregarClientesCount();
   carregarSugestoesCount();
+  carregarAtacadoCount();
 }
 
 async function verificarServidor(){
@@ -1301,6 +1383,7 @@ async function loadConfig(){
     }
     CONFIG_SHA = sha;
     parseConfig(src);
+    await loadAtacado();
     dirty = false;
     storeFilled = false;
     $("loadBar").hidden = true;
@@ -1349,9 +1432,9 @@ function markDirty(){
 }
 
 function saveDraft(){
-  if (!CONFIG || !dirty) return;
+  if (!CONFIG || (!dirty && !atacadoDirty)) return;
   try{
-    localStorage.setItem(DRAFT_KEY, JSON.stringify({ ts: Date.now(), config: CONFIG, sha: CONFIG_SHA }));
+    localStorage.setItem(DRAFT_KEY, JSON.stringify({ ts: Date.now(), config: CONFIG, sha: CONFIG_SHA, atacado: ATACADO, atacadoSha: ATACADO_SHA }));
   }catch{}
 }
 
@@ -1360,8 +1443,10 @@ function checkDraft(){
   if (!raw){ $("draftNotice").hidden = true; return; }
   try{
     const d = JSON.parse(raw);
-    if (!d || !d.config){ localStorage.removeItem(DRAFT_KEY); return; }
-    if (JSON.stringify(d.config) === JSON.stringify(CONFIG)){
+    if (!d || (!d.config && !d.atacado)){ localStorage.removeItem(DRAFT_KEY); return; }
+    const igualConfig = JSON.stringify(d.config || null) === JSON.stringify(CONFIG);
+    const igualAtacado = JSON.stringify(d.atacado || null) === JSON.stringify(ATACADO);
+    if (igualConfig && igualAtacado){
       localStorage.removeItem(DRAFT_KEY);
       $("draftNotice").hidden = true;
       return;
@@ -1377,8 +1462,13 @@ function checkDraft(){
 
 function restoreDraft(){
   if (!draftInfo) return;
-  CONFIG = draftInfo.config;
+  CONFIG = draftInfo.config || CONFIG;
   CATS = Array.isArray(CONFIG.categorias) && CONFIG.categorias.length ? CONFIG.categorias.slice() : DEF_CATS.slice();
+  if (draftInfo.atacado){
+    ATACADO = draftInfo.atacado;
+    atacadoDirty = true;
+    renderAtacado();
+  }
   dirty = true;
   storeFilled = false;
   $("draftNotice").hidden = true;
@@ -1417,7 +1507,12 @@ window.addEventListener("beforeunload", (e) => {
    PUBLICAÇÃO
    ================================================================ */
 function tokenOk(){ return Boolean(!localMode && serverInfo && serverInfo.tokenConfigured === true); }
-function canPublish(){ return Boolean(tokenOk() && dirty && !publishing && CONFIG_SHA); }
+function canPublish(){
+  if (!tokenOk() || publishing) return false;
+  if (dirty && !CONFIG_SHA) return false;
+  if (atacadoDirty && !ATACADO_SHA) return false;
+  return Boolean(dirty || atacadoDirty);
+}
 
 function updatePublishUI(){
   const pill = $("publishPill");
@@ -1494,19 +1589,30 @@ async function saveToGithub(){
   if (!CONFIG) return;
   if (localMode){ toast("Modo local","A publicação fica disponível no site publicado.", "info"); return; }
   if (!tokenOk()){ setPage("publicacao"); toast("Publicação bloqueada","Libere o GITHUB_TOKEN na Vercel para publicar.", "err"); return; }
-  if (!CONFIG_SHA){ setPage("publicacao"); toast("Recarregue o catálogo","Atualize a página para liberar a publicação.", "err"); return; }
+  if ((dirty && !CONFIG_SHA) || (atacadoDirty && !ATACADO_SHA)){ setPage("publicacao"); toast("Recarregue o catálogo","Atualize a página para liberar a publicação.", "err"); return; }
   publishing = true;
   updatePublishUI();
   try{
-    const js = buildConfigJs();
-    await apiJson("/api/config-save", { method:"PUT", body: JSON.stringify({ js, sha: CONFIG_SHA }) });
+    if (dirty){
+      const js = buildConfigJs();
+      await apiJson("/api/config-save", { method:"PUT", body: JSON.stringify({ js, sha: CONFIG_SHA }) });
+    }
+    if (atacadoDirty){
+      const js = buildAtacadoJs();
+      await apiJson("/api/config-save", { method:"PUT", body: JSON.stringify({ js, sha: ATACADO_SHA, alvo: "atacado" }) });
+    }
     dirty = false;
+    atacadoDirty = false;
     localStorage.removeItem(DRAFT_KEY);
     draftInfo = null;
     $("draftNotice").hidden = true;
     try{
       const d = await apiJson("/api/config-save");
       CONFIG_SHA = d.sha || CONFIG_SHA;
+    }catch{}
+    try{
+      const d = await apiJson("/api/config-save?alvo=atacado");
+      ATACADO_SHA = d.sha || ATACADO_SHA;
     }catch{}
     localStorage.setItem(LAST_PUB_KEY, String(Date.now()));
     toast("Publicado! 🚀","O site atualiza em cerca de 1 minuto.");
@@ -1573,6 +1679,7 @@ function setPage(page, skipScroll = false){
   if (page === "loja" && !storeFilled){ fillLoja(); storeFilled = true; }
   if (page === "fidelidade") loadFidelity();
   if (page === "sugestoes") loadSugestoes();
+  if (page === "atacado"){ renderAtacado(); renderAtacadoPrecos(); loadPedidos(); }
   if (page === "publicacao") renderPublishPage();
   updatePublishUI();
 }
@@ -2419,6 +2526,319 @@ async function carregarSugestoesCount(){
 }
 
 /* ================================================================
+   ATACADO
+   ================================================================ */
+const ATACADO_PADRAO = {
+  configuracoes:{
+    ativo:true, pedidoMinimo:200, prazoPreparo:"2 a 4 dias úteis",
+    entrega:"Retirada na loja ou entrega combinada (consultar taxa)",
+    pagamento:"Pix, dinheiro ou cartão", horario:"Seg a Sáb · 09h às 19h",
+    whatsapp:"5527988712842",
+    observacoes:"Venda exclusiva para revendedores. As quantidades mínimas por item garantem o preço de atacado. Confirme disponibilidade e prazo direto com a loja."
+  },
+  categorias:[], produtos:[]
+};
+const STATUS_AT = {
+  novo:{nome:"Novo", cls:"ok"}, em_separacao:{nome:"Em separação", cls:"purple"},
+  entregue:{nome:"Entregue", cls:""}, cancelado:{nome:"Cancelado", cls:"red"}
+};
+
+function markDirtyAtacado(){
+  atacadoDirty = true;
+  markDirty();
+}
+
+function fmtBRL(n){ return "R$ " + Number(n || 0).toFixed(2).replace(".", ","); }
+
+async function loadAtacado(){
+  atacadoDirty = false;
+  let src = null, sha = null;
+  if (!localMode){
+    try{
+      const d = await apiJson("/api/config-save?alvo=atacado");
+      src = d.src;
+      sha = d.sha;
+    }catch(e){
+      if (e.status === 401) return;
+    }
+  }
+  if (!src){
+    try{
+      const r = await fetch("js/atacado-config.js?t=" + Date.now(), { cache:"no-store" });
+      if (r.ok) src = await r.text();
+    }catch{}
+  }
+  ATACADO_SHA = sha;
+  ATACADO = null;
+  if (src){
+    try{
+      const fn = new Function(src + "\n; return typeof ATACADO !== 'undefined' ? ATACADO : null;");
+      ATACADO = fn();
+    }catch{}
+  }
+  if (!ATACADO || typeof ATACADO !== "object") ATACADO = JSON.parse(JSON.stringify(ATACADO_PADRAO));
+  if (!ATACADO.configuracoes || typeof ATACADO.configuracoes !== "object") ATACADO.configuracoes = {};
+  Object.keys(ATACADO_PADRAO.configuracoes).forEach(k => {
+    if (ATACADO.configuracoes[k] === undefined) ATACADO.configuracoes[k] = ATACADO_PADRAO.configuracoes[k];
+  });
+  if (!Array.isArray(ATACADO.categorias) || !ATACADO.categorias.length){
+    ATACADO.categorias = (CONFIG && Array.isArray(CONFIG.categorias)) ? CONFIG.categorias.map(c => ({ key:c.key, nome:c.nome })) : [];
+  }
+  if (!Array.isArray(ATACADO.produtos)) ATACADO.produtos = [];
+  fillAtPrecoCat();
+  renderAtacado();
+  renderAtacadoPrecos();
+}
+
+function buildAtacadoJs(){
+  const a = { ...ATACADO };
+  a.configuracoes = { ...ATACADO_PADRAO.configuracoes, ...(ATACADO.configuracoes || {}) };
+  const js = JSON.stringify(a, null, 2);
+  return `/* =====================================================================\n   LYGLLYZ ATACADO — CONFIGURAÇÃO\n   Gerado pelo Painel Admin. Edite pelo site admin, não na mão.\n   ===================================================================== */\n\nconst ATACADO = ${js};\n`;
+}
+
+/* ----- regras ----- */
+function renderAtacado(){
+  if (!ATACADO || !$("atMinimo")) return;
+  const c = ATACADO.configuracoes;
+  $("atMinimo").value = Number(c.pedidoMinimo || 0).toFixed(2).replace(".", ",");
+  $("atPrazo").value = c.prazoPreparo || "";
+  $("atEntrega").value = c.entrega || "";
+  $("atPagamento").value = c.pagamento || "";
+  $("atHorario").value = c.horario || "";
+  $("atWhats").value = c.whatsapp || "";
+  $("atObs").value = c.observacoes || "";
+  $("atAtivo").checked = c.ativo !== false;
+}
+
+function saveAtacadoRegras(){
+  if (!ATACADO) return;
+  const min = parseMoney($("atMinimo").value);
+  if (Number.isNaN(min) || min < 0){
+    toast("Pedido mínimo inválido","Use um valor como 200,00.", "err");
+    $("atMinimo").focus();
+    return;
+  }
+  ATACADO.configuracoes.pedidoMinimo = Math.round(min * 100) / 100;
+  ATACADO.configuracoes.prazoPreparo = $("atPrazo").value.trim();
+  ATACADO.configuracoes.entrega = $("atEntrega").value.trim();
+  ATACADO.configuracoes.pagamento = $("atPagamento").value.trim();
+  ATACADO.configuracoes.horario = $("atHorario").value.trim();
+  ATACADO.configuracoes.whatsapp = $("atWhats").value.replace(/\D/g, "").slice(0, 15);
+  ATACADO.configuracoes.observacoes = $("atObs").value.trim();
+  ATACADO.configuracoes.ativo = $("atAtivo").checked;
+  markDirtyAtacado();
+  saveDraft();
+  toast("Regras salvas","Ficaram como rascunho. Clique em Publicar para atualizar o site.");
+}
+
+/* ----- preços por quantidade ----- */
+function fillAtPrecoCat(){
+  const sel = $("atPrecoCat");
+  if (!sel) return;
+  const atual = sel.value;
+  sel.innerHTML = `<option value="">Todas as categorias</option>` +
+    (ATACADO.categorias || []).map(c => `<option value="${esc(c.key)}">${esc(c.nome)}</option>`).join("");
+  sel.value = atual;
+}
+
+function nomeCatAtacado(key){
+  const c = (ATACADO.categorias || []).find(x => x.key === key);
+  return c ? c.nome : (key || "—");
+}
+
+function renderAtacadoPrecos(){
+  if (!ATACADO || !$("atPrecoTbody")) return;
+  const termo = ($("atPrecoBusca")?.value || "").trim().toLowerCase();
+  const cat = $("atPrecoCat")?.value || "";
+  const lista = (ATACADO.produtos || []).filter(p => {
+    const okCat = !cat || p.cat === cat;
+    const okTermo = !termo || String(p.nome || "").toLowerCase().includes(termo);
+    return okCat && okTermo;
+  });
+  $("atPrecoCount").innerHTML = `<b>${lista.length}</b> ${lista.length === 1 ? "produto" : "produtos"} no atacado`;
+  $("atPrecoEmpty").hidden = lista.length > 0;
+  $("atPrecoTbody").innerHTML = lista.map(p => `<tr data-id="${esc(p.id)}">
+    <td class="c-prod"><b>${esc(p.nome || p.id)}</b></td>
+    <td class="c-cat">${esc(nomeCatAtacado(p.cat))}</td>
+    <td class="c-price">${fmtBRL(p.precoVarejo)}</td>
+    <td class="c-price"><span class="prefix" style="max-width:110px"><span>R$</span><input data-preco="${esc(p.id)}" type="text" inputmode="decimal" value="${String(Number(p.preco || 0)).replace(".", ",")}" style="width:74px" /></span></td>
+    <td class="c-status"><input data-min="${esc(p.id)}" type="number" min="1" step="1" value="${Number(p.min || 1)}" style="width:64px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--text)" /></td>
+  </tr>`).join("");
+  $("atPrecoTbody").querySelectorAll("[data-preco]").forEach(inp => inp.addEventListener("change", () => {
+    const p = ATACADO.produtos.find(x => x.id === inp.dataset.preco);
+    const v = parseMoney(inp.value);
+    if (!p || Number.isNaN(v) || v < 0){ renderAtacadoPrecos(); return; }
+    p.preco = Math.round(v * 100) / 100;
+    inp.value = String(p.preco).replace(".", ",");
+    markDirtyAtacado();
+  }));
+  $("atPrecoTbody").querySelectorAll("[data-min]").forEach(inp => inp.addEventListener("change", () => {
+    const p = ATACADO.produtos.find(x => x.id === inp.dataset.min);
+    if (!p) return;
+    p.min = Math.max(1, Math.floor(Number(inp.value) || 1));
+    inp.value = p.min;
+    markDirtyAtacado();
+  }));
+}
+
+function syncAtacadoComVarejo(){
+  if (!ATACADO || !CONFIG) return;
+  const existentes = new Map((ATACADO.produtos || []).map(p => [p.id, p]));
+  let novos = 0, atualizados = 0;
+  (CONFIG.produtos || []).forEach(v => {
+    const preco = Number(v.preco) || 0;
+    const a = existentes.get(v.id);
+    if (a){
+      let mudou = false;
+      if (a.nome !== v.nome){ a.nome = v.nome; mudou = true; }
+      if (a.cat !== v.cat){ a.cat = v.cat; mudou = true; }
+      if (a.precoVarejo !== preco){ a.precoVarejo = preco; mudou = true; }
+      if (v.img){ if (a.img !== v.img){ a.img = v.img; mudou = true; } }
+      if (Array.isArray(v.imgs) && v.imgs.length){ if (JSON.stringify(a.imgs || []) !== JSON.stringify(v.imgs)){ a.imgs = v.imgs; mudou = true; } }
+      if (v.desc && a.desc !== v.desc){ a.desc = v.desc; mudou = true; }
+      if (mudou) atualizados++;
+    } else {
+      const item = {
+        id: v.id, nome: v.nome, cat: v.cat,
+        preco: Math.round(preco * 0.8 * 2) / 2,
+        precoVarejo: preco,
+        min: preco <= 10 ? 24 : preco <= 30 ? 12 : preco <= 100 ? 6 : 2,
+        unidade: "unidade"
+      };
+      if (v.img) item.img = v.img;
+      if (Array.isArray(v.imgs) && v.imgs.length) item.imgs = v.imgs;
+      if (v.desc) item.desc = v.desc;
+      ATACADO.produtos.push(item);
+      novos++;
+    }
+  });
+  ATACADO.categorias = (CONFIG.categorias || []).map(c => ({ key:c.key, nome:c.nome }));
+  if (!novos && !atualizados){
+    toast("Tudo sincronizado","O catálogo do atacado já está alinhado com o varejo.");
+    return;
+  }
+  fillAtPrecoCat();
+  renderAtacadoPrecos();
+  markDirtyAtacado();
+  saveDraft();
+  toast("Sincronizado", `${novos} novo(s) e ${atualizados} atualizado(s). Publique para aplicar no site.`);
+}
+
+/* ----- pedidos ----- */
+function updateAtBadge(){
+  const badge = $("navAtacadoCount");
+  if (!badge) return;
+  badge.hidden = !atPedidosNovos;
+  badge.textContent = atPedidosNovos || "";
+}
+
+async function carregarAtacadoCount(){
+  if (localMode) return;
+  try{
+    const d = await apiJson("/api/atacado?status=novo");
+    atPedidosNovos = (d.pedidos || []).length;
+    updateAtBadge();
+    if (currentPage === "dashboard") renderDashboard();
+  }catch{}
+}
+
+async function loadPedidos(){
+  const req = ++atPedidosReq;
+  if (localMode){
+    $("atPedidosLista").innerHTML = "";
+    $("atPedidosEmpty").hidden = false;
+    $("atPedidosEmpty").innerHTML = ic("whats") + "Os pedidos de atacado aparecem no painel publicado, conectado ao Firebase.";
+    $("atPedidosCount").textContent = "Modo local";
+    $("atPedidosResumo").textContent = "";
+    return;
+  }
+  $("atPedidosCount").textContent = "Carregando pedidos…";
+  try{
+    const busca = encodeURIComponent(($("atPedidosBusca")?.value || "").trim());
+    const status = $("atPedidosStatus")?.value || "";
+    const d = await apiJson(`/api/atacado?busca=${busca}&status=${status}`);
+    if (req !== atPedidosReq) return;
+    const lista = d.pedidos || [];
+    atPedidosNovos = d.resumo ? (d.resumo.novo || 0) : 0;
+    updateAtBadge();
+    $("atPedidosCount").innerHTML = `<b>${lista.length}</b> ${lista.length === 1 ? "pedido" : "pedidos"}`;
+    const resumo = d.resumo || {};
+    $("atPedidosResumo").innerHTML = resumo.valorNovos
+      ? `Novos: <b style="color:var(--green)">${fmtBRL(resumo.valorNovos)}</b> · Total: <b>${fmtBRL(resumo.valorTotal)}</b>`
+      : (resumo.valorTotal ? `Total: <b>${fmtBRL(resumo.valorTotal)}</b>` : "");
+    $("atPedidosEmpty").hidden = lista.length > 0;
+    if (!lista.length){
+      $("atPedidosLista").innerHTML = "";
+      $("atPedidosEmpty").innerHTML = ic("whats") + ((busca || status) ? "Nenhum pedido encontrado com esses filtros." : "Nenhum pedido de atacado ainda. Quando um revendedor enviar pelo site, aparece aqui.");
+      return;
+    }
+    $("atPedidosLista").innerHTML = lista.map(p => {
+      const quando = p.criadoEm ? new Date(p.criadoEm).toLocaleString("pt-BR", { day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit" }) : "";
+      const st = STATUS_AT[p.status] || STATUS_AT.novo;
+      const itens = (p.itens || []).map(i => `<div style="font-size:10.5px;color:var(--muted2);line-height:1.7">${Number(i.qtd || 0)}x ${esc(i.nome)} — <b style="color:var(--text)">${fmtBRL(Number(i.preco || 0) * Number(i.qtd || 0))}</b></div>`).join("");
+      const wa = String((ATACADO && ATACADO.configuracoes.whatsapp) || "").replace(/\D/g, "") || "5527988712842";
+      const waMsg = encodeURIComponent(`Olá! Sobre o pedido de atacado ${p.codigo || ""} (${p.nomeLoja || ""}).`);
+      return `<div class="sug-item ${p.status === "novo" ? "novo" : ""}">
+        <div class="sug-ic">${ic("whats")}</div>
+        <div class="sug-main">
+          <div class="sug-top">
+            <span class="sug-nome">${esc(p.nomeLoja || "Loja")}</span>
+            <span class="tag ${st.cls}">${esc(st.nome)}</span>
+            <span class="tag purple">${esc(p.codigo || "—")}</span>
+            <span class="sug-meta">${esc(p.contato || "sem contato")}${quando ? " · " + esc(quando) : ""}</span>
+          </div>
+          <div style="font-size:11px;color:var(--muted2);margin:4px 0 6px">
+            ${p.responsavel ? "Resp.: " + esc(p.responsavel) + " · " : ""}${p.entrega === "entrega" ? "Entrega" : "Retirada na loja"}${p.cnpj ? " · " + esc(p.cnpj) : ""}
+            ${p.endereco ? "<br>📍 " + esc(p.endereco) : ""}
+          </div>
+          <div class="sug-msg" style="padding:8px 10px;border:1px solid var(--line);border-radius:10px">
+            ${itens}
+            <div style="font-size:11.5px;margin-top:6px">Total: <b style="color:var(--green)">${fmtBRL(p.total)}</b></div>
+          </div>
+          ${p.observacao ? `<div style="font-size:10.5px;color:var(--muted2);margin-top:5px">Obs: ${esc(p.observacao)}</div>` : ""}
+        </div>
+        <div class="sug-actions" style="flex-direction:column;gap:6px">
+          <select data-ped="status" data-id="${esc(p.id)}" title="Mudar status" style="padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--text);font-size:10.5px">
+            ${Object.keys(STATUS_AT).map(k => `<option value="${k}" ${p.status === k ? "selected" : ""}>${STATUS_AT[k].nome}</option>`).join("")}
+          </select>
+          <div style="display:flex;gap:5px">
+            <a class="icon-action" href="https://wa.me/${wa}?text=${waMsg}" target="_blank" rel="noopener" title="Falar no WhatsApp">${ic("whats")}</a>
+            <button class="icon-action danger" data-ped="excluir" data-id="${esc(p.id)}" title="Excluir">${ic("trash")}</button>
+          </div>
+        </div>
+      </div>`;
+    }).join("");
+    $("atPedidosLista").querySelectorAll("[data-ped]").forEach(el => {
+      if (el.tagName === "SELECT"){
+        el.addEventListener("change", () => pedidoAcao("status", el.dataset.id, el.value));
+      } else {
+        el.addEventListener("click", () => pedidoAcao("excluir", el.dataset.id));
+      }
+    });
+  }catch(e){
+    if (req !== atPedidosReq) return;
+    $("atPedidosLista").innerHTML = "";
+    $("atPedidosEmpty").hidden = false;
+    $("atPedidosEmpty").innerHTML = ic("alert") + esc(e.message || "Não foi possível carregar os pedidos.");
+    $("atPedidosCount").textContent = "Falha ao carregar";
+    $("atPedidosResumo").textContent = "";
+  }
+}
+
+async function pedidoAcao(acao, id, novoStatus){
+  if (!id) return;
+  if (acao === "excluir" && !confirm("Excluir este pedido de atacado?")) return;
+  try{
+    await apiJson("/api/atacado", { method:"POST", body: JSON.stringify(acao === "status" ? { acao, id, status: novoStatus } : { acao, id }) });
+    toast(acao === "excluir" ? "Pedido excluído" : "Status atualizado", acao === "status" ? (STATUS_AT[novoStatus]?.nome || "") : "");
+    await loadPedidos();
+  }catch(e){
+    toast("Não foi possível", e.message, "err");
+  }
+}
+
+/* ================================================================
    PUBLICAÇÃO / DETALHES
    ================================================================ */
 function renderPublishPage(){
@@ -2582,6 +3002,21 @@ function bindEvents(){
   $("sugFilter").addEventListener("change", loadSugestoes);
   let sugTimer = null;
   $("sugSearch").addEventListener("input", () => { clearTimeout(sugTimer); sugTimer = setTimeout(loadSugestoes, 350); });
+
+  // atacado
+  $("atPedidosRefresh").addEventListener("click", loadPedidos);
+  $("atPedidosStatus").addEventListener("change", loadPedidos);
+  let atPedTimer = null;
+  $("atPedidosBusca").addEventListener("input", () => { clearTimeout(atPedTimer); atPedTimer = setTimeout(loadPedidos, 350); });
+  $("atSalvarRegras").addEventListener("click", saveAtacadoRegras);
+  $("atSalvarPrecos").addEventListener("click", () => {
+    saveDraft();
+    toast("Preços salvos","Ficaram como rascunho. Clique em Publicar para atualizar o site.");
+  });
+  $("atSyncBtn").addEventListener("click", syncAtacadoComVarejo);
+  let atPrecoTimer = null;
+  $("atPrecoBusca").addEventListener("input", () => { clearTimeout(atPrecoTimer); atPrecoTimer = setTimeout(renderAtacadoPrecos, 300); });
+  $("atPrecoCat").addEventListener("change", renderAtacadoPrecos);
 
   // publicação
   $("pubNowBtn").addEventListener("click", saveToGithub);

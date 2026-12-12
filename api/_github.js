@@ -47,14 +47,14 @@ async function gh(path, opts = {}) {
   return res.status === 204 ? null : res.json();
 }
 
-async function readConfig() {
-  const data = await gh("/contents/js/config.js?ref=" + encodeURIComponent(BRANCH));
+async function readConfig(arquivo = "js/config.js") {
+  const data = await gh("/contents/" + arquivo + "?ref=" + encodeURIComponent(BRANCH));
   const src = Buffer.from(data.content, "base64").toString("utf8");
   return { src, sha: data.sha };
 }
 
-async function writeConfig(js, sha, message) {
-  return gh("/contents/js/config.js", {
+async function writeConfig(js, sha, message, arquivo = "js/config.js") {
+  return gh("/contents/" + arquivo, {
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
