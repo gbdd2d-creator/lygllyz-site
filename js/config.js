@@ -91,7 +91,10 @@ const CONFIG = {
     "kit-bolso",
     "bong-hashcollector",
     "case-sadhufull",
-    "ban-sadhu"
+    "ban-sadhu",
+    "bocal-implosion",
+    "bocal-copo-dlean",
+    "bag-glassgang"
   ],
   "promocoes": {
     "kit-lowdog": 240,
